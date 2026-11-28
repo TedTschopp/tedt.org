@@ -8769,12 +8769,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "4daa2df492a35abe117863d1af6c534be033ee3fc8551b41fe8021e4c8493d48",
-        "kind": "archive",
-        "started_at": "2026-11-28T18:37:46Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-11-28T18:38:03.136Z",
+          "id": "117695518024395332",
+          "url": "https://tschopp.net/@Ted/117695518024395332"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -8782,8 +8783,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Darels-Brother-Darel.md"
       ],
-      "state": "uncertain",
-      "title": "Darel's Brother «Darel»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-11-28T18:38:03.136Z",
+        "id": "117695518024395332",
+        "url": "https://tschopp.net/@Ted/117695518024395332"
+      },
+      "title": "Darel's Brother «Darel»",
+      "verified_at": "2026-11-28T18:37:46Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Dark-Emperors-Carrin.html": {
       "aliases": [
@@ -28418,7 +28425,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-11-24T18:15:19.103Z",
+  "last_publication_at": "2026-11-28T18:38:03.136Z",
   "last_reconciliation_at": "2026-11-28T18:37:46Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 339,
@@ -30102,6 +30109,14 @@
       "kind": "archive",
       "operation": "06cf97cdfa0b5b567f72a33f40a71a37f7d32a71ac8375f95f3b2002b5f7df6c",
       "url": "https://tschopp.net/@Ted/117672779389499388"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Darels-Brother-Darel.html",
+      "created_at": "2026-11-28T18:38:03.136Z",
+      "id": "117695518024395332",
+      "kind": "archive",
+      "operation": "4daa2df492a35abe117863d1af6c534be033ee3fc8551b41fe8021e4c8493d48",
+      "url": "https://tschopp.net/@Ted/117695518024395332"
     }
   ],
   "run_count": 613,
