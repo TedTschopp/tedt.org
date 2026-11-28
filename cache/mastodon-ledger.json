@@ -8806,12 +8806,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "72ca1852ac68c24a8c814327bc79bde51075fd218df4fc89c0e980fd1204b905",
-        "kind": "archive",
-        "started_at": "2026-11-28T20:52:47Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-11-28T20:53:08.367Z",
+          "id": "117696049208767057",
+          "url": "https://tschopp.net/@Ted/117696049208767057"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -8819,8 +8820,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Dark-Emperors-Carrin.md"
       ],
-      "state": "uncertain",
-      "title": "Dark Emperors «Carrin»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-11-28T20:53:08.367Z",
+        "id": "117696049208767057",
+        "url": "https://tschopp.net/@Ted/117696049208767057"
+      },
+      "title": "Dark Emperors «Carrin»",
+      "verified_at": "2026-11-28T20:52:47Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Dead-Fish-Herkel.html": {
       "aliases": [
@@ -28432,7 +28439,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-11-28T18:38:03.136Z",
+  "last_publication_at": "2026-11-28T20:53:08.367Z",
   "last_reconciliation_at": "2026-11-28T20:52:47Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 340,
@@ -30124,6 +30131,14 @@
       "kind": "archive",
       "operation": "4daa2df492a35abe117863d1af6c534be033ee3fc8551b41fe8021e4c8493d48",
       "url": "https://tschopp.net/@Ted/117695518024395332"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Dark-Emperors-Carrin.html",
+      "created_at": "2026-11-28T20:53:08.367Z",
+      "id": "117696049208767057",
+      "kind": "archive",
+      "operation": "72ca1852ac68c24a8c814327bc79bde51075fd218df4fc89c0e980fd1204b905",
+      "url": "https://tschopp.net/@Ted/117696049208767057"
     }
   ],
   "run_count": 614,
