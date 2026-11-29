@@ -221,8 +221,8 @@
         },
         "https://tedt.org/RFP-Response-Review/": {
           "state": "retry",
-          "attempts": 31,
-          "next_attempt": "2026-11-29T05:00:10+00:00"
+          "attempts": 32,
+          "next_attempt": "2026-11-30T06:08:19+00:00"
         },
         "https://tedt.org/Reprint-Accenture-to-exit-staff-who-cannot-be-retrained-for-age-of-AI/": {
           "state": "accepted",
@@ -757,8 +757,8 @@
         },
         "https://transformer-circuits.pub/2026/nla/index.html#introduction": {
           "state": "retry",
-          "attempts": 31,
-          "next_attempt": "2026-11-29T05:00:10+00:00"
+          "attempts": 32,
+          "next_attempt": "2026-11-30T06:08:19+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -10980,8 +10980,8 @@
         },
         "https://doi.org/10.1093/qje/qjae044": {
           "state": "retry",
-          "attempts": 16,
-          "next_attempt": "2026-11-29T05:00:10+00:00"
+          "attempts": 17,
+          "next_attempt": "2026-11-30T06:08:19+00:00"
         },
         "https://openai.com/index/sycophancy-in-gpt-4o/": {
           "state": "unsupported",
@@ -11145,6 +11145,97 @@
           "attempts": 1
         },
         "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens": {
+          "state": "unsupported",
+          "attempts": 1
+        }
+      }
+    },
+    "https://tedt.org/How-Fast-Does-the-Steam-Man-Run/": {
+      "fingerprint": "447122e873c4667f64005ac9d8735c29972af8af37e3e8d336e434bd576050ca",
+      "targets": [
+        "https://archives.upenn.edu/collections/finding-aid/upt50m993/",
+        "https://archives.upenn.edu/exhibits/penn-history/muybridge/",
+        "https://claude.com/resources/articles/claude-for-manufacturing",
+        "https://en.wikisource.org/wiki/The_Huge_Hunter/Chapter_III",
+        "https://institute.deepmind.com/essays/what-comes-after-agi/",
+        "https://openai.com/index/searching-for-distant-planets-with-astra/",
+        "https://openai.com/index/searching-for-distant-planets-with-astra/#looking-for-dips-in-starlight",
+        "https://sourcebooks.web.fordham.edu/mod/1786machines.asp",
+        "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
+        "https://tools.tedt.org/inside-ai/",
+        "https://www.gutenberg.org/cache/epub/123/pg123-images.html",
+        "https://www.gutenberg.org/files/123/123-h/123-h.htm",
+        "https://www.loc.gov/item/97502309/",
+        "https://www.nasdaq.com/videos/anthropic-pbc-rings-nasdaq-stock-market-opening-bell",
+        "https://www.withplayground.ai/research/robot-frontier-accelerating",
+        "https://x.com/ArtificialAnlys/status/2122757022710104131"
+      ],
+      "deliveries": {
+        "https://archives.upenn.edu/collections/finding-aid/upt50m993/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://archives.upenn.edu/exhibits/penn-history/muybridge/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://claude.com/resources/articles/claude-for-manufacturing": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://en.wikisource.org/wiki/The_Huge_Hunter/Chapter_III": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://institute.deepmind.com/essays/what-comes-after-agi/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://openai.com/index/searching-for-distant-planets-with-astra/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://openai.com/index/searching-for-distant-planets-with-astra/#looking-for-dips-in-starlight": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://sourcebooks.web.fordham.edu/mod/1786machines.asp": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://www.gutenberg.org/cache/epub/123/pg123-images.html": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-11-29T07:08:19+00:00"
+        },
+        "https://www.gutenberg.org/files/123/123-h/123-h.htm": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-11-29T07:08:19+00:00"
+        },
+        "https://www.loc.gov/item/97502309/": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-11-29T07:08:19+00:00"
+        },
+        "https://www.nasdaq.com/videos/anthropic-pbc-rings-nasdaq-stock-market-opening-bell": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-11-29T07:08:19+00:00"
+        },
+        "https://www.withplayground.ai/research/robot-frontier-accelerating": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://x.com/ArtificialAnlys/status/2122757022710104131": {
           "state": "unsupported",
           "attempts": 1
         }
