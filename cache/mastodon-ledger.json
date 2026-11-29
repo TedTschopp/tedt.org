@@ -8880,12 +8880,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "3a1616c63b3e0ffc353a30fc394ce487cc31f62deaf426321f7d473938e32c4d",
-        "kind": "archive",
-        "started_at": "2026-11-29T09:31:54Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-11-29T09:32:10.347Z",
+          "id": "117699033847915784",
+          "url": "https://tschopp.net/@Ted/117699033847915784"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -8893,8 +8894,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Deadly-Emerald-Flying-Insect-Nytacal.md"
       ],
-      "state": "uncertain",
-      "title": "Deadly Emerald Flying Insect «Nytacal»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-11-29T09:32:10.347Z",
+        "id": "117699033847915784",
+        "url": "https://tschopp.net/@Ted/117699033847915784"
+      },
+      "title": "Deadly Emerald Flying Insect «Nytacal»",
+      "verified_at": "2026-11-29T09:31:54Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Deadly-Tail-Nyan.html": {
       "aliases": [
@@ -28496,7 +28503,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-11-29T06:08:14.638Z",
+  "last_publication_at": "2026-11-29T09:32:10.347Z",
   "last_reconciliation_at": "2026-11-29T09:31:54Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 343,
@@ -30212,6 +30219,14 @@
       "kind": "new",
       "operation": "902e4d40b36a8b200f803397f5883965cf608be9f4799d254932d17a01de91c1",
       "url": "https://tschopp.net/@Ted/117698231968593232"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Deadly-Emerald-Flying-Insect-Nytacal.html",
+      "created_at": "2026-11-29T09:32:10.347Z",
+      "id": "117699033847915784",
+      "kind": "archive",
+      "operation": "3a1616c63b3e0ffc353a30fc394ce487cc31f62deaf426321f7d473938e32c4d",
+      "url": "https://tschopp.net/@Ted/117699033847915784"
     }
   ],
   "run_count": 617,
