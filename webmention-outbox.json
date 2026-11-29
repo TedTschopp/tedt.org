@@ -11213,23 +11213,23 @@
         },
         "https://www.gutenberg.org/cache/epub/123/pg123-images.html": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2026-11-29T07:08:19+00:00"
+          "attempts": 2,
+          "next_attempt": "2026-11-29T14:42:02+00:00"
         },
         "https://www.gutenberg.org/files/123/123-h/123-h.htm": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2026-11-29T07:08:19+00:00"
+          "attempts": 2,
+          "next_attempt": "2026-11-29T14:42:02+00:00"
         },
         "https://www.loc.gov/item/97502309/": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2026-11-29T07:08:19+00:00"
+          "attempts": 2,
+          "next_attempt": "2026-11-29T14:42:02+00:00"
         },
         "https://www.nasdaq.com/videos/anthropic-pbc-rings-nasdaq-stock-market-opening-bell": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2026-11-29T07:08:19+00:00"
+          "attempts": 2,
+          "next_attempt": "2026-11-29T14:42:02+00:00"
         },
         "https://www.withplayground.ai/research/robot-frontier-accelerating": {
           "state": "unsupported",
