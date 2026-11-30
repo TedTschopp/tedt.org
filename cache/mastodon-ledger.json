@@ -9028,12 +9028,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "85ca5528dd1f0b0a22fef7a8f669e2ffbd475bbc5dea269f71bd7350fde4728f",
-        "kind": "archive",
-        "started_at": "2026-11-30T21:53:47Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-11-30T21:54:07.250Z",
+          "id": "117707613618098098",
+          "url": "https://tschopp.net/@Ted/117707613618098098"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9041,8 +9042,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Death-Snails-Molnangs.md"
       ],
-      "state": "uncertain",
-      "title": "Death Snails «Molnangs»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-11-30T21:54:07.250Z",
+        "id": "117707613618098098",
+        "url": "https://tschopp.net/@Ted/117707613618098098"
+      },
+      "title": "Death Snails «Molnangs»",
+      "verified_at": "2026-11-30T21:53:47Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Death-Trees-Nep-Ep.html": {
       "aliases": [
@@ -28552,7 +28559,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-11-30T08:51:10.799Z",
+  "last_publication_at": "2026-11-30T21:54:07.250Z",
   "last_reconciliation_at": "2026-11-30T21:53:47Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 348,
@@ -30300,6 +30307,14 @@
       "kind": "archive",
       "operation": "7a2bb9a4836fd7b6ef3069fc947fe71d22611e3252d1c798a44d68ba426e44e8",
       "url": "https://tschopp.net/@Ted/117704534969411527"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Death-Snails-Molnangs.html",
+      "created_at": "2026-11-30T21:54:07.250Z",
+      "id": "117707613618098098",
+      "kind": "archive",
+      "operation": "85ca5528dd1f0b0a22fef7a8f669e2ffbd475bbc5dea269f71bd7350fde4728f",
+      "url": "https://tschopp.net/@Ted/117707613618098098"
     }
   ],
   "run_count": 621,
