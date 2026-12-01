@@ -25045,20 +25045,27 @@
       "eligible": true,
       "first_seen_at": "2026-12-01T19:15:41Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "74c2a4eee64f426f5983235679a1afd29c2d58836191e3ec31b4e45210d6bf71",
-        "kind": "new",
-        "started_at": "2026-12-01T19:15:41Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-01T19:15:58.278Z",
+          "id": "117712654059299877",
+          "url": "https://tschopp.net/@Ted/117712654059299877"
+        }
+      ],
       "published_at": "2026-12-01T08:00:00Z",
       "queue_kind": "new",
       "reconciled_at": "2026-12-01T19:15:41Z",
       "source_paths": [
         "_posts/AI/2026-12-01-The-AI-Timeline-Through-2037.md"
       ],
-      "state": "uncertain",
-      "title": "The AI Timeline Through 2037"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-01T19:15:58.278Z",
+        "id": "117712654059299877",
+        "url": "https://tschopp.net/@Ted/117712654059299877"
+      },
+      "title": "The AI Timeline Through 2037",
+      "verified_at": "2026-12-01T19:15:41Z"
     },
     "https://tedt.org/The-Backlog-Doesnt-Blink/": {
       "aliases": [
@@ -28601,7 +28608,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-01T10:20:06.982Z",
+  "last_publication_at": "2026-12-01T19:15:58.278Z",
   "last_reconciliation_at": "2026-12-01T19:15:41Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 350,
@@ -30365,6 +30372,14 @@
       "kind": "archive",
       "operation": "40e41a9cfd5bc714ced80c1064dbda3559c9bc8c62abd4786955b1969c46cc63",
       "url": "https://tschopp.net/@Ted/117710546991922784"
+    },
+    {
+      "canonical_url": "https://tedt.org/The-AI-Timeline-Through-2037/",
+      "created_at": "2026-12-01T19:15:58.278Z",
+      "id": "117712654059299877",
+      "kind": "new",
+      "operation": "74c2a4eee64f426f5983235679a1afd29c2d58836191e3ec31b4e45210d6bf71",
+      "url": "https://tschopp.net/@Ted/117712654059299877"
     }
   ],
   "run_count": 623,
