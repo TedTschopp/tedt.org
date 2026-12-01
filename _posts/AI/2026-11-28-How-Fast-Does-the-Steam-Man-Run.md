@@ -34,6 +34,8 @@ image-title: "How Fast Does the Steam Man Run?"
 image-description: "The seated boy watches the suspended machine run in place. Black smoke trails from its stovepipe hat."
 image_width: 1672
 image_height: 941
+mastodon-post-id: "117698231968593232"
+mastodon-post-url: "https://tschopp.net/@Ted/117698231968593232"
 ---
 
 I grew up in a Lutheran family, so apocalyptic literature is familiar territory for me.  During the reformation in Europe, there was a lot of focus on the end times.  Most people couldn't understand how the world was going going to look when their children grew up.  They saw the discovery of the new world, they saw the rise of new empires, and they saw the spread of new ideas that challenged old certainties.  In the end those who had hope saw a world transformed, full of possibilities and new beginnings.  Those who despaired saw only ruin and loss all around them.
