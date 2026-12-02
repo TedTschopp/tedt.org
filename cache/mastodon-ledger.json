@@ -9102,12 +9102,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "14ee138c0ab9381483ec0c69a591ba79b1386082ecd5ec2af4220559b125d6d6",
-        "kind": "archive",
-        "started_at": "2026-12-02T08:08:41Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-02T08:08:59.021Z",
+          "id": "117715693667680376",
+          "url": "https://tschopp.net/@Ted/117715693667680376"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9115,8 +9116,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Deathfish-Barl-Nep.md"
       ],
-      "state": "uncertain",
-      "title": "Deathfish «Barl Nep»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-02T08:08:59.021Z",
+        "id": "117715693667680376",
+        "url": "https://tschopp.net/@Ted/117715693667680376"
+      },
+      "title": "Deathfish «Barl Nep»",
+      "verified_at": "2026-12-02T08:08:41Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Deathmoss.html": {
       "aliases": [
@@ -28616,7 +28623,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-01T19:15:58.278Z",
+  "last_publication_at": "2026-12-02T08:08:59.021Z",
   "last_reconciliation_at": "2026-12-02T08:08:41Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 351,
@@ -30388,6 +30395,14 @@
       "kind": "new",
       "operation": "74c2a4eee64f426f5983235679a1afd29c2d58836191e3ec31b4e45210d6bf71",
       "url": "https://tschopp.net/@Ted/117712654059299877"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Deathfish-Barl-Nep.html",
+      "created_at": "2026-12-02T08:08:59.021Z",
+      "id": "117715693667680376",
+      "kind": "archive",
+      "operation": "14ee138c0ab9381483ec0c69a591ba79b1386082ecd5ec2af4220559b125d6d6",
+      "url": "https://tschopp.net/@Ted/117715693667680376"
     }
   ],
   "run_count": 624,
