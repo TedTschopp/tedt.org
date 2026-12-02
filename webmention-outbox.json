@@ -11294,8 +11294,8 @@
         },
         "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2026-12-01T20:15:44+00:00"
+          "attempts": 2,
+          "next_attempt": "2026-12-02T02:27:35+00:00"
         }
       }
     }
