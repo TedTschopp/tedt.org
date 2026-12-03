@@ -9139,12 +9139,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "edd151a4e4f60aa8f1ba46866b4da673dd9ee640280f1ec36b741c6f575733cf",
-        "kind": "archive",
-        "started_at": "2026-12-03T10:20:19Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-03T10:20:42.173Z",
+          "id": "117721873919160116",
+          "url": "https://tschopp.net/@Ted/117721873919160116"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9152,8 +9153,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Deathmoss.md"
       ],
-      "state": "uncertain",
-      "title": "Deathmoss"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-03T10:20:42.173Z",
+        "id": "117721873919160116",
+        "url": "https://tschopp.net/@Ted/117721873919160116"
+      },
+      "title": "Deathmoss",
+      "verified_at": "2026-12-03T10:20:19Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Deathsire.html": {
       "aliases": [
@@ -28630,7 +28637,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-02T08:08:59.021Z",
+  "last_publication_at": "2026-12-03T10:20:42.173Z",
   "last_reconciliation_at": "2026-12-03T10:20:19Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 352,
@@ -30410,6 +30417,14 @@
       "kind": "archive",
       "operation": "14ee138c0ab9381483ec0c69a591ba79b1386082ecd5ec2af4220559b125d6d6",
       "url": "https://tschopp.net/@Ted/117715693667680376"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Deathmoss.html",
+      "created_at": "2026-12-03T10:20:42.173Z",
+      "id": "117721873919160116",
+      "kind": "archive",
+      "operation": "edd151a4e4f60aa8f1ba46866b4da673dd9ee640280f1ec36b741c6f575733cf",
+      "url": "https://tschopp.net/@Ted/117721873919160116"
     }
   ],
   "run_count": 625,
