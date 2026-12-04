@@ -9176,12 +9176,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "be241d44609dac1bf308bdeb2ee8013d0e463fd364978b925635bfa1fc4a8a83",
-        "kind": "archive",
-        "started_at": "2026-12-04T07:12:34Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-04T07:12:53.980Z",
+          "id": "117726797757092091",
+          "url": "https://tschopp.net/@Ted/117726797757092091"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9189,8 +9190,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Deathsire.md"
       ],
-      "state": "uncertain",
-      "title": "Deathsire"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-04T07:12:53.980Z",
+        "id": "117726797757092091",
+        "url": "https://tschopp.net/@Ted/117726797757092091"
+      },
+      "title": "Deathsire",
+      "verified_at": "2026-12-04T07:12:34Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Debris-Removal-System.html": {
       "aliases": [
@@ -28644,7 +28651,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-03T10:20:42.173Z",
+  "last_publication_at": "2026-12-04T07:12:53.980Z",
   "last_reconciliation_at": "2026-12-04T07:12:34Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 353,
@@ -30432,6 +30439,14 @@
       "kind": "archive",
       "operation": "edd151a4e4f60aa8f1ba46866b4da673dd9ee640280f1ec36b741c6f575733cf",
       "url": "https://tschopp.net/@Ted/117721873919160116"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Deathsire.html",
+      "created_at": "2026-12-04T07:12:53.980Z",
+      "id": "117726797757092091",
+      "kind": "archive",
+      "operation": "be241d44609dac1bf308bdeb2ee8013d0e463fd364978b925635bfa1fc4a8a83",
+      "url": "https://tschopp.net/@Ted/117726797757092091"
     }
   ],
   "run_count": 626,
