@@ -9250,12 +9250,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "5028b3e46e26487b3059495c70d3febe08b70ec43f048312c7dc61529639ad1c",
-        "kind": "archive",
-        "started_at": "2026-12-04T23:10:02Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-04T23:10:18.942Z",
+          "id": "117730562470205267",
+          "url": "https://tschopp.net/@Ted/117730562470205267"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9263,8 +9264,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Deep-Dwellers-Marlok.md"
       ],
-      "state": "uncertain",
-      "title": "Deep Dwellers «Marlok»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-04T23:10:18.942Z",
+        "id": "117730562470205267",
+        "url": "https://tschopp.net/@Ted/117730562470205267"
+      },
+      "title": "Deep Dwellers «Marlok»",
+      "verified_at": "2026-12-04T23:10:02Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Defense-Tree-Prot-Ep.html": {
       "aliases": [
@@ -28672,7 +28679,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-04T16:00:12.366Z",
+  "last_publication_at": "2026-12-04T23:10:18.942Z",
   "last_reconciliation_at": "2026-12-04T23:10:02Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 357,
@@ -30476,6 +30483,14 @@
       "kind": "archive",
       "operation": "79fd0b55168dd6b40b3b94837ae6670ccc247c35520e170072fb6a99e46d4721",
       "url": "https://tschopp.net/@Ted/117728871210401570"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Deep-Dwellers-Marlok.html",
+      "created_at": "2026-12-04T23:10:18.942Z",
+      "id": "117730562470205267",
+      "kind": "archive",
+      "operation": "5028b3e46e26487b3059495c70d3febe08b70ec43f048312c7dc61529639ad1c",
+      "url": "https://tschopp.net/@Ted/117730562470205267"
     }
   ],
   "run_count": 628,
