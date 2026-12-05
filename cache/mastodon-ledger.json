@@ -9361,12 +9361,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "27cf42bc487f2007b4677279f63ce5dfc55707fd9d063b84e4837440435bfbde",
-        "kind": "archive",
-        "started_at": "2026-12-05T21:33:32Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-05T21:33:52.339Z",
+          "id": "117735845549777750",
+          "url": "https://tschopp.net/@Ted/117735845549777750"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9374,8 +9375,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Demon-Kraw.md"
       ],
-      "state": "uncertain",
-      "title": "Demon «Kraw»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-05T21:33:52.339Z",
+        "id": "117735845549777750",
+        "url": "https://tschopp.net/@Ted/117735845549777750"
+      },
+      "title": "Demon «Kraw»",
+      "verified_at": "2026-12-05T21:33:32Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Demon-Snake-Helslith.html": {
       "aliases": [
@@ -28714,7 +28721,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-05T13:38:45.869Z",
+  "last_publication_at": "2026-12-05T21:33:52.339Z",
   "last_reconciliation_at": "2026-12-05T21:33:32Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 360,
@@ -30542,6 +30549,14 @@
       "kind": "archive",
       "operation": "5f944d5065db21279a27de18688bb3413a3a4e6a75ea67002d1fdcdf0ea1c2b6",
       "url": "https://tschopp.net/@Ted/117733977349732825"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Demon-Kraw.html",
+      "created_at": "2026-12-05T21:33:52.339Z",
+      "id": "117735845549777750",
+      "kind": "archive",
+      "operation": "27cf42bc487f2007b4677279f63ce5dfc55707fd9d063b84e4837440435bfbde",
+      "url": "https://tschopp.net/@Ted/117735845549777750"
     }
   ],
   "run_count": 631,
