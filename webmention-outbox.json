@@ -11292,8 +11292,116 @@
         },
         "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary": {
           "state": "retry",
-          "attempts": 6,
-          "next_attempt": "2026-12-06T11:14:59+00:00"
+          "attempts": 7,
+          "next_attempt": "2026-12-07T18:00:15+00:00"
+        }
+      }
+    },
+    "https://tedt.org/When-an-Encryption-Upgrade-Means-Opening-the-Cabinet/": {
+      "fingerprint": "9327cb77df8cff6d6af404038830086d2763eeefa7188e171f4a55f1bf434f39",
+      "targets": [
+        "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "https://cirg.org/statements/1/",
+        "https://csrc.nist.gov/pubs/fips/203/final",
+        "https://csrc.nist.gov/pubs/sp/800/38/d/final",
+        "https://doi.org/10.6028/NIST.FIPS.204",
+        "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
+        "https://opentitan.org/book/doc/security/specs/secure_boot/",
+        "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/",
+        "https://tedt.org/The-Map-Is-Not-the-Decision/",
+        "https://tools.tedt.org/certificate-chain.html",
+        "https://tools.tedt.org/change-planner.html",
+        "https://tools.tedt.org/firmware-trust.html",
+        "https://tools.tedt.org/inside-ai/",
+        "https://tools.tedt.org/key-agreement.html",
+        "https://tools.tedt.org/message-seal.html",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-MCXN-POST-QUANTUM-SECURITY",
+        "https://www.rfc-editor.org/info/rfc9846/"
+      ],
+      "deliveries": {
+        "https://blog.google/security/keeping-https-connections-safe-in-chrome/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://cirg.org/statements/1/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://csrc.nist.gov/pubs/fips/203/final": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://csrc.nist.gov/pubs/sp/800/38/d/final": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://doi.org/10.6028/NIST.FIPS.204": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://letsencrypt.org/2026/12/03/crypto-algorithms.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://opentitan.org/book/doc/security/specs/secure_boot/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/IdfqILZ39nPYoTqj6FTR",
+          "attempts": 1
+        },
+        "https://tedt.org/The-Map-Is-Not-the-Decision/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/9GzsTvLJnltEqgn7Fx1X",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/certificate-chain.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/change-planner.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/firmware-trust.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/key-agreement.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/message-seal.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-12-06T19:00:15+00:00"
+        },
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-12-06T19:00:15+00:00"
+        },
+        "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-MCXN-POST-QUANTUM-SECURITY": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://www.rfc-editor.org/info/rfc9846/": {
+          "state": "unsupported",
+          "attempts": 1
         }
       }
     }
