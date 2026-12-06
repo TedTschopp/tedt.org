@@ -11298,7 +11298,7 @@
       }
     },
     "https://tedt.org/When-an-Encryption-Upgrade-Means-Opening-the-Cabinet/": {
-      "fingerprint": "9327cb77df8cff6d6af404038830086d2763eeefa7188e171f4a55f1bf434f39",
+      "fingerprint": "f7809e256ddc4a711021fbffe55ef8778d75a86042b690639d1d82d0f182aee6",
       "targets": [
         "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
         "https://cirg.org/statements/1/",
@@ -11309,12 +11309,20 @@
         "https://opentitan.org/book/doc/security/specs/secure_boot/",
         "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/",
         "https://tedt.org/The-Map-Is-Not-the-Decision/",
+        "https://tools.tedt.org/aes-mosaic.html",
         "https://tools.tedt.org/certificate-chain.html",
+        "https://tools.tedt.org/chacha-mixer.html",
         "https://tools.tedt.org/change-planner.html",
+        "https://tools.tedt.org/cipher-wheel.html",
+        "https://tools.tedt.org/curve-steps.html",
+        "https://tools.tedt.org/des-halves.html",
         "https://tools.tedt.org/firmware-trust.html",
         "https://tools.tedt.org/inside-ai/",
         "https://tools.tedt.org/key-agreement.html",
+        "https://tools.tedt.org/lattice-rounding.html",
         "https://tools.tedt.org/message-seal.html",
+        "https://tools.tedt.org/rsa-clock.html",
+        "https://tools.tedt.org/shared-secret-clock.html",
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
         "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-MCXN-POST-QUANTUM-SECURITY",
@@ -11352,13 +11360,13 @@
         "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/IdfqILZ39nPYoTqj6FTR",
+          "receipt": "https://webmention.io/tedt.org/webmention/e7x8Ja0dFV8iDT9yAuv1",
           "attempts": 1
         },
         "https://tedt.org/The-Map-Is-Not-the-Decision/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/9GzsTvLJnltEqgn7Fx1X",
+          "receipt": "https://webmention.io/tedt.org/webmention/7WfkHux2Z05uwQyid-dx",
           "attempts": 1
         },
         "https://tools.tedt.org/certificate-chain.html": {
@@ -11388,18 +11396,50 @@
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
           "state": "retry",
           "attempts": 1,
-          "next_attempt": "2026-12-06T19:00:15+00:00"
+          "next_attempt": "2026-12-06T19:20:41+00:00"
         },
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/": {
           "state": "retry",
           "attempts": 1,
-          "next_attempt": "2026-12-06T19:00:15+00:00"
+          "next_attempt": "2026-12-06T19:20:41+00:00"
         },
         "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-MCXN-POST-QUANTUM-SECURITY": {
           "state": "unsupported",
           "attempts": 1
         },
         "https://www.rfc-editor.org/info/rfc9846/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/aes-mosaic.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/chacha-mixer.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/cipher-wheel.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/curve-steps.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/des-halves.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/lattice-rounding.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/rsa-clock.html": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/shared-secret-clock.html": {
           "state": "unsupported",
           "attempts": 1
         }
