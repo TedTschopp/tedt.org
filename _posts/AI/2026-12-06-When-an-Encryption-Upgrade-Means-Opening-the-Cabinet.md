@@ -30,6 +30,19 @@ Put both jobs on a budget under “upgrade encryption” and you lose the most e
 
 That question acquired a date this week. On Dec. 3, Google announced that Chrome intends to stop trusting certain certificate authorities on March 15, 2027. The day before, the U.S. National Security Agency advised operators of national security systems to accelerate their move to post-quantum cryptography. It singled out equipment whose firmware verification may be difficult to change after purchase. A company can act on the browser announcement and ask its equipment suppliers for evidence today. Whether it needs to buy hardware is a question about the equipment it owns. [Chrome’s announcement](https://blog.google/security/keeping-https-connections-safe-in-chrome/) · [NSA’s guidance and its scope](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
+## Try the math with eight visual tools
+
+Start with a letter you can move with your finger. By the last experiment you’ll send a bit through a little numerical noise and see exactly when the receiver reads it wrong. Each tool opens with a worked example. The dates follow the public history of the ideas and standards. Some protect messages, some help two people agree on a secret, and a modern connection can use both.
+
+1. **Before computers.** Turn the [Cipher Wheel](https://tools.tedt.org/cipher-wheel.html) until Z wraps around to A. Then try rearranging a message. In one case the letters change, in the other they keep their names and move seats.
+2. **1976 · Diffie–Hellman.** Give two people different private hop counts on the [Shared Secret Clock](https://tools.tedt.org/shared-secret-clock.html). Exchange only their public numbers and watch both routes land on the same spot.
+3. **1977 · DES.** In [DES Halves](https://tools.tedt.org/des-halves.html), split a row of switches in two. Mix one half into the other, swap them, then walk backward to recover the original row. This small model shows the reversible trick inside the retired Data Encryption Standard.
+4. **1977–78 · RSA.** Pick two small prime numbers in [RSA Clock](https://tools.tedt.org/rsa-clock.html). Trace one number around the dial with the public key, then bring it back with the private key. The small dial lets you see every remainder.
+5. **1985 · Elliptic curves.** Plot a few moves on [Curve Steps](https://tools.tedt.org/curve-steps.html). The public value is now a point on a grid. You can watch two people arrive at the same point by different routes.
+6. **2001 · AES.** Select a byte in [AES Mosaic](https://tools.tedt.org/aes-mosaic.html). Follow its row as it shifts, then see which four bytes contribute to one new byte when a column mixes. The grid runs the actual AES-128 example.
+7. **2015 · ChaCha20 and Poly1305 profile.** In [ChaCha Mixer](https://tools.tedt.org/chacha-mixer.html), eight switches hide a letter. Apply the same mask again to recover it. Then step through the additions, flips, and rotations that help make the mask. Poly1305 supplies a separate check on the message.
+8. **2024 · Post-quantum standards.** Add a little noise in [Lattice Rounding](https://tools.tedt.org/lattice-rounding.html). The receiver can still read the bit. Keep turning it up until you find the boundary. This small example opens a window onto the arithmetic behind ML-KEM.
+
 ## What happens when you print a shipping label?
 
 Think about the address on that label. You want the carrier to read it. You also want to know you sent it to the carrier, and that nobody changed the street number along the way. The browser and the carrier use a protocol called Transport Layer Security (TLS) to do those jobs before the label comes out of the printer. [The TLS 1.3 specification](https://www.rfc-editor.org/info/rfc9846/)
