@@ -9472,12 +9472,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "beba5982f0d6ab99f4d1e16da857d9e2ed30c2f877b5a21a662b8ec85df97e86",
-        "kind": "archive",
-        "started_at": "2026-12-06T17:59:58Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-06T18:00:17.069Z",
+          "id": "117740667998698723",
+          "url": "https://tschopp.net/@Ted/117740667998698723"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9485,8 +9486,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Desert-Riders.md"
       ],
-      "state": "uncertain",
-      "title": "Desert Riders"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-06T18:00:17.069Z",
+        "id": "117740667998698723",
+        "url": "https://tschopp.net/@Ted/117740667998698723"
+      },
+      "title": "Desert Riders",
+      "verified_at": "2026-12-06T17:59:58Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Desert-Rollers-Crumbleweed.html": {
       "aliases": [
@@ -28756,7 +28763,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-06T10:56:40.482Z",
+  "last_publication_at": "2026-12-06T18:00:17.069Z",
   "last_reconciliation_at": "2026-12-06T17:59:58Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 363,
@@ -30608,6 +30615,14 @@
       "kind": "archive",
       "operation": "95ea32918ebf3a11f03e2d4e4e85ea3eb2842f83d6d135c3212ab1be6b586337",
       "url": "https://tschopp.net/@Ted/117739002297154260"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Desert-Riders.html",
+      "created_at": "2026-12-06T18:00:17.069Z",
+      "id": "117740667998698723",
+      "kind": "archive",
+      "operation": "beba5982f0d6ab99f4d1e16da857d9e2ed30c2f877b5a21a662b8ec85df97e86",
+      "url": "https://tschopp.net/@Ted/117740667998698723"
     }
   ],
   "run_count": 634,
