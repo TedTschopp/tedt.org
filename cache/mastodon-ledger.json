@@ -9583,12 +9583,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "a334e7fafd1cfdebcb7e87e9683455a2725c0fe35140ad8c2b7ca86defa85c46",
-        "kind": "archive",
-        "started_at": "2026-12-07T09:53:35Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-07T09:53:56.077Z",
+          "id": "117744417903501629",
+          "url": "https://tschopp.net/@Ted/117744417903501629"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9596,8 +9597,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Diablos.md"
       ],
-      "state": "uncertain",
-      "title": "Diablos"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-07T09:53:56.077Z",
+        "id": "117744417903501629",
+        "url": "https://tschopp.net/@Ted/117744417903501629"
+      },
+      "title": "Diablos",
+      "verified_at": "2026-12-07T09:53:35Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Digger-Folk-Badder.html": {
       "aliases": [
@@ -28798,7 +28805,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-07T01:09:48.816Z",
+  "last_publication_at": "2026-12-07T09:53:56.077Z",
   "last_reconciliation_at": "2026-12-07T09:53:35Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 366,
@@ -30674,6 +30681,14 @@
       "kind": "archive",
       "operation": "92c974bb9559223d51b652b1702ed8f68d2b44127578b26a7af575e04df686c9",
       "url": "https://tschopp.net/@Ted/117742356975831956"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Diablos.html",
+      "created_at": "2026-12-07T09:53:56.077Z",
+      "id": "117744417903501629",
+      "kind": "archive",
+      "operation": "a334e7fafd1cfdebcb7e87e9683455a2725c0fe35140ad8c2b7ca86defa85c46",
+      "url": "https://tschopp.net/@Ted/117744417903501629"
     }
   ],
   "run_count": 638,
