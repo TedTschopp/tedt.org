@@ -9620,12 +9620,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "b5fe297026018dfa04a022d57fa0721c70ccc166b89024099521d4a1343d43dd",
-        "kind": "archive",
-        "started_at": "2026-12-07T23:30:10Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-07T23:30:30.131Z",
+          "id": "117747628777927640",
+          "url": "https://tschopp.net/@Ted/117747628777927640"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9633,8 +9634,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Digger-Folk-Badder.md"
       ],
-      "state": "uncertain",
-      "title": "Digger Folk «Badder»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-07T23:30:30.131Z",
+        "id": "117747628777927640",
+        "url": "https://tschopp.net/@Ted/117747628777927640"
+      },
+      "title": "Digger Folk «Badder»",
+      "verified_at": "2026-12-07T23:30:10Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Digger-Noble-Badder.html": {
       "aliases": [
@@ -28812,7 +28819,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-07T09:53:56.077Z",
+  "last_publication_at": "2026-12-07T23:30:30.131Z",
   "last_reconciliation_at": "2026-12-07T23:30:10Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 367,
@@ -30696,6 +30703,14 @@
       "kind": "archive",
       "operation": "a334e7fafd1cfdebcb7e87e9683455a2725c0fe35140ad8c2b7ca86defa85c46",
       "url": "https://tschopp.net/@Ted/117744417903501629"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Digger-Folk-Badder.html",
+      "created_at": "2026-12-07T23:30:30.131Z",
+      "id": "117747628777927640",
+      "kind": "archive",
+      "operation": "b5fe297026018dfa04a022d57fa0721c70ccc166b89024099521d4a1343d43dd",
+      "url": "https://tschopp.net/@Ted/117747628777927640"
     }
   ],
   "run_count": 639,
