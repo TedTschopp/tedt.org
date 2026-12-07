@@ -9546,12 +9546,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "92c974bb9559223d51b652b1702ed8f68d2b44127578b26a7af575e04df686c9",
-        "kind": "archive",
-        "started_at": "2026-12-07T01:09:32Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-07T01:09:48.816Z",
+          "id": "117742356975831956",
+          "url": "https://tschopp.net/@Ted/117742356975831956"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9559,8 +9560,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Devo-Beasts-Wardent.md"
       ],
-      "state": "uncertain",
-      "title": "Devo Beasts «Wardent»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-07T01:09:48.816Z",
+        "id": "117742356975831956",
+        "url": "https://tschopp.net/@Ted/117742356975831956"
+      },
+      "title": "Devo Beasts «Wardent»",
+      "verified_at": "2026-12-07T01:09:32Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Diablos.html": {
       "aliases": [
@@ -28784,7 +28791,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-06T19:05:09.335Z",
+  "last_publication_at": "2026-12-07T01:09:48.816Z",
   "last_reconciliation_at": "2026-12-07T01:09:32Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 365,
@@ -30652,6 +30659,14 @@
       "kind": "archive",
       "operation": "daea0f10e51a06d930ad4d4733a1eb3faefa4ee8a41ee9e92c23a7016eac9c6d",
       "url": "https://tschopp.net/@Ted/117740923082221475"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Devo-Beasts-Wardent.html",
+      "created_at": "2026-12-07T01:09:48.816Z",
+      "id": "117742356975831956",
+      "kind": "archive",
+      "operation": "92c974bb9559223d51b652b1702ed8f68d2b44127578b26a7af575e04df686c9",
+      "url": "https://tschopp.net/@Ted/117742356975831956"
     }
   ],
   "run_count": 637,
