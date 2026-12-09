@@ -11292,8 +11292,8 @@
         },
         "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary": {
           "state": "retry",
-          "attempts": 8,
-          "next_attempt": "2026-12-08T23:21:30+00:00"
+          "attempts": 9,
+          "next_attempt": "2026-12-10T06:12:58+00:00"
         }
       }
     },
@@ -11395,13 +11395,13 @@
         },
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
           "state": "retry",
-          "attempts": 5,
-          "next_attempt": "2026-12-09T00:38:44+00:00"
+          "attempts": 6,
+          "next_attempt": "2026-12-10T06:12:58+00:00"
         },
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/": {
           "state": "retry",
-          "attempts": 5,
-          "next_attempt": "2026-12-09T00:38:44+00:00"
+          "attempts": 6,
+          "next_attempt": "2026-12-10T06:12:58+00:00"
         },
         "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-MCXN-POST-QUANTUM-SECURITY": {
           "state": "unsupported",
