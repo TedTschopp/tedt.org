@@ -9731,12 +9731,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "acda54fecabdfc8b622b0692356117eeaed138474deb30f2b5245c95df60c778",
-        "kind": "archive",
-        "started_at": "2026-12-09T19:04:45Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-09T19:05:05.971Z",
+          "id": "117757909792964259",
+          "url": "https://tschopp.net/@Ted/117757909792964259"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9744,8 +9745,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Digging-Dragon-Badgon.md"
       ],
-      "state": "uncertain",
-      "title": "Digging Dragon «Badgon»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-09T19:05:05.971Z",
+        "id": "117757909792964259",
+        "url": "https://tschopp.net/@Ted/117757909792964259"
+      },
+      "title": "Digging Dragon «Badgon»",
+      "verified_at": "2026-12-09T19:04:45Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Doc-Shadow.html": {
       "aliases": [
@@ -28854,7 +28861,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-09T05:16:44.198Z",
+  "last_publication_at": "2026-12-09T19:05:05.971Z",
   "last_reconciliation_at": "2026-12-09T19:04:45Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 371,
@@ -30762,6 +30769,14 @@
       "kind": "archive",
       "operation": "dcc89063b0064ea91425fcb2048a1f71052146fd93e065cd16cf50e28191394c",
       "url": "https://tschopp.net/@Ted/117754652537535964"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Digging-Dragon-Badgon.html",
+      "created_at": "2026-12-09T19:05:05.971Z",
+      "id": "117757909792964259",
+      "kind": "archive",
+      "operation": "acda54fecabdfc8b622b0692356117eeaed138474deb30f2b5245c95df60c778",
+      "url": "https://tschopp.net/@Ted/117757909792964259"
     }
   ],
   "run_count": 642,
