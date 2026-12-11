@@ -9842,12 +9842,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "b379368fd97408cff2048d187c81c2839f9cd2f500937b5039eabd04e363424d",
-        "kind": "archive",
-        "started_at": "2026-12-11T17:11:05Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-11T17:11:25.632Z",
+          "id": "117768787436060079",
+          "url": "https://tschopp.net/@Ted/117768787436060079"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -9855,8 +9856,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Dragon-Bugs-Arn.md"
       ],
-      "state": "uncertain",
-      "title": "Dragon Bugs «Arn»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-11T17:11:25.632Z",
+        "id": "117768787436060079",
+        "url": "https://tschopp.net/@Ted/117768787436060079"
+      },
+      "title": "Dragon Bugs «Arn»",
+      "verified_at": "2026-12-11T17:11:05Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Drake-Tribian.html": {
       "aliases": [
@@ -28896,7 +28903,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-11T01:39:22.139Z",
+  "last_publication_at": "2026-12-11T17:11:25.632Z",
   "last_reconciliation_at": "2026-12-11T17:11:05Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 374,
@@ -30828,6 +30835,14 @@
       "kind": "archive",
       "operation": "3fea4dfc721691755484154ca1839b2e71a1f84487284d46a645f38ce71b3b8e",
       "url": "https://tschopp.net/@Ted/117765122433750338"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Dragon-Bugs-Arn.html",
+      "created_at": "2026-12-11T17:11:25.632Z",
+      "id": "117768787436060079",
+      "kind": "archive",
+      "operation": "b379368fd97408cff2048d187c81c2839f9cd2f500937b5039eabd04e363424d",
+      "url": "https://tschopp.net/@Ted/117768787436060079"
     }
   ],
   "run_count": 645,
