@@ -10027,12 +10027,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "54c40c61b871bbb1bb48dec458d01225f6a3fd9e5be89581f0ad335bf53f783d",
-        "kind": "archive",
-        "started_at": "2026-12-14T21:53:59Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-14T21:54:20.608Z",
+          "id": "117786886838974833",
+          "url": "https://tschopp.net/@Ted/117786886838974833"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10040,8 +10041,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Earth-Pigs-Sarbis.md"
       ],
-      "state": "uncertain",
-      "title": "Earth Pigs «Sarbis»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-14T21:54:20.608Z",
+        "id": "117786886838974833",
+        "url": "https://tschopp.net/@Ted/117786886838974833"
+      },
+      "title": "Earth Pigs «Sarbis»",
+      "verified_at": "2026-12-14T21:53:59Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Echost.html": {
       "aliases": [
@@ -28966,7 +28973,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-14T04:51:20.126Z",
+  "last_publication_at": "2026-12-14T21:54:20.608Z",
   "last_reconciliation_at": "2026-12-14T21:53:59Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 379,
@@ -30938,6 +30945,14 @@
       "kind": "archive",
       "operation": "ed6449b83e241cde06ca99adf47e4298d60ca8244966f59b6b844c44801c712f",
       "url": "https://tschopp.net/@Ted/117782864208024306"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Earth-Pigs-Sarbis.html",
+      "created_at": "2026-12-14T21:54:20.608Z",
+      "id": "117786886838974833",
+      "kind": "archive",
+      "operation": "54c40c61b871bbb1bb48dec458d01225f6a3fd9e5be89581f0ad335bf53f783d",
+      "url": "https://tschopp.net/@Ted/117786886838974833"
     }
   ],
   "run_count": 650,
