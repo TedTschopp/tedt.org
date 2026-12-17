@@ -28,8 +28,7 @@ media/audio/Making-AI-Adoption-Predictable-and-Boring-on-Purpose.m4a
 media/audio/Winning-the-Intelligence-Inversion.m4a
 media/files/GenAI-Cost-Mode.dat
 media/files/ITIL-Foundation-ITIL-4-Edition-Print.pdf
-media/files/InkMotion-1.5-Build-20-Apple-Silicon.dmg
-media/files/InkMotion-1.5-Build-21-Apple-Silicon.dmg
+media/files/InkMotion.dmg
 # Standalone deck export; preserve the published artifact and its checksum.
 slides/decks/openai-hugging-face-wiki/index.html
 tools/lib/webperl/emperl.data
