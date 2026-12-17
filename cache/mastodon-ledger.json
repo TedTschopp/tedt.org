@@ -10360,12 +10360,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "55651803a68fbdd0aeee77d431588f0f2520f8ba5622aed526afb2a137f68845",
-        "kind": "archive",
-        "started_at": "2026-12-17T16:14:10Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-17T16:14:34.550Z",
+          "id": "117802537749731702",
+          "url": "https://tschopp.net/@Ted/117802537749731702"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10373,8 +10374,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Endlessly-Running-Beast-Bacrolbai.md"
       ],
-      "state": "uncertain",
-      "title": "Endlessly Running Beast «Ba'crolbai»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-17T16:14:34.550Z",
+        "id": "117802537749731702",
+        "url": "https://tschopp.net/@Ted/117802537749731702"
+      },
+      "title": "Endlessly Running Beast «Ba'crolbai»",
+      "verified_at": "2026-12-17T16:14:10Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Energy-Moth.html": {
       "aliases": [
@@ -29092,7 +29099,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-17T13:39:07.789Z",
+  "last_publication_at": "2026-12-17T16:14:34.550Z",
   "last_reconciliation_at": "2026-12-17T16:14:10Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 389,
@@ -31136,6 +31143,14 @@
       "kind": "archive",
       "operation": "6e1e848a7b5cb0b7bd086a1b6b175138b26268d5e4239b1ebc615057c4d3e15d",
       "url": "https://tschopp.net/@Ted/117801926511084026"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Endlessly-Running-Beast-Bacrolbai.html",
+      "created_at": "2026-12-17T16:14:34.550Z",
+      "id": "117802537749731702",
+      "kind": "archive",
+      "operation": "55651803a68fbdd0aeee77d431588f0f2520f8ba5622aed526afb2a137f68845",
+      "url": "https://tschopp.net/@Ted/117802537749731702"
     }
   ],
   "run_count": 659,
