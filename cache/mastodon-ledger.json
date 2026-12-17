@@ -10397,12 +10397,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "e62a6b9755f40584ac7ab25f12ce6aa3f2a1a9f5ff017a1f01cae853dd402fdd",
-        "kind": "archive",
-        "started_at": "2026-12-17T17:43:13Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-17T17:43:35.933Z",
+          "id": "117802887802377360",
+          "url": "https://tschopp.net/@Ted/117802887802377360"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10410,8 +10411,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Energy-Moth.md"
       ],
-      "state": "uncertain",
-      "title": "Energy Moth"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-17T17:43:35.933Z",
+        "id": "117802887802377360",
+        "url": "https://tschopp.net/@Ted/117802887802377360"
+      },
+      "title": "Energy Moth",
+      "verified_at": "2026-12-17T17:43:13Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Engineering-Robot.html": {
       "aliases": [
@@ -29106,7 +29113,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-17T16:14:34.550Z",
+  "last_publication_at": "2026-12-17T17:43:35.933Z",
   "last_reconciliation_at": "2026-12-17T17:43:13Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 390,
@@ -31158,6 +31165,14 @@
       "kind": "archive",
       "operation": "55651803a68fbdd0aeee77d431588f0f2520f8ba5622aed526afb2a137f68845",
       "url": "https://tschopp.net/@Ted/117802537749731702"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Energy-Moth.html",
+      "created_at": "2026-12-17T17:43:35.933Z",
+      "id": "117802887802377360",
+      "kind": "archive",
+      "operation": "e62a6b9755f40584ac7ab25f12ce6aa3f2a1a9f5ff017a1f01cae853dd402fdd",
+      "url": "https://tschopp.net/@Ted/117802887802377360"
     }
   ],
   "run_count": 660,
