@@ -10175,12 +10175,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "06cdaff649ea59e38cb85c94d0a0d7854cc5df268a56235a148475fe247b915a",
-        "kind": "archive",
-        "started_at": "2026-12-17T00:26:58Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-17T00:27:16.909Z",
+          "id": "117798812838141718",
+          "url": "https://tschopp.net/@Ted/117798812838141718"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10188,8 +10189,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Ecology-Robot.md"
       ],
-      "state": "uncertain",
-      "title": "Ecology Robot"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-17T00:27:16.909Z",
+        "id": "117798812838141718",
+        "url": "https://tschopp.net/@Ted/117798812838141718"
+      },
+      "title": "Ecology Robot",
+      "verified_at": "2026-12-17T00:26:58Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Econet.html": {
       "aliases": [
@@ -29022,7 +29029,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-16T18:23:32.098Z",
+  "last_publication_at": "2026-12-17T00:27:16.909Z",
   "last_reconciliation_at": "2026-12-17T00:26:58Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 384,
@@ -31026,6 +31033,14 @@
       "kind": "archive",
       "operation": "cf32949518afe057cdc0ccbfbda9a7e1c32d4459384946c7879f4828b7ba12db",
       "url": "https://tschopp.net/@Ted/117797382527201056"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Ecology-Robot.html",
+      "created_at": "2026-12-17T00:27:16.909Z",
+      "id": "117798812838141718",
+      "kind": "archive",
+      "operation": "06cdaff649ea59e38cb85c94d0a0d7854cc5df268a56235a148475fe247b915a",
+      "url": "https://tschopp.net/@Ted/117798812838141718"
     }
   ],
   "run_count": 654,
