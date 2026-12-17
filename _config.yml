@@ -4,6 +4,9 @@ include:
 
 # Exclude editor backup copies of posts (e.g., *.md.bak) so they don't generate duplicate URLs
 exclude:
+# The Build 21 DMG is served through its exact Tedt.org redirect to a pinned Git blob.
+# Keep the checksum on Pages and the large binary out of the 1 GB site artifact.
+- "media/files/InkMotion-1.5-Build-21-Apple-Silicon.dmg"
 - _apps/**
 - "**/*.bak"
 # Photoshop masters stay in Git. Pages serves the exported images.
