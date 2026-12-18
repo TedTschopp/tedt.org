@@ -10508,12 +10508,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "f56ec7a52d60b28ce6e6975a62742b661d95b900d523f3b1a956a27dac8878d6",
-        "kind": "archive",
-        "started_at": "2026-12-18T07:18:47Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-18T07:19:10.345Z",
+          "id": "117806094768270785",
+          "url": "https://tschopp.net/@Ted/117806094768270785"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10521,8 +10522,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Exterminator-Flesh.md"
       ],
-      "state": "uncertain",
-      "title": "Exterminator, Flesh"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-18T07:19:10.345Z",
+        "id": "117806094768270785",
+        "url": "https://tschopp.net/@Ted/117806094768270785"
+      },
+      "title": "Exterminator, Flesh",
+      "verified_at": "2026-12-18T07:18:47Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Exterminator-Robotic-Core.html": {
       "aliases": [
@@ -29148,7 +29155,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-18T01:44:04.443Z",
+  "last_publication_at": "2026-12-18T07:19:10.345Z",
   "last_reconciliation_at": "2026-12-18T07:18:47Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 393,
@@ -31224,6 +31231,14 @@
       "kind": "archive",
       "operation": "bcf2e8b3304ee78606a17da75ad52b0838e48be3097577153b9656d1ec744b01",
       "url": "https://tschopp.net/@Ted/117804777107900607"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Exterminator-Flesh.html",
+      "created_at": "2026-12-18T07:19:10.345Z",
+      "id": "117806094768270785",
+      "kind": "archive",
+      "operation": "f56ec7a52d60b28ce6e6975a62742b661d95b900d523f3b1a956a27dac8878d6",
+      "url": "https://tschopp.net/@Ted/117806094768270785"
     }
   ],
   "run_count": 664,
