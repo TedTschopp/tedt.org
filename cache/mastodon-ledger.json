@@ -10471,12 +10471,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "bcf2e8b3304ee78606a17da75ad52b0838e48be3097577153b9656d1ec744b01",
-        "kind": "archive",
-        "started_at": "2026-12-18T01:43:41Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-18T01:44:04.443Z",
+          "id": "117804777107900607",
+          "url": "https://tschopp.net/@Ted/117804777107900607"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10484,8 +10485,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Ermon.md"
       ],
-      "state": "uncertain",
-      "title": "Ermon"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-18T01:44:04.443Z",
+        "id": "117804777107900607",
+        "url": "https://tschopp.net/@Ted/117804777107900607"
+      },
+      "title": "Ermon",
+      "verified_at": "2026-12-18T01:43:41Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Exterminator-Flesh.html": {
       "aliases": [
@@ -29134,7 +29141,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-17T22:32:47.225Z",
+  "last_publication_at": "2026-12-18T01:44:04.443Z",
   "last_reconciliation_at": "2026-12-18T01:43:41Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 392,
@@ -31202,6 +31209,14 @@
       "kind": "archive",
       "operation": "d467ad54449e255bc533b84d33e0d7689a3ac5b9f0687ebbc0c7983235bc5c01",
       "url": "https://tschopp.net/@Ted/117804024936814415"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Ermon.html",
+      "created_at": "2026-12-18T01:44:04.443Z",
+      "id": "117804777107900607",
+      "kind": "archive",
+      "operation": "bcf2e8b3304ee78606a17da75ad52b0838e48be3097577153b9656d1ec744b01",
+      "url": "https://tschopp.net/@Ted/117804777107900607"
     }
   ],
   "run_count": 663,
