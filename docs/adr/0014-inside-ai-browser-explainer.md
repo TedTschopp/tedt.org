@@ -32,6 +32,12 @@ An external iframe would prevent full integration. Putting model files in the ma
 
 Verify deterministic application builds, numerical sampling behavior, all examples and live model inference, three browser engines, accessibility, internal links and Jekyll output. Publish model assets before the application. Verify real inference on the published page before reporting completion. Preserve existing site content and unrelated work.
 
+## Implementation Update, December 2026
+
+[Inside AI](https://tools.tedt.org/inside-ai/) now runs on Ted’s Tools. The [application source](https://github.com/TedTschopp/tools.tedt.org/tree/main/tool-src/_apps/inside-ai), generated browser assets and [browser tests](https://github.com/TedTschopp/tools.tedt.org/tree/main/tool-src/tests/inside-ai) moved together. The Jekyll site links to the published tool.
+
+The diagram uses transparent label backgrounds and an opaque outline around each glyph. The ribbon from Value to Out uses diagram-local coordinates. The output count, row limit and table link sit below the scrolling diagram. The [light](../screenshots/inside-ai/diagram-light.png), [dark](../screenshots/inside-ai/diagram-dark.png) and [mobile](../screenshots/inside-ai/output-controls-mobile.png) examples illustrate the layout.
+
 ## Status
 
 Accepted through the user-approved implementation plan on September 27, 2026 (Pacific time).
