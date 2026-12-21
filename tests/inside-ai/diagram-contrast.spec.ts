@@ -213,10 +213,13 @@ for (const theme of ['light', 'dark']) {
     await page.setViewportSize({ width: 1600, height: 1100 });
     // Install before GSAP captures Date.now. After loading, only explicit clock
     // advances may run animation frames; slow audits cannot finish playback.
-    await page.clock.install();
+    // Give the real browser time to load before pausing at a known instant.
+    // A 1-second page-to-runner round trip can already be in the past on CI.
+    const start = Date.UTC(2026, 0, 1, 12);
+    await page.clock.install({ time: new Date(start) });
     await page.goto('/inside-ai/');
     await expect(page.getByTestId('app-ready')).toHaveAttribute('data-ready', 'true');
-    await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+    await page.clock.pauseAt(new Date(start + 5 * 60_000));
     await page.clock.runFor(1000);
     await page.evaluate(theme => document.documentElement.setAttribute('data-bs-theme', theme), theme);
     const evidence: Array<{ state: string; result: Awaited<ReturnType<typeof diagramContrast>> }> = [];
