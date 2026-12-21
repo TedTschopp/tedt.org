@@ -136,16 +136,33 @@
       "deliveries": {}
     },
     "https://tedt.org/Custom-Writing-Styles-in-Copilot/": {
-      "fingerprint": "a268457235ec1ddc8b857c479e4ccedbbbeb808fa819e37a8ef1d02995a56ce7",
+      "fingerprint": "64b7905382583fc11e91ef1937879fbbbdd64fabfb04e215f549222c283eefa0",
       "targets": [
-        "https://tools.tedt.org/inside-ai/"
+        "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/updates-to-microsoft-copilot-to-bring-enterprise-data-protection-to-more-organiz/4217152",
+        "https://tedt.org/Custom-Writing-Styles-in-AI/",
+        "https://tools.tedt.org/inside-ai/",
+        "https://www.microsoft.com/en-us/education/blog/2024/06/five-quick-prompting-tips-to-get-more-from-your-ai-assistant/"
       ],
       "deliveries": {
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
         "https://tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         },
-        "https://tools.tedt.org/inside-ai/": {
+        "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/updates-to-microsoft-copilot-to-bring-enterprise-data-protection-to-more-organiz/4217152": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tedt.org/Custom-Writing-Styles-in-AI/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/mi_xrxTmUh3sVr11nUSd",
+          "attempts": 1
+        },
+        "https://www.microsoft.com/en-us/education/blog/2024/06/five-quick-prompting-tips-to-get-more-from-your-ai-assistant/": {
           "state": "unsupported",
           "attempts": 1
         }
@@ -1180,16 +1197,47 @@
       "deliveries": {}
     },
     "https://tedt.org/Riding-the-AI-Wave-This-Isn't-Just-Another-Trend/": {
-      "fingerprint": "deaf6888109996c00da40f9b033ff30951e0ede7b2b30d3c2915de628c60e2c1",
+      "fingerprint": "39958d40d0d727e03712b98d1c7e50dcf6e6721df9dbb0d07926856d753783cc",
       "targets": [
-        "https://tools.tedt.org/inside-ai/"
+        "https://tedt.org/The-1-Catalyst-Small-Changes-Big-Impact/",
+        "https://tedt.org/What-AI-in-2024-Means-for-Us-in-2025/",
+        "https://tools.tedt.org/inside-ai/",
+        "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=102",
+        "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=56",
+        "https://www.bondcap.com/reports/tai/"
       ],
       "deliveries": {
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
         "https://tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         },
-        "https://tools.tedt.org/inside-ai/": {
+        "https://tedt.org/The-1-Catalyst-Small-Changes-Big-Impact/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/FrjrFFSz2dTUGzyWVICM",
+          "attempts": 1
+        },
+        "https://tedt.org/What-AI-in-2024-Means-for-Us-in-2025/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/SZg8KYZBj4ShqrHragWj",
+          "attempts": 1
+        },
+        "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=102": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-12-22T00:36:34+00:00"
+        },
+        "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=56": {
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2026-12-22T00:36:34+00:00"
+        },
+        "https://www.bondcap.com/reports/tai/": {
           "state": "unsupported",
           "attempts": 1
         }
@@ -2319,14 +2367,15 @@
       }
     },
     "https://tedt.org/Bridging-the-Uncanny/": {
-      "fingerprint": "2defcb3fbacb38904e22ce398e1ca9688b7651c1abcccef82641f32240b5af09",
+      "fingerprint": "c45a964e4fd139980f0dda70534f7d434604f3e265600dc63a99c92a9ffd5562",
       "targets": [
+        "https://openai.com/index/introducing-gpt-4-5/",
+        "https://tedt.org/The-Quiet-Revolution/",
         "https://tools.tedt.org/inside-ai/",
-        "https://www.marketingaiinstitute.com/blog/gpt-4.5",
         "https://www.sesame.com/research/crossing_the_uncanny_valley_of_voice"
       ],
       "deliveries": {
-        "https://tedt.org/inside-ai/": {
+        "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         },
@@ -2338,8 +2387,18 @@
           "state": "unsupported",
           "attempts": 1
         },
-        "https://tools.tedt.org/inside-ai/": {
+        "https://tedt.org/inside-ai/": {
           "state": "unsupported",
+          "attempts": 1
+        },
+        "https://openai.com/index/introducing-gpt-4-5/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tedt.org/The-Quiet-Revolution/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/vzgTIjGlZROJFr2vVRHB",
           "attempts": 1
         }
       }
@@ -2719,17 +2778,29 @@
       "deliveries": {}
     },
     "https://tedt.org/Custom-Writing-Styles-in-AI/": {
-      "fingerprint": "212197e4f5ef0913266c82a4ee892c475ca80addcbfe3667886b6fa1f455d78f",
+      "fingerprint": "25445ffe42ce533948343cf4e41636c649c889680a3f5eaa0b61af3de7e7c33d",
       "targets": [
+        "https://arxiv.org/abs/2005.14165v1",
+        "https://tedt.org/Custom-Writing-Styles-in-Copilot/",
         "https://tools.tedt.org/inside-ai/"
       ],
       "deliveries": {
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
         "https://tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         },
-        "https://tools.tedt.org/inside-ai/": {
+        "https://arxiv.org/abs/2005.14165v1": {
           "state": "unsupported",
+          "attempts": 1
+        },
+        "https://tedt.org/Custom-Writing-Styles-in-Copilot/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/gJvS8ODHB0PyUHFh0ztW",
           "attempts": 1
         }
       }
@@ -4377,9 +4448,12 @@
       }
     },
     "https://tedt.org/What-AI-in-2024-Means-for-Us-in-2025/": {
-      "fingerprint": "39e5e22c6bbd36a600fb55fd8edbd2d815925361a4a1b3264d276dcb8d1468a5",
+      "fingerprint": "f6ff870ec1c94e4bca18cb2b45f59feb1f4c5283ebb899205025ff64a7a28287",
       "targets": [
+        "https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/",
+        "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
         "https://tedt.org/AI-Is-a-People-Change/",
+        "https://tedt.org/AI-in-2024-A-Year-in-Review/",
         "https://tedt.org/Barrels-Ammunition-and-the-Future-of-AI-in-the-Electric-Utility-Industry/",
         "https://tedt.org/Beyond-the-Light-Bulb/",
         "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/",
@@ -4389,74 +4463,93 @@
         "https://tedt.org/What-IT-Looks-Like-in-an-Enterprise-Where-AI-Is-Assumed/",
         "https://tedt.org/topics/ai-utilities-cyber-resilience/",
         "https://tedt.org/topics/enterprise-ai-strategy/",
-        "https://tools.tedt.org/inside-ai/"
+        "https://tools.tedt.org/inside-ai/",
+        "https://www.anthropic.com/news/claude-3-5-sonnet"
       ],
       "deliveries": {
         "https://tedt.org/AI-Is-a-People-Change/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/7glK0tR5-6eqzAY7UGxF",
+          "receipt": "https://webmention.io/tedt.org/webmention/H3-FL1Ul355yJZSUIuOd",
           "attempts": 1
         },
         "https://tedt.org/Barrels-Ammunition-and-the-Future-of-AI-in-the-Electric-Utility-Industry/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/ulLSeAHpQR_NjXzCbiS0",
+          "receipt": "https://webmention.io/tedt.org/webmention/ZFpuGpv1oJ5j8MBXH3JM",
           "attempts": 1
         },
         "https://tedt.org/Beyond-the-Light-Bulb/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/MAdYlsTHA9hj00plsVbE",
+          "receipt": "https://webmention.io/tedt.org/webmention/oGxleQXKU7K6pBJ9qbHS",
           "attempts": 1
         },
         "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/ydkHxaQrPi8ht21ARekZ",
+          "receipt": "https://webmention.io/tedt.org/webmention/gPBl320PS3wK0fV02ZV_",
           "attempts": 1
         },
         "https://tedt.org/From-Industrial-Age-Utility-to-AI-Centric-Utility/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/PhiXwqOFtqtuWABMvwbc",
+          "receipt": "https://webmention.io/tedt.org/webmention/VJJOG1zBne0w22-RtAhA",
           "attempts": 1
         },
         "https://tedt.org/Guardrails-and-Gigawatts/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/ll7c4llmM7tY25k2g7hN",
+          "receipt": "https://webmention.io/tedt.org/webmention/fJKUsbei3Vnshxl9FUCJ",
           "attempts": 1
         },
         "https://tedt.org/Make-AI-Boring/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/oCDk1LJY158kFMLqeC0g",
+          "receipt": "https://webmention.io/tedt.org/webmention/fwIcoRnX5vSngUmGeoL_",
           "attempts": 1
         },
         "https://tedt.org/What-IT-Looks-Like-in-an-Enterprise-Where-AI-Is-Assumed/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/AVIKAxs9Fm5vESdOhFNx",
+          "receipt": "https://webmention.io/tedt.org/webmention/j3J4QMIlsqlWpkxXXSi7",
+          "attempts": 1
+        },
+        "https://tedt.org/topics/ai-utilities-cyber-resilience/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/JaKsYsXxkxZiUiRuTETH",
+          "attempts": 1
+        },
+        "https://tedt.org/topics/enterprise-ai-strategy/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/ZtX_tbIe8jQz9Zt20573",
+          "attempts": 1
+        },
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "unsupported",
           "attempts": 1
         },
         "https://tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         },
-        "https://tedt.org/topics/ai-utilities-cyber-resilience/": {
-          "state": "accepted",
-          "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/d6-2AKav1BceQR9n8dAf",
+        "https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/": {
+          "state": "unsupported",
           "attempts": 1
         },
-        "https://tedt.org/topics/enterprise-ai-strategy/": {
-          "state": "accepted",
-          "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/ic57E0VeawP5NaPV9jvP",
+        "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/": {
+          "state": "unsupported",
           "attempts": 1
         },
-        "https://tools.tedt.org/inside-ai/": {
+        "https://tedt.org/AI-in-2024-A-Year-in-Review/": {
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/tedt.org/webmention/QHHYqW1k9CRvo6Fz1hcx",
+          "attempts": 1
+        },
+        "https://www.anthropic.com/news/claude-3-5-sonnet": {
           "state": "unsupported",
           "attempts": 1
         }
@@ -6214,13 +6307,13 @@
       }
     },
     "https://tedt.org/The-Student-Who-Taught-Herself/": {
-      "fingerprint": "da3021e948063b2455787b23102632d2b05aa778a847c2e3c62e333add8b6a6e",
+      "fingerprint": "4a4438520c590fd80ee8e4e80167bdd16d6a464af34796603c4cd8fdeb3a13e9",
       "targets": [
         "https://tools.tedt.org/inside-ai/",
         "https://www.arxiv.org/abs/2505.03335"
       ],
       "deliveries": {
-        "https://tedt.org/inside-ai/": {
+        "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         },
@@ -6228,7 +6321,7 @@
           "state": "unsupported",
           "attempts": 1
         },
-        "https://tools.tedt.org/inside-ai/": {
+        "https://tedt.org/inside-ai/": {
           "state": "unsupported",
           "attempts": 1
         }
@@ -6500,88 +6593,101 @@
       }
     },
     "https://tedt.org/Rooted-In-Resilience/": {
-      "fingerprint": "dc40fb7ae3b3134cad22fc14bac5e59831266ddf66080a4576c55e8c56140aea",
+      "fingerprint": "66cb7bbf4360eac7dd361c6aa111ad1dbfc1393cbe5dee83a3b9ec4614a69328",
       "targets": [
         "https://tedt.org/AI-Value-Stream/",
+        "https://tedt.org/AI-in-Software-Development-Breaking-Myths-and-Building-Teams/",
         "https://tedt.org/Barrels-Ammunition-and-the-Future-of-AI-in-the-Electric-Utility-Industry/",
         "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/",
         "https://tedt.org/From-Industrial-Age-Utility-to-AI-Centric-Utility/",
         "https://tedt.org/Guardrails-and-Gigawatts/",
+        "https://tedt.org/Learning-by-Doing-How-Scouting-Wisdom-Can-Guide-our-AI-Journey/",
         "https://tedt.org/MCPs-2026-Roadmap/",
         "https://tedt.org/What-IT-Looks-Like-in-an-Enterprise-Where-AI-Is-Assumed/",
         "https://tedt.org/Why-AI-Needs-a-Harness/",
         "https://tedt.org/topics/ai-utilities-cyber-resilience/",
         "https://tedt.org/topics/enterprise-architecture-for-ai/",
-        "https://tools.tedt.org/inside-ai/"
+        "https://tools.tedt.org/inside-ai/",
+        "https://www.youtube.com/watch?v=V979Wd1gmTU"
       ],
       "deliveries": {
         "https://tedt.org/AI-Value-Stream/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/tlSu-hwWdeUaJOkOPjbu",
+          "receipt": "https://webmention.io/tedt.org/webmention/BAIdt-UH5JkOryKCxYcn",
           "attempts": 1
         },
         "https://tedt.org/Barrels-Ammunition-and-the-Future-of-AI-in-the-Electric-Utility-Industry/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/CxGpqMfv7JPsZ0a7tXmb",
+          "receipt": "https://webmention.io/tedt.org/webmention/mZ1iv0atD3A1QxapFz4g",
           "attempts": 1
         },
         "https://tedt.org/Cyber-AI-Why-Every-Business-Needs-to-Rethink-Risk-Resilience-and-Readiness/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/6IGhGR2d2GlcQOkcP0Kd",
+          "receipt": "https://webmention.io/tedt.org/webmention/ljPA2zz_9ADlm1h2p3Bb",
           "attempts": 1
         },
         "https://tedt.org/From-Industrial-Age-Utility-to-AI-Centric-Utility/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/UV2p8U6SFh7klRC1Rx4_",
+          "receipt": "https://webmention.io/tedt.org/webmention/qGk3-gYsybGOA5HfcrU0",
           "attempts": 1
         },
         "https://tedt.org/Guardrails-and-Gigawatts/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/6gIwLqjrK7JXPBTYHlSR",
+          "receipt": "https://webmention.io/tedt.org/webmention/BQ1_qcKHRecAoVhAT9U4",
           "attempts": 1
         },
         "https://tedt.org/MCPs-2026-Roadmap/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/zF2GUO37vE4S81hQeMSF",
+          "receipt": "https://webmention.io/tedt.org/webmention/arqyATRBxkBAt8FLl2xw",
           "attempts": 1
         },
         "https://tedt.org/What-IT-Looks-Like-in-an-Enterprise-Where-AI-Is-Assumed/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/zjplWjvEntY5iCaBZ3GW",
+          "receipt": "https://webmention.io/tedt.org/webmention/kFqH66El7uSfAcSKo6Oq",
           "attempts": 1
         },
         "https://tedt.org/Why-AI-Needs-a-Harness/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/ShnNq0BgQvJfCt67TIpe",
-          "attempts": 1
-        },
-        "https://tedt.org/inside-ai/": {
-          "state": "unsupported",
+          "receipt": "https://webmention.io/tedt.org/webmention/jbU8OCd9etC4SAkuA-fR",
           "attempts": 1
         },
         "https://tedt.org/topics/ai-utilities-cyber-resilience/": {
           "state": "accepted",
           "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/Bslmf53-Wlmz-h1T5kQ8",
+          "receipt": "https://webmention.io/tedt.org/webmention/WNvGKhNRUYIqywNBHEJo",
           "attempts": 1
         },
         "https://tedt.org/topics/enterprise-architecture-for-ai/": {
-          "state": "accepted",
-          "status": 201,
-          "receipt": "https://webmention.io/tedt.org/webmention/1ZQ0NC1kqGslsyelNhY4",
-          "attempts": 1
+          "state": "pending",
+          "attempts": 0
         },
         "https://tools.tedt.org/inside-ai/": {
-          "state": "unsupported",
-          "attempts": 1
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/inside-ai/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/AI-in-Software-Development-Breaking-Myths-and-Building-Teams/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/Learning-by-Doing-How-Scouting-Wisdom-Can-Guide-our-AI-Journey/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.youtube.com/watch?v=V979Wd1gmTU": {
+          "state": "pending",
+          "attempts": 0
         }
       }
     },
