@@ -1,4 +1,5 @@
 ---
+redirect_to: https://ai.tedt.org/prompts/create-a-unforgettable-opening-to-a-ttrpg/
 layout: prompt-details
 title: Create a Unforgettable Opening to a TTRPG
 description: "An advanced prompt designed to generate richly layered, culturally resonant\
@@ -37,7 +38,7 @@ models-supported:
 - 04-mini-high
 - github
 - microsoft-copilot
-image: /img/prompts/TTRPG-Opening-Scene.png
+image: /img/prompts/TTRPG-Opening-Scene.webp
 image-alt: An illustrated TTRPG setting depicting a vibrant, detailed blue market
   building with bustling activity, stairs, lanterns, and annotated notes for game
   design.

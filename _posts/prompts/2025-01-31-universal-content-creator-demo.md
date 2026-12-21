@@ -1,4 +1,5 @@
 ---
+redirect_to: https://ai.tedt.org/prompts/universal-content-creator-demo/
 layout: prompt-details
 permalink: /prompts/:slug/
 title: Universal Content Creator - Variable Types Demo
@@ -23,7 +24,7 @@ models-supported:
 - gpt-4-mini
 - microsoft-copilot
 - github
-image: /img/prompts/prompt-variable-demo.png
+image: /img/prompts/prompt-variable-demo.webp
 image-alt: A futuristic interface showing dynamic form elements and variables being
   processed
 image-credits-title: Dynamic Prompt Variables Interface

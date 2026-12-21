@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daily Report - 2026-08-17 | TedT.org</title>
+  <title>Daily Report - 2026-09-01 | TedT.org</title>
   <meta name="robots" content="noindex, follow">
   <style>
     :root {
@@ -52,106 +52,112 @@
   <main>
     <header>
             <div class="eyebrow">Daily Report</div>
-      <h1>Daily Report - 2026-08-17</h1>
-      <p class="meta">Generated <time datetime="2026-08-17T04:45:22+00:00">2026-08-17T04:45:22Z</time> by GitHub Agentic Workflows.</p>
+      <h1>Daily Report - 2026-09-01</h1>
+      <p class="meta">Generated <time datetime="2026-09-01T04:39:27+00:00">2026-09-01T04:39:27Z</time> by GitHub Agentic Workflows.</p>
     </header>
     <section class="summary" aria-labelledby="summary-heading">
             <h2 id="summary-heading">Bottom Line Up Front</h2>
-      <p><strong>Site is healthy and actively developing.</strong> The most recent push (2026-08-17 00:17 UTC) triggered a successful CodeQL scan and Mastodon feed sync. A new blog post — "The Cost of a Finished Job" — was published and iteratively polished. The Traveller RPG gear catalog saw three PRs merged in the past 48 hours (PRs #221, #222, #223) with a fourth (PR #224) open as a draft. One open Dependabot PR addresses a security fix in <code>linkify-it</code> and <code>markdown-it</code>. No workflow failures detected in recent runs. One draft PR and a backlog of discovery-enhancement issues represent the main pending work.</p>
+      <p><strong>Site is healthy and actively maintained.</strong> The most recent manual commit adds Skills &amp; Agents navigation to the universal header and deployed successfully. Automated pipelines (daily report, DUSD lunch calendar, Enterprise AI refresh) are running cleanly. The May 2026 audit backlog (#163) has three P0 items — Node.js 20 deprecation, GitHub Pages artifact size over 1 GB, and CI quality gate enforcement — none yet resolved. A Dependabot PR for <code>sass-embedded</code> 1.103.1 is open and unmerged.</p>
     </section>
     <article aria-labelledby="report-heading">
             <h2 id="report-heading">Report</h2>
-      <h2>Bottom Line</h2>
-<p>Site is healthy. Mastodon sync, CodeQL, and the feed pipeline all passed on the latest push. Active development is focused on the Traveller RPG gear catalog tool. A new blog article shipped and was polished over multiple commits. One dependency security PR is open and should be reviewed.</p>
+      <h2>Recent Repository Activity</h2>
+<h3>Manual Commits (last 48 hours)</h3>
+<ul>
+<li><strong>2026-09-01 01:47 UTC</strong> — <code>fa7da85</code> — <a href="https://github.com/TedTschopp/tedt.org/commit/fa7da85b3ab67fa7b683287a2d65476cee2cee28">Add Skills &amp; Agents to universal header</a> — TedTschopp</li>
+<li>Extends the site-wide navigation include; impact is global across all pages.</li>
+</ul>
+<h3>Automated Commits</h3>
+<ul>
+<li><strong>2026-08-31 15:26 UTC</strong> — <code>2d20d28</code> — <a href="https://github.com/TedTschopp/tedt.org/commit/2d20d2869ad7fbcab52ce3103c40e8048e8650fc">chore: refresh DUSD lunch calendar</a> — CI bot</li>
+<li><strong>2026-08-31 12:55 UTC</strong> — <code>ed6041c</code> — chore: refresh yesterday in enterprise ai — CI bot</li>
+<li><strong>2026-08-31 04:41 UTC</strong> — <code>1d586f9</code> — chore: refresh daily report — CI bot</li>
+</ul>
+<p>The automated commit cadence (daily report, enterprise AI content, lunch calendar) is running as expected.</p>
 <hr>
-<h2>Recent Repository Activity</h2>
-<h3>New Content — 2026-08-16</h3>
+<h2>Site Quality &amp; Workflow Health</h2>
+<h3>Latest Deploy</h3>
 <ul>
-<li><strong>"The Cost of a Finished Job"</strong> — blog article added and refined across four commits:</li>
-<li><a href="https://github.com/TedTschopp/tedt.org/commit/928dccdcd97626d1e4dd16030acfff388ef20492">928dccd</a> — initial post with images (2026-08-16 18:25 UTC)</li>
-<li><a href="https://github.com/TedTschopp/tedt.org/commit/494bd268eeadb57b09ad7273a942616fb7d26ba7">494bd26</a> — table styling added</li>
-<li><a href="https://github.com/TedTschopp/tedt.org/commit/e913f2ef40eb5e7ef1ce4a7ac726cac2ad4ece02">e913f2e</a> — optional supporting documents table added</li>
-<li><a href="https://github.com/TedTschopp/tedt.org/commit/84bd26735bebdcda5d2ce3aa8bf232903a705ad3">84bd267</a> — table class syntax fix</li>
+<li><strong>Workflow:</strong> Site Quality + Deploy (<code>deploy.yml</code>)</li>
+<li><strong>Trigger:</strong> Push of <code>fa7da85</code> — "Add Skills &amp; Agents to universal header"</li>
+<li><strong>Status:</strong> <code>completed</code> / <code>success</code></li>
+<li><strong>Run number:</strong> 1201</li>
 </ul>
-<h3>Mastodon Sync — 2026-08-17</h3>
+<p>Deploy pipeline is green on the most recent push.</p>
+<h3>Automated Workflows in Current Run</h3>
 <ul>
-<li><a href="https://github.com/TedTschopp/tedt.org/commit/fe92db24158767de86af57fb2480dd834df095a6">fe92db2</a> — <code>chore: update Mastodon cache/front matter</code> committed by <code>github-actions[bot]</code> at 00:17 UTC</li>
-</ul>
-<h3>Enterprise AI Refresh — 2026-08-16</h3>
-<ul>
-<li><a href="https://github.com/TedTschopp/tedt.org/commit/ae9e7590395716fe68353e45bbb37db8b9d474e2">ae9e759</a> — <code>chore: refresh yesterday in enterprise ai</code> at 13:03 UTC</li>
-</ul>
-<h3>Traveller Gear Catalog — Merged PRs (2026-08-15)</h3>
-<ul>
-<li><strong>PR #221</strong> — <a href="https://github.com/TedTschopp/tedt.org/pull/221">Refine Traveller gear catalog filters</a> — merged 15:50 UTC</li>
-<li><strong>PR #222</strong> — <a href="https://github.com/TedTschopp/tedt.org/pull/222">Add source-backed Traveller Law Level guidance</a> — merged 16:56 UTC</li>
-<li><strong>PR #223</strong> — <a href="https://github.com/TedTschopp/tedt.org/pull/223">Traveller gear: explain Tech, Law, and Legal Category filters</a> — merged 19:48 UTC</li>
+<li><strong>Daily Report</strong> (this run) — <code>in_progress</code> at report time — run #125</li>
+<li>All prior automated chore workflows (lunch calendar, enterprise AI, daily report) are completing without visible failures in the commit log.</li>
 </ul>
 <hr>
 <h2>Open Pull Requests</h2>
-<h3>PR #224 — Draft</h3>
+<h3>Dependabot</h3>
 <ul>
-<li><strong>Title:</strong> Traveller gear: sort by Tech Level and filter by skill</li>
-<li><strong>Status:</strong> Draft, open since 2026-08-15 20:29 UTC</li>
-<li><strong>Branch:</strong> <code>codex/traveller-tech-skill-sort</code></li>
-<li><strong>Summary:</strong> Adds Tech Level sorting (name / low-to-high / high-to-low), skill-family filtering inside Add-from-Catalog panels, catalog 0.3.6 / player 0.1.5 / web projection 1.5.0. Validator reports 0 schema errors, 15/15 Playwright tests passed.</li>
-<li><strong>Link:</strong> <a href="https://github.com/TedTschopp/tedt.org/pull/224">PR #224</a></li>
-</ul>
-<h3>Dependabot Security PR (open)</h3>
-<ul>
-<li><strong>Summary:</strong> Bumps <code>linkify-it</code> from 5.0.0 → 5.0.2 and <code>markdown-it</code>. Fix addresses a DoS vulnerability in `(redacted) link handling and fuzzy link search.</li>
-<li><strong>Recommendation:</strong> Review and merge promptly — this is a security fix, not just a maintenance bump.</li>
+<li><strong>PR: Bump <code>sass-embedded</code> from 1.102.0 to 1.103.1</strong></li>
+<li>Source: Dependabot</li>
+<li>State: Open, unmerged</li>
+<li>Note: Minor version bump. The Gemfile includes conditional logic pinning security-related gems for Ruby ≥3.1. Verify the bump is compatible before merging. No CI failure evidence from this PR was visible in the run list.</li>
 </ul>
 <hr>
-<h2>Workflow Health</h2>
-<h3>Completed Workflows (most recent)</h3>
+<h2>Open Issues — Priority Summary</h2>
+<h3>P0 — Hard deadlines or active breakage (from tracker <a href="https://github.com/TedTschopp/tedt.org/issues/163">#163</a>)</h3>
 <ul>
-<li><strong>Push on main (CodeQL)</strong> — <code>success</code> — run <a href="https://github.com/TedTschopp/tedt.org/actions/runs/31981612718">31981612718</a> — 2026-08-17 00:18 UTC</li>
-<li><strong>Feed to Mastodon</strong> — <code>success</code> — run <a href="https://github.com/TedTschopp/tedt.org/actions/runs/31981496443">31981496443</a> — 2026-08-17 00:15 UTC</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/150">#150</a>** — Update GitHub Actions workflows from Node.js 20 to Node.js 24. Node.js 20 deprecation has a hard deadline from GitHub Actions.</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/151">#151</a>** — Fix <code>&lt;img&gt;</code> elements with missing <code>src</code> attribute in rendered HTML (234 pages affected).</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/152">#152</a>** — Reduce GitHub Pages artifact size below 1 GB limit (currently 1.16 GB). This is an active constraint that can cause deploy failures.</li>
 </ul>
-<h3>In Progress</h3>
+<h3>P1 — Quality gates and rendering defects</h3>
 <ul>
-<li><strong>Daily Report</strong> (this run) — run <a href="https://github.com/TedTschopp/tedt.org/actions/runs/31995285851">31995285851</a> — in progress at report time</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/153">#153</a>** — YAML Date constant crashes in Ruby test harness (1,009 posts invisible to tests)</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/154">#154</a>** — 588 broken Monster Manual image paths in rendered HTML</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/155">#155</a>** — Feed snapshot baseline drift (5 removed items causing diff failures)</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/156">#156</a>** — 11 broken internal asset links and 2 broken script references</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/157">#157</a>** — Enforce CI quality gates: remove <code>continue-on-error</code> from HTMLProofer and a11y steps</li>
 </ul>
-<p>No workflow failures detected in recent completed runs reviewed.</p>
+<h3>P2 — Backlog (selected highlights)</h3>
+<ul>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/171">#171</a>** — Front matter validation (image-alt presence, category slug registry matching, date format)</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/162">#162</a>** — Mastodon backfill: ~800 posts without <code>mastodon-post-id</code></li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/184">#184</a>** — Drive prompt series adoption (only 3 of 56 prompts have <code>series:</code> metadata)</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/185">#185</a>** — Build cross-collection content bridges and related-posts infrastructure</li>
+<li>**<a href="https://github.com/TedTschopp/tedt.org/issues/186">#186</a>** — Enhance category landing pages with related categories, tag clouds, depth indicators</li>
+</ul>
 <hr>
-<h2>Open Issues — Selected Highlights</h2>
-<p>The backlog contains multiple P2-labeled discovery and UX enhancement issues from the May 2026 audit. Key open items:</p>
+<h2>Content &amp; Publishing Pipeline Observations</h2>
 <ul>
-<li><strong>#186</strong> — Enhance category landing pages: related categories, tag clouds, depth indicators _(P2, UX, content-discovery)_</li>
-<li><strong>Content silo / related-post issue</strong> — Zero posts use a manual <code>related:</code> field; no automatic related-post sidebar exists; 69% of content is specialized Gamma World content largely hidden from discovery paths.</li>
+<li>The universal header now surfaces <strong>Skills &amp; Agents</strong> navigation globally. Verify the new nav items are accessible (keyboard nav, ARIA labels) and visually consistent across breakpoints.</li>
+<li>Automated Enterprise AI content refresh is committing daily — content pipeline is active.</li>
+<li>DUSD lunch calendar refresh fired on 2026-08-31 as scheduled.</li>
 </ul>
-<p>These are backlog items, not blockers.</p>
 <hr>
-<h2>Risks and Observations</h2>
-<ul>
-<li><strong>Dependabot security PR</strong> is open. The <code>linkify-it</code> DoS fix should be merged before the next site build cycle.</li>
-<li><strong>PR #224 is draft</strong> — the Traveller skill-filter work appears validation-complete but hasn't been promoted to review. If the feature is ready, consider removing draft status.</li>
-<li><strong>Category landing pages</strong> (issue #186) are still minimal redirect stubs with no tag clouds, related categories, or depth indicators. This is a known P2 gap.</li>
-<li><strong>No failures</strong> to report in CI/CD pipelines.</li>
-</ul>
+<h2>Risks and Blockers</h2>
+<p><strong>Risk 1 — GitHub Pages artifact over 1 GB (P0)</strong> Artifact size is currently 1.16 GB against a 1 GB limit. A single large asset push could trigger a deploy failure. The <code>Edison-Award-2026-Winner.mp4</code> added on 2026-08-27 may be a contributing factor. Investigate asset size breakdown and remove or externalize large binary media.</p>
+<p><strong>Risk 2 — Node.js 20 deprecation (P0)</strong> GitHub Actions will forcibly deprecate Node.js 20 runners. Workflows using <code>actions/checkout@v3</code> or other Node.js 20-era actions need to be upgraded to Node.js 24 equivalents before the cutoff.</p>
+<p><strong>Risk 3 — CI quality gates are soft-fail (P1)</strong> HTMLProofer and accessibility checks run with <code>continue-on-error</code>, meaning broken links and a11y regressions pass CI. Adding Skills &amp; Agents nav while #156 (11 broken internal asset links) remains unresolved increases the risk of undetected regressions.</p>
+<p><strong>Risk 4 — 234 pages with missing <code>&lt;img src&gt;</code> (P0)</strong> This is a rendered HTML defect that affects accessibility and SEO across a large portion of the site.</p>
 <hr>
 <h2>Recommended Next Actions</h2>
 <ol>
-<li><strong>Review and merge the Dependabot <code>linkify-it</code> / <code>markdown-it</code> security PR</strong> — DoS fix, low merge risk.</li>
-<li><strong>Promote PR #224 from draft to ready for review</strong> if Tech Level sorting and skill filtering are validated.</li>
-<li><strong>Address issue #186</strong> — category page enhancement is a P2 and improves reader discovery across 41 category pages.</li>
-<li><strong>Monitor Mastodon sync</strong> — the daily <code>chore: update Mastodon cache/front matter</code> commit is healthy; no anomalies detected.</li>
+<li><strong>Merge or review the <code>sass-embedded</code> Dependabot PR</strong> — low risk, minor version; unblock to keep dependencies current.</li>
+<li><strong>Address P0 #152 (artifact size)</strong> — audit large files; externalize the Edison Award MP4 or use Git LFS and exclude from Pages artifact.</li>
+<li><strong>Fix P0 #150 (Node.js upgrade)</strong> — update <code>deploy.yml</code> and other workflows to Node.js 24 actions before the hard deprecation date.</li>
+<li><strong>Audit the new Skills &amp; Agents header addition</strong> — run a local build with <code>SKIP_EXTERNAL=1</code> HTMLProofer to confirm no new internal link breakage.</li>
+<li><strong>Fix P1 #157 (remove <code>continue-on-error</code>)</strong> — after resolving known link/a11y issues, harden the CI gate so future regressions are caught.</li>
+<li><strong>Triage #151 (missing img src)</strong> — identify which template or content source is producing <code>&lt;img&gt;</code> without <code>src</code> and patch the include responsible.</li>
 </ol>
     </article>
     <section class="sources" aria-labelledby="sources-heading">
             <h2 id="sources-heading">Sources And Notes</h2>
       <ul>
-<li>Commits sourced from <code>github-list_commits</code> API, most recent 20 commits as of 2026-08-17T04:41 UTC.</li>
-<li>Workflow run data from <code>github-actions_list</code> (list_workflow_runs), most recent 10 runs. Daily Report run itself (31995285851) was in-progress at report generation time.</li>
-<li>Open issues from <code>github-list_issues</code> (OPEN state), first page.</li>
-<li>Open PRs from <code>github-list_pull_requests</code> (open state), first page.</li>
-<li>Issue priority labels (P2) and audit labels taken from issue metadata as returned by the API.</li>
-<li>Dependabot PR details extracted from PR body text in the API response; PR number not confirmed from truncated output — listed as "open Dependabot security PR" without a specific number.</li>
-<li>[ASSUMPTION] No workflow failures are assumed from reviewing only the first completed-run page; earlier runs were not inspected.</li>
-<li>[ASSUMPTION] The Mastodon sync <code>success</code> status on 2026-08-17 00:15 UTC is taken as the most recent sync result; downstream Mastodon API behavior not verified.</li>
-<li>HTML Proofer results and Jekyll build logs not directly inspected in this report; health inferred from lack of failure conclusions in recent workflow runs.</li>
-<li>External link check status unknown (not retrieved in this session).</li>
+<li>Recent commits: <a href="https://github.com/TedTschopp/tedt.org/commits/main">TedTschopp/tedt.org commits on main</a> — 20 most recent commits retrieved via GitHub MCP.</li>
+<li>Workflow runs: Retrieved via GitHub MCP <code>list_workflow_runs</code>; output was large and parsed by preview. Exact conclusion codes confirmed only for the most recent runs visible in the preview.</li>
+<li>Open issues: Retrieved via GitHub MCP <code>list_issues</code> (OPEN, sorted by UPDATED_AT DESC, top 5 returned). Full issue body for #163 tracker confirmed P0/P1/P2 list structure.</li>
+<li>Open PRs: Retrieved via GitHub MCP <code>list_pull_requests</code> (open state); preview showed one Dependabot <code>sass-embedded</code> bump PR. Full PR list not fully parsed due to output size.</li>
+<li>[ASSUMPTION] The <code>sass-embedded</code> Dependabot PR is the only open PR — the full PR list was not fully parsed from the large response, so additional open PRs may exist.</li>
+<li>[ASSUMPTION] Workflow health for automated chores (daily report, DUSD calendar, enterprise AI) is inferred from the clean automated commit cadence in the commit log; individual workflow run conclusions were not separately verified for each chore workflow.</li>
+<li>Artifact size figure (1.16 GB) sourced from issue #152 body; not independently measured in this run.</li>
+<li>Node.js deprecation deadline date is not stated in issues; deadline is an ongoing GitHub Actions policy.</li>
+<li>GitHub Actions <code>gh</code> CLI is not authenticated in this environment; all data sourced exclusively from GitHub MCP read tools.</li>
 </ul>
     </section>
     <footer>

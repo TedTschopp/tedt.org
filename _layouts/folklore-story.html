@@ -22,6 +22,7 @@
     {% include feeds/feeds.html %}
 
     {% include assets/all-css-includes.html %}
+    {% if page.edition %}<link rel="stylesheet" href="{{ '/css/folklore.css' | relative_url }}">{% endif %}
 
     <!-- Scripts that need to be at the end of the header -->
     {% include assets/scripts.html %}
@@ -63,12 +64,13 @@
 
     {%- assign story_id = page.story_id -%}
     {%- assign story = site.data.folklore.stories[story_id] -%}
+    {%- assign guide = site.data.folklore.reader_guides.stories[story_id] -%}
 
     <!-- Page Content -->
     <div class="container">
       <div class="row w-100">
         <div class="col-12" id="content-column">
-          <main class="h-entry" role="main">
+          <main class="h-entry" role="main"{% if page.edition %} data-pagefind-body{% endif %}>
             <article class="card h-100 no-padding">
               
               {%- comment -%} Hero Image Section {%- endcomment -%}
@@ -87,7 +89,7 @@
                     <h1 class="p-name card-title post-title mb-1">{{ page.title | default: story.title }}</h1>
                     {% if story.author %}
                     <p class="card-subtitle h2 mb-2 fw-normal post-subtitle text-body-secondary">
-                      Source author: {{ story.author }}
+                      Source author: <span class="p-author h-card"><span class="p-name">{{ story.author | escape }}</span></span>
                     </p>
                     {% endif %}
                   </div>
@@ -104,7 +106,22 @@
               </div>
 
               <div class="card-body rounded-top-0 p-4 h-100">
-                <span class="hidden aria-hidden u-url">{{ site.url }}{{ page.url }}</span>
+                {% include seo/entry-metadata.html %}
+                {% include social/syndication-links.html %}
+                {% include folklore/discussion-links.html %}
+                {% if guide %}<p class="folklore-intro folklore-story-summary">{{ guide.summary | escape }}</p>{% endif %}
+
+                {%- comment -%} Translation Tabs {%- endcomment -%}
+                <div class="e-content">
+                  <h2 class="h5 mb-3">📖 The Story</h2>
+                  {% if page.edition %}
+                    <p><a href="{{ page.edition.edition_url | escape }}">{{ page.edition.edition_citation | escape }}</a></p>
+                    {% include folklore/edition-text.html edition=page.edition %}
+                  {% else %}
+                    {% include folklore/translation-tabs.html story=story story_id=story_id %}
+                  {% endif %}
+                </div>
+                {% if guide %}{% include folklore/story-context.html hide_places=true %}{% endif %}
 
                 {%- comment -%} Locations Section {%- endcomment -%}
                 {% if story.location_ids and story.location_ids.size > 0 %}
@@ -117,10 +134,6 @@
                   </div>
                 </div>
                 {% endif %}
-
-                {%- comment -%} Translation Tabs {%- endcomment -%}
-                <h2 class="h5 mb-3">📖 The Story</h2>
-                {% include folklore/translation-tabs.html story=story story_id=story_id %}
 
                 {%- comment -%} Entities Section {%- endcomment -%}
                 {% if story.entity_ids and story.entity_ids.size > 0 %}
@@ -179,11 +192,7 @@
             </article>
           </main>
 
-          {% if page.mastodon-post-id and page.mastodon-post-id != '' %}
-            {% include social/comments-mastodon-tree.html %}
-          {% endif %}
-
-          {% include social/comments-webmentions.html %}
+          {% include folklore/discussion.html target_label='this tale' %}
 
         </div>
       </div>

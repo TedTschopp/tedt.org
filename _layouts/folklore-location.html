@@ -130,7 +130,7 @@
                         <div class="card h-100">
                           <div class="card-body">
                             <h3 class="h6 card-title">
-                              <a href="{{ site.url }}/folklore/stories/{{ story_id }}/">{{ story.title }}</a>
+                              <a href="{{ site.data.folklore.archive.urls_by_id[story_id] | relative_url }}">{{ story.title }}</a>
                             </h3>
                             <p class="small text-body-secondary mb-2">{{ story.author }}</p>
                             <span class="badge bg-secondary">{{ story.myth_classification.myth_type }}</span>
@@ -151,9 +151,10 @@
                   {% assign location_types = "Mountain,Valley,River,Village,Town/Village,Forest,Glacier,Pass/Ridge,Settlement,Mountain slope,Local area/woods,Named place (meadow/spot),Farm outbuilding" | split: "," %}
                   
                   <p class="lead mb-4">
-                    Explore the real-world locations mentioned in Swiss folklore tales. 
-                    Click any location to see all stories associated with it.
+                    Find the places named in the published tales, from lakes and rivers to villages and castles.
                   </p>
+                  {% include folklore/reader-index.html entries=site.data.folklore.reader_guides.places heading="Places in the published tales" %}
+                  <h2 class="h4">Detailed place profiles from the pilot</h2>
 
                   {%- comment -%} Quick navigation {%- endcomment -%}
                   <nav class="mb-4" aria-label="Location type navigation">
@@ -234,7 +235,7 @@
                                 {% for story_id in loc.story_ids %}
                                   {%- assign story = site.data.folklore.stories[story_id] -%}
                                   {% if story %}
-                                  <a href="{{ site.url }}/folklore/stories/{{ story_id }}/" 
+                                  <a href="{{ site.data.folklore.archive.urls_by_id[story_id] | relative_url }}"
                                      class="badge bg-secondary text-decoration-none"
                                      title="{{ story.title }}">
                                     {{ story.title | truncate: 20 }}

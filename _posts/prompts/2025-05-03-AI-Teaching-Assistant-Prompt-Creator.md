@@ -1,4 +1,5 @@
 ---
+redirect_to: https://ai.tedt.org/prompts/ai-teaching-assistant-prompt-creator/
 layout: prompt-details
 title: AI Teaching Assistant Prompt Creator
 description: A structured dialogue-based prompt designed to help teachers build custom
@@ -71,7 +72,7 @@ prompt_content: "# Goal\n\nIn this exercise, you will work with the user to crea
   \ process.\n* Do not explain what you'll do once you have the information, just\
   \ do it e.g. do not explain what the prompt will include\n* Do not mention learning\
   \ styles. This is an educational myth.\n"
-image: /img/prompts/Immersive-AI-Simulation.png
+image: /img/prompts/Immersive-AI-Simulation.webp
 image-alt: A female student sits at a classroom desk facing a large screen displaying
   a male AI teaching assistant. The classroom is bright, filled with greenery, and
   features modern educational technology.

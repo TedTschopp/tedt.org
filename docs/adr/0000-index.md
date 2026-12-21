@@ -34,7 +34,13 @@ This directory contains Architecture Decision Records (ADRs) capturing significa
 | 0011 | [`mermaid` Front Matter Flag](0011-mermaid-front-matter-flag.md) | Accepted | 2025-09-14 | Conditional loading of Mermaid diagrams only on opted-in posts. |
 | 0012 | [Posts-Based Slide Deck Architecture](0012-posts-based-slides.md) | Accepted | 2025-11-03 | Deprecates legacy `slides` collection; unifies decks under `_posts/Slides/`. |
 | 0013 | [Adopt Standalone HTML Artifacts for Slide Decks](0013-standalone-html-slide-decks.md) | Accepted | 2026-07-27 | Makes self-contained HTML the default deck format while retaining posts-based discovery and legacy Reveal URLs. |
+| 0014 | [Inside AI Browser Explainer](0014-inside-ai-browser-explainer.md) | Accepted | 2026-09-27 | Isolated Svelte/D3 application, browser-only inference and separately hosted immutable model assets. |
+| 0015 | [Add Account Images to Social Bot Check Previews](0015-add-account-images-to-social-bot-check-previews.md) | Accepted | 2026-10-01 | A narrow Cloudflare Worker route supplies account avatars in the initial sharing metadata. |
+| 0016 | [Introduce a Patreon Member Section on Cloudflare](0016-patreon-member-section.md) | Accepted | 2026-10-06 | Private Jekyll content, Worker authorization, private downloads, and API-driven Patreon tiers. |
+| 0017 | [Unify Mastodon Publication and Recovery](0017-unify-mastodon-publication-and-recovery.md) | Accepted | 2026-10-25 | One durable publisher, complete archive recovery, canonical prompt forwarding, and accessible public discussions. |
 
+| 0018 | [Share the Global Header Across Subdomains](0018-share-global-header-across-subdomains.md) | Accepted | 2026-10-29 | Runtime navigation, isolated styling, and shared appearance across thirteen sites. |
+| 0019 | [Shared visitor analytics](0019-share-visitor-analytics-across-subdomains.md) | Accepted | 2026-11-02 | GA4, Clarity, and Cloudflare across active subdomains. |
 
 ## Conventions
 

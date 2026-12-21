@@ -1,5 +1,7 @@
 # TedT.org
 
+> **Tools have moved:** [tools.tedt.org](https://tools.tedt.org/) is the maintained home for the browser tools, catalog, and related learning applications. Source and build instructions are in [TedTschopp/tools.tedt.org](https://github.com/TedTschopp/tools.tedt.org). Traveller tools remain in this repository.
+
 [![Site Quality + Deploy](https://github.com/TedTschopp/tedt.org/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/TedTschopp/tedt.org/actions/workflows/deploy.yml)
 [![Feed to Mastodon](https://github.com/TedTschopp/tedt.org/actions/workflows/mastodon-feed.yml/badge.svg?branch=main)](https://github.com/TedTschopp/tedt.org/actions/workflows/mastodon-feed.yml)
 [![DUSD Lunch Menu Calendar](https://github.com/TedTschopp/tedt.org/actions/workflows/dusd-lunch-menu.yml/badge.svg)](https://github.com/TedTschopp/tedt.org/actions/workflows/dusd-lunch-menu.yml)
@@ -34,6 +36,19 @@ Key technologies and architectural decisions powering the site:
 - Unified category theming / registry ([ADR 0006](docs/adr/0006-carousel-registry-driven-accessibility.md) & [ADR 0007](docs/adr/0007-category-theming-unification.md)) via `_data/category_registry.yml`.
 - Front matter feature flags: `no_toc` ([ADR 0010](docs/adr/0010-no-toc-front-matter-flag.md)), `mermaid` ([ADR 0011](docs/adr/0011-mermaid-front-matter-flag.md)); article video metadata via `video`.
 
+The bilingual archive at `/folklore/` uses the reviewed release list from the
+private Swiss Folklore workspace. Use that workspace's exporter to stage the
+public files and review them before committing them here. The release list pins
+each story's title-based URL and the former URLs that redirect to it.
+`make build` compiles Jekyll, generates the same-origin
+Pagefind index, and finalizes analytics. Run
+`bundle exec ruby tests/check_folklore_archive.rb _site` after building to check
+the catalog, sitemap, and search index against the published pages.
+
+Shared folklore pages carry their source records in `edition.source_records`.
+The reading layout displays their citations, source links, and annotations after
+the bilingual text.
+
 ### Presentation & Styling
 
 - SCSS partials in `_sass/`; slides theme + archetypes for Reveal.js.
@@ -48,6 +63,7 @@ Key technologies and architectural decisions powering the site:
 ### Social / Syndication
 
 - Mastodon integration & backfill scripts in `_code/` (Python utilities).
+- [Mastodon publishing and recovery runbook](docs/mastodon-integration.md), including pause switches, archive ordering, and canonical prompt forwarding.
 - RSS / JSON feeds (Liquid + helper scripts).
 
 ### Quality & Security
@@ -78,16 +94,17 @@ To keep the README Table of Contents current:
 
 - Regenerate after heading changes: `make docs-toc` (runs the `_code/update_readme_toc.py --write` script).
 - Validate in CI / locally: `make check-toc` (non-zero exit if drift detected).
-- Optional pre-commit hook: copy `tools/git-hooks/pre-commit-toc-check.sh` to `.git/hooks/pre-commit` and make it executable:
+- Optional pre-commit hook: copy `_code/git-hooks/pre-commit-toc-check.sh` to `.git/hooks/pre-commit` and make it executable:
 
 ```bash
-cp tools/git-hooks/pre-commit-toc-check.sh .git/hooks/pre-commit
+cp _code/git-hooks/pre-commit-toc-check.sh .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
 
 Override check for emergency commits with `SKIP_TOC=1 git commit -m "..."`.
 
 ## Table of Contents
+
 
 
 
@@ -116,7 +133,8 @@ Override check for emergency commits with `SKIP_TOC=1 git commit -m "..."`.
    8. [Custom Scripts](#custom-scripts)
    9. [How to Contribute](#how-to-contribute)
       - [Local Development](#local-development)
-      - [Testing](#testing)
+      - [Game Theory Playground](#game-theory-playground)
+      - [Testing the Site](#testing-the-site)
    10. [Quality Gates](#quality-gates)
    11. [GitHub Workflows Overview](#github-workflows-overview)
    12. [Front Matter Feature Flags](#front-matter-feature-flags)
@@ -139,8 +157,9 @@ Override check for emergency commits with `SKIP_TOC=1 git commit -m "..."`.
       - [Service Worker Details](#service-worker-details)
       - [Troubleshooting](#troubleshooting)
       - [Potential Future Enhancements](#potential-future-enhancements)
-   16. [License](#license)
-   17. [Contact](#contact)
+   16. [Inside AI](#inside-ai)
+   17. [License](#license)
+   18. [Contact](#contact)
 
 ## Repository Structure
 
@@ -203,14 +222,15 @@ _includes/
 
 ### Analytics Baseline
 
-The main site now uses one baseline analytics path configured in `_config.yml` under `analytics`.
+The main site and active tedt.org sub-sites use the shared v1 runtime configured
+under `analytics` in `_config.yml`: GA4 pageviews, outbound links, downloads, and
+search; Microsoft Clarity behavioral analytics; and Cloudflare Web Analytics.
+Advertising features remain disabled. Member and tool workspaces use content
+masking and omit private values from custom GA4 events. Clarity can still receive
+page URLs and navigation metadata.
 
-- Provider: GA4
-- Scope: pageviews plus outbound-link, file-download, and search events
-- Explicitly excluded: session replay and ad-personalization features
-- Operational rule: if your deployment requires prior consent for analytics, set `site.analytics.enabled` to `false` until a consent flow exists
-
-The runtime wiring lives in `_includes/analytics/google-analytics.html` and `js/main-site-analytics.js`.
+Use `make build` to finalize and audit all HTML, including standalone pages.
+See [the integration contract](docs/analytics.md) and [ADR 0019](docs/adr/0019-share-visitor-analytics-across-subdomains.md).
 
 ### Naming Conventions
 
@@ -244,6 +264,10 @@ When including files in layouts or posts, use the full path:
 {% include seo/meta-data-seo.html %}
 {% include seo/twitter-card-metadata.html %}
 ```
+
+Standalone pages can pass `omit_title_brand=true` to `seo/meta-data-seo.html`
+when their browser and sharing titles should omit the site-name suffix. Social
+Bot Check uses this option to keep its title focused on the tool and platforms.
 
 ### Adding New Includes
 
@@ -318,7 +342,16 @@ To run the site locally:
 3. Run `bundle install` to install dependencies.
 4. Start the server with `bundle exec jekyll serve`.
 
-### Testing
+### Game Theory Playground
+
+The [Game Theory Playground](https://tools.tedt.org/game-theory/) and
+[Math Guide](https://tools.tedt.org/math-guide/) are maintained in
+[TedTschopp/tools.tedt.org](https://github.com/TedTschopp/tools.tedt.org).
+The learning content, model modules, original tests, artwork, and planning roadmap
+moved with the applications. See that repository for current build and test commands.
+Use their full tools.tedt.org addresses when linking from this site.
+
+### Testing the Site
 
 - Validate HTML, CSS, and JavaScript locally before pushing changes.
 - Use Lighthouse for performance and accessibility testing.
@@ -340,16 +373,23 @@ Blocking checks in the quality gate:
 - Legacy key guard (blocks reintroduction of removed config keys)
 - Feed integrity (primary JSON feed absolute URLs)
 - Mastodon feed validation (structure, length ≤ 480 chars, absolute links)
+- Mastodon recovery, queue, forwarding, 24-to-48/day rate ramp, and throttling checks (`make mastodon_check`)
 - Feed diff regression guard (normalized snapshot drift across main and Mastodon JSON feeds)
-- Tools CSS sync guard (prevents drift between shared tool CSS and site base includes)
 - Representative accessibility coverage via Playwright + axe (`npm run test:a11y` locally, `test:a11y:allure` in CI)
 
 Advisory checks currently recorded in CI artifacts and summaries, but not used as blocking gates:
 
-- Markdown lint
+- Markdown lint (`npm run lint:md`; advisory until the existing Markdown backlog is remediated)
 - JavaScript syntax lint
 - CSS overrides stylelint
 - HTML Proofer internal link and HTML validation (`SKIP_EXTERNAL=1`)
+
+Markdown lint scans `**/*.{md,markdown}`, including dot-directory sources.
+Exclusions in `.markdownlint-cli2.jsonc` keep dependencies, virtual environments,
+build output, generated reports, browser artifacts, and scratch directories out
+of the scan. The command returns nonzero for lint violations; CI records them
+in Allure without blocking deployment. Promote this check to blocking after
+the existing backlog is remediated.
 
 Informational quality output that still runs in the fast gate and CI:
 
@@ -358,6 +398,14 @@ Informational quality output that still runs in the fast gate and CI:
 Run the full local quality gate with: `make quality_gate`
 
 Run the strict HTMLProofer check alone with: `make SKIP_EXTERNAL=1 proofer`
+
+The shared runner uses the installed HTMLProofer API and resolves directory URLs
+to their index files before checking anchors. `make html_proofer_check` exercises
+valid and broken fixtures, including a directory page that also has an old
+`.html` redirect. The strict command returns nonzero for findings;
+`proofer_advisory` prints those findings while preserving its advisory behavior.
+Disabling external requests does not disable HTTPS policy checks: historical
+HTTP links remain visible in the report.
 
 Run the faster structural/content gate with: `make qa`
 
@@ -372,30 +420,40 @@ Current active workflows:
 | Workflow                | File                           | Triggers                      | Purpose                                                                |
 |-------------------------|--------------------------------|-------------------------------|------------------------------------------------------------------------|
 | Site Quality + Deploy   | `deploy.yml`                   | push to `main`, PR, manual    | Canonical quality gate, Allure artifacts, and Pages deploy on `main`   |
-| Feed to Mastodon        | `mastodon-feed.yml`            | push to `main`, every 6h, manual | Post newest site entry to Mastodon and sync toot metadata           |
+| Feed to Mastodon        | `mastodon-feed.yml`            | successful main deploy, every 2h, manual | Reconcile verified discussions; publish one queued item when enabled |
 | TedT.org to Substack    | `substack-publish.yml`          | successful Pages deploy, manual | Prepare validated newsletter artifacts; mutate only through the protected official-API gate |
 | DUSD Lunch Menu Calendar| `dusd-lunch-menu.yml`          | daily, manual                 | Rebuild and commit the district lunch calendar ICS file                |
 | Daily Report            | `daily-report.md` / `daily-report.lock.yml` | daily, manual | Use GitHub Agentic Workflows to publish `/Daily-Report/index.html` through a constrained safe output |
 | Yesterday in Enterprise AI | `yesterday-in-ai.md` / `yesterday-in-ai.lock.yml` | daily around 6 a.m. PT, manual | Use GitHub Agentic Workflows to publish `/Daily-Report/AI/index.html` from `prompts/! - Yesterday in AI.md` |
 | Purge Actions Caches    | `purge-actions-caches.yml`     | weekly, manual                | Clean up stale GitHub Actions caches                                   |
 
+Lunch-menu discovery follows the publisher's current links, using filenames, link labels,
+section headings, and readable PDF text to identify elementary lunch menus and their
+month and year. It accepts common naming and date variations without guessing unpublished
+file URLs. Download failures and ambiguous dates appear in the action log; a run with no
+parsed events fails before replacing the existing calendar. The lunch-menu workflow runs
+`python tests/_code/test_build_dusd_lunch_calendar.py` before generating the calendar.
+
 Composite actions (DRY helpers) under `.github/actions/`:
 
 | Action                   | Directory                                   | Description                                               |
 |--------------------------|---------------------------------------------|-----------------------------------------------------------|
 | setup-ruby-bundle        | `.github/actions/setup-ruby-bundle/`        | Standard Ruby + bundler + caching                         |
-| masto-cache-prep         | `.github/actions/masto-cache-prep/`         | Normalize mastodon cache & sync front matter preview/live |
-| masto-update-frontmatter | `.github/actions/masto-update-frontmatter/` | Resolve canonical path & update toot ID in markdown       |
+| masto-cache-prep         | `.github/actions/masto-cache-prep/`         | Compatibility preview and verified reconciliation; legacy cache is immutable |
+| masto-update-frontmatter | `.github/actions/masto-update-frontmatter/` | Retired heuristic writer; directs callers to verified reconciliation |
 
 The older standalone HTMLProofer workflow was removed after its checks were folded into `deploy.yml` so there is only one source of truth for quality status.
 
 ## Front Matter Feature Flags
+
+The public member introduction is controlled by `membership.enabled` in `_config.yml`; leave it false until `member.tedt.org` passes live authorization checks. `membership.site_url` and `membership.tiers_api_url` identify the separate private member service. Tier labels and prices are fetched from that service's Patreon-backed catalog. Exclusive content and `minimum_tier_id` metadata belong only in the private member repository; see [ADR 0016](docs/adr/0016-patreon-member-section.md).
 
 Certain presentation and asset behaviors can be controlled per-post via boolean front matter flags. These are opt-in / opt-out controls intended to keep pages minimal and purposeful.
 
 | Flag     | Type    | Default | Effect                                                                        | When to Use                                                          |
 |----------|---------|---------|-------------------------------------------------------------------------------|----------------------------------------------------------------------|
 | `no_toc` | boolean | `false` | Suppresses the right-hand Table of Contents card (`#table-of-contents-card`). | Very short posts (≤1 heading) or visual essays where TOC adds noise. |
+| `math` | boolean | `false` | Loads the shared MathJax v3 SVG renderer. The `mathjax` flag is also supported. | Pages with inline or displayed mathematical expressions. |
 | `mermaid` | boolean | `false` | Loads Mermaid diagram support and renders fenced code blocks beginning with ` ```mermaid ` or elements carrying a `data-mermaid` attribute. | Posts containing sequence, flow, graph, or state diagrams. |
 
 Example:
@@ -412,7 +470,8 @@ Notes:
 
 - `mermaid` must be explicitly set to render diagrams; otherwise the loader include is skipped (performance win on diagram-free pages).
 - `no_toc` accepts YAML boolean (`true`) or string `'true'`; layout logic treats either as enabled.
-- Future flags (candidate): `charts`, `diagram-libs`, `math` (currently always included) may adopt the same pattern.
+- `math: true` loads the existing MathJax include once in supported layouts, including the playground. Use `\(...\)` for inline math and `\[...\]` for display math; put expressions outside code blocks.
+- Future flags (candidate): `charts`, `diagram-libs` may adopt the same pattern.
 
 See ADR 0010 and ADR 0011 in `docs/adr/` for the rationale and architectural implications of these flags.
 
@@ -858,6 +917,19 @@ The homepage hero (image/video) is selected randomly on each load using a data-d
 
 If you extend the hero system, keep logic centralized in the include and data file—avoid scattering hero knowledge across layouts.
 
+## Inside AI
+
+[Inside AI](https://tools.tedt.org/inside-ai/) is maintained in
+[TedTschopp/tools.tedt.org](https://github.com/TedTschopp/tools.tedt.org), including
+its Svelte source, compiled browser files, tokenizer data, tests, and page shell.
+The [original architecture decision](docs/adr/0014-inside-ai-browser-explainer.md)
+remains as historical context. Refer to the Tools repository for active build instructions.
+
+The separate [model repository](https://github.com/TedTschopp/inside-ai-models)
+continues to serve the immutable model chunks. The model downloads only after an
+explicit user action; prompts are processed in the browser. Traveller tools remain
+in this repository at their existing addresses.
+
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
@@ -865,3 +937,21 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 ## Contact
 
 For questions or feedback, you can reach me via [Mastodon](https://twit.social/@tedt) or through the contact form on the site.
+
+### IndieWeb restoration
+
+Public article responses use a moderated static Webmention cache. See [IndieWeb operations](docs/indieweb.md) for refresh, approval, blocking, verified social links, delivery retries, and live qualification. The chronological microformats feed is `/updates/`.
+
+### IndieWeb publishing and reader tools
+
+[Publishing operations and account setup](docs/indieweb-publishing.md) documents
+Phase 2. The existing Micropub layout supports managed entries under
+`_posts/Micropub/` with a `micropub` identity/revision object and existing `mf-*`
+properties. `mastodon-syndicate: true` is required for managed entries to enter the
+existing Mastodon publication manifest; false is the default. Legacy entries
+keep their existing rendering and eligibility. Do not put drafts in public Git
+branches or artifacts. The separate media repository uses GitHub Pages only.
+
+## Shared Global Header
+
+The six-section header is maintained here and loaded by the participating tedt.org subdomains. Edit `_data/site_navigation.yml` for menu destinations and `_data/header_sites.yml` for host/section mapping. New landing pages use `section` metadata with the `global-section` layout. See [the embed and appearance contract](docs/global-header.md), and run `npm run test:global-header` after a Jekyll build.

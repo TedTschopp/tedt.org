@@ -102,7 +102,7 @@
     "date_modified": "2025-08-01T00:00:00-07:00",
     "date_published": "2025-08-01T00:00:00-07:00",
     "id": "/Academic-Critique-Content/",
-    "image": "https://tedt.org//img/prompts/academic-critique-template.png",
+    "image": "https://tedt.org//img/prompts/academic-critique-template.webp",
     "lastTootTimestamp": 1754936099914,
     "summary": "The “Academic Content Critique Template” is a comprehensive, structured framework designed for scholarly analysis and evaluation of academic papers, articles, and research content. This sophisticated prompt transforms users into academic reviewers, providing a systematic approach to critiquing scho…",
     "tags": [
@@ -320,7 +320,7 @@
     "date_modified": "2025-08-01T00:00:00-07:00",
     "date_published": "2025-08-01T00:00:00-07:00",
     "id": "/Critique-Content/",
-    "image": "/img/prompts/academic-critique-template.png",
+    "image": "/img/prompts/academic-critique-template.webp",
     "lastTootTimestamp": 1754807359034,
     "summary": "The “Academic Content Critique Template” is a comprehensive, structured framework designed for scholarly analysis and evaluation of academic papers, articles, and research content. This sophisticated prompt transforms users into academic reviewers, providing a systematic approach to critiquing scho…",
     "tags": [
@@ -1707,7 +1707,7 @@
     "date_modified": "2025-05-04T00:00:00-07:00",
     "date_published": "2025-05-04T00:00:00-07:00",
     "id": "/prompts/ai-tutoring-prompt-designer/",
-    "image": "/img/prompts/Immersive-AI-Simulation.png",
+    "image": "/img/prompts/Immersive-AI-Simulation.webp",
     "summary": "The AI Tutoring Prompt Designer empowers users to effectively create personalized AI tutoring dialogues, making it easier to teach and guide learners through mastering new concepts. It leverages open-ended questioning, adaptive support, and structured assessment techniques to help tutors identify l…",
     "tags": [
       "Tutoring",
@@ -1730,7 +1730,7 @@
     "date_modified": "2025-05-04T00:00:00-07:00",
     "date_published": "2025-05-04T00:00:00-07:00",
     "id": "/prompts/artistic-Analysis/",
-    "image": "/img/prompts/Artistic-Scholar.png",
+    "image": "/img/prompts/Artistic-Scholar.webp",
     "summary": "The Artistic Analysis Prompt offers users an expansive, scholarly, and culturally rich approach to interpreting artistic works across various mediums, including visual arts, literature, music, theater, film, and multimedia installations. It systematically unpacks artistic creations by examining the…",
     "tags": [
       "Art Analysis",
@@ -1753,7 +1753,7 @@
     "date_modified": "2025-08-19T00:00:00-07:00",
     "date_published": "2025-08-19T00:00:00-07:00",
     "id": "/prompts/business-case-and-requirements-assistant/",
-    "image": "https://tedt.org/img/prompts/Business-Case-Requirements-Assistant.png",
+    "image": "https://tedt.org/img/prompts/Business-Case-Requirements-Assistant.webp",
     "lastTootTimestamp": 1756417352587,
     "summary": "The Business Case &amp; Requirements Assistant equips Agile coaches, product managers, and enterprise architects to turn messy, high‑level ambitions into verifiable backlogs. It guides you to clarify intent, model users and personas, decompose into thin vertical slices, and express work as SMART us…",
     "tags": [
@@ -1836,7 +1836,7 @@
     "date_modified": "2025-07-25T00:00:00-07:00",
     "date_published": "2025-07-25T00:00:00-07:00",
     "id": "/prompts/midjourney-v7-prompt-template/",
-    "image": "/img/prompts/Image-Prompt-Engineering.png",
+    "image": "/img/prompts/Image-Prompt-Engineering.webp",
     "lastTootTimestamp": 1754829562919,
     "summary": "The Midjourney Version 7 Prompt Generator Template is an advanced, structured tool designed to help creatives and digital artists easily craft precise and effective prompts for generating high-quality AI-driven imagery. Utilizing a weighted system and clear, detailed formatting guidelines, this tem…",
     "tags": [
@@ -2189,7 +2189,7 @@
     "summary": "The Business Case &amp; Requirements Assistant equips Agile coaches, product managers, and enterprise architects to turn messy, high‑level ambitions into verifiable backlogs. It guides you to clarify intent, model users and personas, decompose into thin vertical slices, and express work as SMART us…",
     "content_text": "The Business Case &amp; Requirements Assistant equips Agile coaches, product managers, and enterprise architects to turn messy, high‑level ambitions into verifiable backlogs. It guides you to clarify intent, model users and personas, decompose into thin vertical slices, and express work as SMART user stories or system requirements. It also bakes in rigorous acceptance criteria plus fit‑for‑purpos… https://tedt.org/prompts/business-case-and-requirements-assistant/",
     "url": "https://tedt.org/prompts/business-case-and-requirements-assistant/",
-    "image": "https://tedt.org/img/prompts/Business-Case-Requirements-Assistant.png",
+    "image": "https://tedt.org/img/prompts/Business-Case-Requirements-Assistant.webp",
     "tags": [
       "Agile",
       "Product Management",
@@ -2335,7 +2335,7 @@
     "summary": "The “Academic Content Critique Template” is a comprehensive, structured framework designed for scholarly analysis and evaluation of academic papers, articles, and research content. This sophisticated prompt transforms users into academic reviewers, providing a systematic approach to critiquing scho…",
     "content_text": "The “Academic Content Critique Template” is a comprehensive, structured framework designed for scholarly analysis and evaluation of academic papers, articles, and research content. This sophisticated prompt transforms users into academic reviewers, providing a systematic approach to critiquing scholarly work with professional standards and detailed analytical frameworks. https://tedt.org/Academic-Critique-Content/",
     "url": "https://tedt.org/Academic-Critique-Content/",
-    "image": "https://tedt.org/img/prompts/academic-critique-template.png",
+    "image": "https://tedt.org/img/prompts/academic-critique-template.webp",
     "tags": [
       "Academic Writing",
       "Critique",
@@ -2364,7 +2364,7 @@
     "summary": "The Midjourney Version 7 Prompt Generator Template is an advanced, structured tool designed to help creatives and digital artists easily craft precise and effective prompts for generating high-quality AI-driven imagery. Utilizing a weighted system and clear, detailed formatting guidelines, this tem…",
     "content_text": "The Midjourney Version 7 Prompt Generator Template is an advanced, structured tool designed to help creatives and digital artists easily craft precise and effective prompts for generating high-quality AI-driven imagery. Utilizing a weighted system and clear, detailed formatting guidelines, this template ensures accurate communication of artistic intent, producing vivid and compelling images tailo… https://tedt.org/prompts/midjourney-v7-prompt-template/",
     "url": "https://tedt.org/prompts/midjourney-v7-prompt-template/",
-    "image": "https://tedt.org/img/prompts/Image-Prompt-Engineering.png",
+    "image": "https://tedt.org/img/prompts/Image-Prompt-Engineering.webp",
     "tags": [
       "Midjourney",
       "Image Generation"
@@ -2775,7 +2775,7 @@
     "summary": "A specialized prompt for ttrpg weapon descriptions with advanced AI capabilities and structured output formatting.",
     "content_text": "A specialized prompt for ttrpg weapon descriptions with advanced AI capabilities and structured output formatting. https://tedt.org/weapon-descriptions/",
     "url": "https://tedt.org/weapon-descriptions/",
-    "image": "https://tedt.org/img/prompts/TTRPG-Opening-Scene.png",
+    "image": "https://tedt.org/img/prompts/TTRPG-Opening-Scene.webp",
     "tags": [
       "Game Master",
       "TTRPG",
@@ -2823,7 +2823,7 @@
     "summary": "A specialized prompt for test analyst with advanced AI capabilities and structured output formatting.",
     "content_text": "A specialized prompt for test analyst with advanced AI capabilities and structured output formatting. https://tedt.org/testing-analyst/",
     "url": "https://tedt.org/testing-analyst/",
-    "image": "https://tedt.org/img/prompts/architecture-product-requirements-document.png",
+    "image": "https://tedt.org/img/prompts/architecture-product-requirements-document.webp",
     "tags": [
       "Requirements Engineering",
       "Architecture",
@@ -3407,7 +3407,7 @@
     "summary": "A specialized prompt for architecture product requirements document (prd) template 3 with advanced AI capabilities and structured output formatting.",
     "content_text": "A specialized prompt for architecture product requirements document (prd) template 3 with advanced AI capabilities and structured output formatting. https://tedt.org/product-requirements-document-prd-template-3/",
     "url": "https://tedt.org/product-requirements-document-prd-template-3/",
-    "image": "https://tedt.org/img/prompts/architecture-product-requirements-document.png",
+    "image": "https://tedt.org/img/prompts/architecture-product-requirements-document.webp",
     "tags": [
       "Product Management",
       "Requirements Engineering",
@@ -3770,7 +3770,7 @@
     "summary": "A specialized prompt for architecture product requirements document (prd) template 3 with advanced AI capabilities and structured output formatting.",
     "content_text": "A specialized prompt for architecture product requirements document (prd) template 3 with advanced AI capabilities and structured output formatting. https://tedt.org/prompts/product-requirements-document-prd-template-3/",
     "url": "https://tedt.org/prompts/product-requirements-document-prd-template-3/",
-    "image": "https://tedt.org/img/prompts/architecture-product-requirements-document.png",
+    "image": "https://tedt.org/img/prompts/architecture-product-requirements-document.webp",
     "tags": [
       "Product Management",
       "Requirements Engineering",
@@ -5285,5 +5285,479 @@
       "https://tschopp.net/users/Ted/statuses/117107973878117892"
     ],
     "lastTootTimestamp": 1786925871026
+  },
+  "https://tedt.org/Dev-Test-and-Prod-Still-Matter-What-Gets-Deployed-Has-Changed/": {
+    "id": "/Dev-Test-and-Prod-Still-Matter-What-Gets-Deployed-Has-Changed/",
+    "title": "Dev, Test, and Prod Still Matter: What Gets Deployed Has Changed",
+    "summary": "Dev, Test, and Prod still matter for AI agents, but promotion gates must now govern the artifact, authority, state, and evidence together.",
+    "content_text": "Dev, Test, and Prod still matter for AI agents, but promotion gates must now govern the artifact, authority, state, and evidence together. https://tedt.org/Dev-Test-and-Prod-Still-Matter-What-Gets-Deployed-Has-Changed/",
+    "url": "https://tedt.org/Dev-Test-and-Prod-Still-Matter-What-Gets-Deployed-Has-Changed/",
+    "image": "https://tedt.org/img/2026-08/Dev-Test-Prod-AI.webp",
+    "tags": [
+      "AI agents",
+      "agentic AI",
+      "software delivery",
+      "DevSecOps",
+      "environment promotion",
+      "AI governance",
+      "AI security",
+      "least privilege",
+      "state management",
+      "enterprise architecture"
+    ],
+    "date_published": "2026-08-22T08:00:00-07:00",
+    "date_modified": "2026-08-22T08:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117140491577788003"
+    ],
+    "lastTootTimestamp": 1787422051799
+  },
+  "https://tedt.org/Model-Portability-Is-Not-AI-Portability/": {
+    "id": "/Model-Portability-Is-Not-AI-Portability/",
+    "title": "Model Portability Is Not AI Portability",
+    "summary": "Large enterprises are learning how to switch models. Moving a working business process without losing quality, controls, or money is a different problem.",
+    "content_text": "Large enterprises are learning how to switch models. Moving a working business process without losing quality, controls, or money is a different problem. https://tedt.org/Model-Portability-Is-Not-AI-Portability/",
+    "url": "https://tedt.org/Model-Portability-Is-Not-AI-Portability/",
+    "image": "https://tedt.org/img/2026-08/The-System-Behind-the-Engine.webp",
+    "tags": [
+      "enterprise AI",
+      "AI portability",
+      "model portability",
+      "multi-model gateways",
+      "AI agent harness",
+      "AI governance",
+      "vendor lock-in",
+      "workflow portability",
+      "AI operating model",
+      "model migration",
+      "platform engineering",
+      "technology contracts"
+    ],
+    "date_published": "2026-08-28T09:00:00-07:00",
+    "date_modified": "2026-08-28T09:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117177351964959201"
+    ],
+    "lastTootTimestamp": 1787984496637
+  },
+  "https://tedt.org/The-Same-Model-Different-Rules/": {
+    "id": "/The-Same-Model-Different-Rules/",
+    "title": "The Same Model, Different Rules",
+    "summary": "AI procurement must define not only which model is approved, but also its access rules, data custody, interruption response, and exit arrangements.",
+    "content_text": "AI procurement must define not only which model is approved, but also its access rules, data custody, interruption response, and exit arrangements. https://tedt.org/The-Same-Model-Different-Rules/",
+    "url": "https://tedt.org/The-Same-Model-Different-Rules/",
+    "image": "https://tedt.org/img/2026-09/iPhone-Pearl.webp",
+    "tags": [
+      "enterprise AI",
+      "AI procurement",
+      "AI governance",
+      "model access",
+      "operational resilience",
+      "service continuity",
+      "vendor risk",
+      "data custody",
+      "access controls",
+      "AI portability"
+    ],
+    "date_published": "2026-09-05T09:00:00-07:00",
+    "date_modified": "2026-09-05T09:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117221318657748850"
+    ],
+    "lastTootTimestamp": 1788655375112
+  },
+  "https://tedt.org/Energy-and-Water-Usage-for-Models/": {
+    "id": "/Energy-and-Water-Usage-for-Models/",
+    "title": "How Much Energy and Water Does AI Use?",
+    "summary": "AI uses electricity and water, but the impact depends on the task, the model, and the facility. Familiar comparisons help explain the scale.",
+    "content_text": "AI uses electricity and water, but the impact depends on the task, the model, and the facility. Familiar comparisons help explain the scale. https://tedt.org/Energy-and-Water-Usage-for-Models/",
+    "url": "https://tedt.org/Energy-and-Water-Usage-for-Models/",
+    "image": "https://tedt.org/img/2026-09/Energy-and-Water-Usage-for-Models.webp",
+    "tags": [
+      "AI energy use",
+      "AI water use",
+      "model training",
+      "AI inference",
+      "data centers",
+      "cooling",
+      "heat recovery",
+      "sustainability"
+    ],
+    "date_published": "2026-09-06T00:00:00-07:00",
+    "date_modified": "2026-09-06T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117228352294276724"
+    ],
+    "lastTootTimestamp": 1788762699966
+  },
+  "https://tedt.org/slides/openai-hugging-face-wiki/": {
+    "id": "/slides/openai-hugging-face-wiki/",
+    "title": "OpenAI, Hugging Face & Wikis: Recent Developments",
+    "summary": "",
+    "content_text": "https://tedt.org/slides/openai-hugging-face-wiki/",
+    "url": "https://tedt.org/slides/openai-hugging-face-wiki/",
+    "image": "https://tedt.org/slides/decks/openai-hugging-face-wiki/slide-preview.png",
+    "date_published": "2026-09-10T00:00:00-07:00",
+    "date_modified": "2026-09-10T00:00:00-07:00",
+    "author": {
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/profile/",
+      "uri": "https://tedt.org/profile/",
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "givenname": "Ted",
+      "familyname": "Tschopp",
+      "othernames": "Þeodor Tʃopp | टेड चप | Фёдор Чоп | تد شُپ | Թեդ Չոպպ | Ted Çop | டெட் சாப் | טעד טשאָפּ | Τεντ Τσοπ | 테드 촙 | 特德·察普 | テッド・チョッパ | ტედ ჩოპი | เท็ด ชอพ | ເທດ ຊອບ | ടെഡ് ചോപ്പ് | টেড চপ | ཏེཌ་ ཅོཔ། | ቴድ ቾፕ | ᏖᏗ ᏦᏇ | ᛏᛖᛞ ᛏᛋᚲᛟᛈᛈ | 𐌀𐌄𐌃 𐌕𐌔𐌂𐌏𐌐𐌐 | Ⱅⰵⰴ ⱌⱁⱂⱂ | ܬܝܕ ܟܘܦ | ᠲᠡᠳᠡᠳ ᠴᠣᠫ | ᑌᑎ ᒍᐳᐱ | ꕚꔳ ꗍꖛ | ߕߋߘ ߞߐߔߔ | 𐔓𐔖𐔆 𐔓𐔀𐔚𐔚 | 𐎚𐎄𐎆 𐎚𐎌𐎒𐎒 | 𐎄𐎓𐎆 𐎚𐎔𐎒𐎒 | 𐤕𐤄𐤃 𐤕𐤔𐤐𐤐 | 𐤕𐤃𐤄 𐤕𐤔𐤏𐤐 | 𐎚𐎄𐎆 𐎚𐎘𐎔𐎔 | 𒋼𒁺𒁍 𒋼𒊭𒉺𒉺 | 𓏏𓂧𓂝 𓏏𓊃𓍿𓊪 | ⲧⲉⲇ ⲧϣⲟⲡⲡ | 𐌕𐌄𐌃 𐌕𐌔𐌎𐌐𐌐 | 𐤈𐤃𐤄 𐤈𐤔𐤐𐤐 | 𐌕𐌄𐌃 𐌕𐌔𐌏𐌐𐌐 | 𐌕𐌄𐌃 𐌕𐌔𐌐𐌐 | 𐎄𐎕𐎆 𐎚𐎑𐎔𐎔 | 𐔓𐔖𐔆 𐔓𐔀𐔚𐔚 | 𐀳𐀂𐀅 𐀳𐀴𐀞 | 𐱃𐰀𐰓 𐱃𐰴𐰯 | 𑀢𑁂𑀤𑁆 𑀘𑁄𑀧𑁆 | 𐨟𐨂𐨡 𐨖𐨎𐨿 | 𐦚𐦱𐦟 𐦚𐦷𐦣 | 𐭓𐭐𐭃 𐭓𐭱𐭕𐭕 | 𐭲𐭩𐭣 𐭲𐭱𐭯𐭯 | ᚈᚓᚇ ᚈᚄᚉᚑᚚᚚ | 𒋼𒁺𒁍 𒋼𒊭𒉺𒉺 | ᛏᛖᛞ ᛏᛋᚲᛟᛈᛈ | تيد تشوب | ટેડ ચોક્પ | ਟੇਡ ਚੋਪ | ಟೆಡ್ ಚೊಪ್ | ටෙඩ් චොප් | တက် ချော့ပ် | តេដ ឆប | ꦠꦺꦢ꧀ ꦕꦺꦴꦥ꧀ | ᬢᭂᬤ᭄ ᬘᭀᬧ᭄ | ᜆᜒᜇ᜔ ᜆ᜔ᜐᜓᜉ᜔ | ᏖᏗ ᏣᏊ | ꄊꄮ ꍏꀠ | ଟେଡ୍ ଚୋପ୍ | ⵜⴻⴷ ⵛⵓⵒ | 𐐓𐐯𐐼 𐐟𐐙𐐱𐐹 | 𐑑𐑧𐑛 𐑗𐑪𐑐 | 𐘳𐘂𐘅 𐘳𐘴𐘞 | 𐠔𐠁𐠊 𐠔𐠷𐠡 | 𐊗𐊁𐊅 𐊗𐊐𐊓 | 𐊴𐊭𐊺 𐊴𐋄𐊸 | 𐢞𐢉𐢅 𐢞𐢝𐢘 | ࠕࠄࠃ ࠕࠔࠐࠐ | 𐫤𐫏𐫝 𐫤𐫘𐫖 | ꡈꡦ ꡐꡡꡌ | ꯇꯦꯗ ꯆꯣꯄ | ꨓꨯꨕ ꨌꨱꨚ | ᨲᩮᨯ᩠ ᨩᩮᩫ᩠ | ꪔꫀꪒ ꪊꪮꪚ | ᯖᯩᯑ᯲ ᯙᯬᯇ᯲ | ꥆꥍꤴ ꥓ꥏꥒ | ᨈᨙᨉᨛ ᨌᨚᨄᨛ | ᮒᮨᮓ᮪ ᮎᮧᮕ᮪ | ᜦᜒᜇ᜴ ᜰᜳᜉ᜴ | ᝆᝒᝇ᝔ ᝌᝓᝉ᝔ | ꠔꠦꠖ ꠌꠥꠙ | 𑂞𑂵𑂠 𑂒𑂷𑂣 | 𑆠𑆼𑆢𑇀 𑆖𑆾𑆥𑇀 | 𑚔𑚵𑚖 𑚏𑚴𑚞 | 𑲌𑲹𑲏 𑱰𑲿𑱱 | 𑊢𑋐𑊦 𑊓𑋒𑊪 | 𑈋𑈸𑈍𑈴 𑈑𑈺𑈞𑈴 | 𑅐𑅬𑅒 𑅘𑅺𑅛 | 𑘝𑘿𑘟 𑘓𑘽𑘨 | 𑜔𑜦𑜕 𑜒𑜩𑜞 | 𑣕𑣈𑣙 𑣌𑣏𑣗 | 𞠔𞠀𞠙 𞠌𞠁𞠖 | 𑫎𑫟𑫒 𑫏𑫝𑫐 | 𐓰𐒰𐓈 𐓍𐒷𐓄 | 𞤚𞤫𞤣 𞤷𞤮𞥄 | 𖫐𖫪𖫓 𖫗𖫩𖫞 | 𛰙𛱎𛰣 𛲄𛱖𛱐 |  ",
+      "biography": [
+        "I'm **Ted Tschopp**, a Senior Enterprise Architect based in Los Angeles, working at the intersection of **enterprise architecture, artificial intelligence, software strategy, and digital automation**.",
+        "At **Southern California Edison**, I help shape the architecture strategy for AI, software, and enterprise products that support one of the nation’s largest electric utilities. My work sits where **strategy meets execution**: platforms, guardrails, operating models, governance, risk, developer experience, and the practical realities of making ambitious technology useful, resilient, and sustainable inside a large organization.",
+        "I've spent **25+ years at SCE** helping teams navigate complex technology change. The part of enterprise architecture I care about most is not the diagram. It is the design discipline that makes systems usable, governable, sustainable, and welcoming for the people who depend on them and the teams who build them.",
+        "Before joining Edison, I owned a business featured in *Wired Magazine*, founded one of the largest J.R.R. Tolkien community websites, and worked in automotive market research. That mix of technology, storytelling, community-building, and analysis still shapes how I think about systems today.",
+        "I love working in technology because it lets me watch the future arrive in real time. Some of the things I have worked on were science fiction when I was in school. Now they are platform problems, governance problems, people problems, and architecture problems — which is where the interesting work begins.",
+        "Unless otherwise stated, everything here reflects my own views."
+      ],
+      "email": "ted@tschopp.org",
+      "phonenumber": null,
+      "keybaseio_username": "tedtschopp",
+      "twitter_username": "TedTschopp",
+      "twitter": "TedTschopp",
+      "github_username": "TedTschopp",
+      "linkedin_username": "tedtschopp",
+      "facebook_username": "ted.tschopp",
+      "google_username": "TedTschopp",
+      "youtube_username": "TedTschopp",
+      "pinterest_username": "TedTschopp",
+      "reddit_username": "tedtschopp",
+      "instagram_username": "tedtschopp",
+      "quora_username": "Ted-Tschopp",
+      "indiewebcamp_username": "Www.tedt.org",
+      "mastodon_username": "TedT@twit.social",
+      "mastodon_user_id": 109286944787814820,
+      "threads_username": "TedTschopp@threads.net",
+      "same_as": [
+        "https://www.linkedin.com/in/tedtschopp",
+        "https://github.com/TedTschopp",
+        "https://twit.social/@TedT",
+        "https://bsky.app/profile/tedt.org",
+        "https://twitter.com/TedTschopp",
+        "https://www.youtube.com/channel/UC4Q8pXroTVyXrIxg2u82pwg"
+      ],
+      "knows_about": [
+        "Enterprise architecture",
+        "Enterprise artificial intelligence",
+        "AI governance",
+        "Software and platform strategy",
+        "Digital automation",
+        "Technology-enabled organizational change",
+        "Digital communities and storytelling",
+        "Swiss folklore",
+        "Tabletop role-playing game design"
+      ],
+      "works_for": {
+        "name": "Southern California Edison",
+        "url": "https://www.sce.com/"
+      }
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117249612253704251"
+    ],
+    "lastTootTimestamp": 1789087101174
+  },
+  "https://tedt.org/Beyond-the-Mirror/": {
+    "id": "/Beyond-the-Mirror/",
+    "title": "Beyond the Mirror: Principles for Work in the Age of AI",
+    "summary": "AI can take on more information work, but it cannot decide what work should mean for people. This manifesto argues for shared purpose, a living commons, coordinated autonomy, and shared gains as the foundations of communal work.",
+    "content_text": "AI can take on more information work, but it cannot decide what work should mean for people. This manifesto argues for shared purpose, a living commons, coordinated autonomy, and shared gains as the foundations of communal work. https://tedt.org/Beyond-the-Mirror/",
+    "url": "https://tedt.org/Beyond-the-Mirror/",
+    "image": "https://tedt.org/img/2026-09/Thru-the-Mirror-The-Future-of-work.webp",
+    "tags": [
+      "future of work",
+      "human-ai collaboration",
+      "knowledge commons",
+      "organizational design",
+      "coordinated autonomy",
+      "shared gains",
+      "community"
+    ],
+    "date_published": "2026-09-11T00:00:00-07:00",
+    "date_modified": "2026-09-11T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117256625909083676"
+    ],
+    "lastTootTimestamp": 1789194121044
+  },
+  "https://tedt.org/When-AI-Evaluators-Also-Sell-AI-Adoption/": {
+    "id": "/When-AI-Evaluators-Also-Sell-AI-Adoption/",
+    "title": "When AI Evaluators Also Sell AI Adoption",
+    "summary": "When an AI evaluator also sells adoption, buyers need evidence that inconvenient findings can reach decision-makers and change a deployment decision.",
+    "content_text": "When an AI evaluator also sells adoption, buyers need evidence that inconvenient findings can reach decision-makers and change a deployment decision. https://tedt.org/When-AI-Evaluators-Also-Sell-AI-Adoption/",
+    "url": "https://tedt.org/When-AI-Evaluators-Also-Sell-AI-Adoption/",
+    "image": "https://tedt.org/img/2026-09/AI-Evaluators-Selling-Adoption.webp",
+    "tags": [
+      "AI evaluation",
+      "AI governance",
+      "AI safety",
+      "embedded evaluation",
+      "evaluator independence",
+      "enterprise procurement",
+      "Anthropic",
+      "Accenture"
+    ],
+    "date_published": "2026-09-19T00:00:00-07:00",
+    "date_modified": "2026-09-19T00:00:00-07:00",
+    "author": {
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117299068280344554"
+    ],
+    "lastTootTimestamp": 1789841740223
+  },
+  "https://tedt.org/When-AI-Moves-Faster-Than-the-Organization/": {
+    "id": "/When-AI-Moves-Faster-Than-the-Organization/",
+    "title": "When AI Moves Faster Than the Organization",
+    "summary": "We should evaluate the capability of the organization we are assembling around AI, including the people who remain responsible for its work.",
+    "content_text": "We should evaluate the capability of the organization we are assembling around AI, including the people who remain responsible for its work. https://tedt.org/When-AI-Moves-Faster-Than-the-Organization/",
+    "url": "https://tedt.org/When-AI-Moves-Faster-Than-the-Organization/",
+    "image": "https://tedt.org/img/2026-09/Lego-cat-story.webp",
+    "tags": [
+      "enterprise AI",
+      "agentic AI",
+      "collective intelligence",
+      "operating model",
+      "scenario planning",
+      "AI governance",
+      "value stream",
+      "evidence-based evaluation"
+    ],
+    "date_published": "2026-09-26T00:00:00-07:00",
+    "date_modified": "2026-09-26T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117340242152872389"
+    ],
+    "lastTootTimestamp": 1790470003676
+  },
+  "https://tedt.org/This-Isnt-a-Storm-This-Is-the-Weather/": {
+    "id": "/This-Isnt-a-Storm-This-Is-the-Weather/",
+    "title": "This Isn't a Storm. This Is the Weather.",
+    "summary": "We are preparing for a storm when we should be learning to operate in the new weather.",
+    "content_text": "We are preparing for a storm when we should be learning to operate in the new weather. https://tedt.org/This-Isnt-a-Storm-This-Is-the-Weather/",
+    "url": "https://tedt.org/This-Isnt-a-Storm-This-Is-the-Weather/",
+    "image": "https://tedt.org/img/2026-09/Weather-vs-Storm.webp",
+    "tags": [
+      "Sophocles",
+      "Antigone",
+      "leadership",
+      "organizational change",
+      "AI adoption",
+      "operating model",
+      "adaptability"
+    ],
+    "date_published": "2026-09-28T00:00:00-07:00",
+    "date_modified": "2026-09-28T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117351545742869793"
+    ],
+    "lastTootTimestamp": 1790642482729
+  },
+  "https://tedt.org/The-Future-of-Corporate-Work/": {
+    "id": "/The-Future-of-Corporate-Work/",
+    "title": "The Future of Corporate Work",
+    "summary": "AI makes some forms of execution more abundant, increasing the importance of the systems that turn execution into accepted outcomes.",
+    "content_text": "AI makes some forms of execution more abundant, increasing the importance of the systems that turn execution into accepted outcomes. https://tedt.org/The-Future-of-Corporate-Work/",
+    "url": "https://tedt.org/The-Future-of-Corporate-Work/",
+    "image": "https://tedt.org/img/2026-10/Human%20Judgment%20Through%20the%20Red%20Aperture.webp",
+    "tags": [
+      "future of work",
+      "Information Age",
+      "AI agents",
+      "AI governance",
+      "human judgment",
+      "operating model",
+      "accepted outcomes"
+    ],
+    "date_published": "2026-10-03T00:00:00-07:00",
+    "date_modified": "2026-10-03T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117378462940704906"
+    ],
+    "lastTootTimestamp": 1791053206591
+  },
+  "https://tedt.org/Makers-vs-Spectators/": {
+    "id": "/Makers-vs-Spectators/",
+    "title": "Makers vs. Spectators: Five Skills for 2027",
+    "summary": "Five skills help make that movement possible: taste, agency, focus, resourcefulness, and follow-through. Each shapes how a person sees the world. Each also shapes what that person leaves in it.",
+    "content_text": "Five skills help make that movement possible: taste, agency, focus, resourcefulness, and follow-through. Each shapes how a person sees the world. Each also shapes what that person leaves in it. https://tedt.org/Makers-vs-Spectators/",
+    "url": "https://tedt.org/Makers-vs-Spectators/",
+    "image": "https://tedt.org/img/2026-10/00-makers-vs-spectators.webp",
+    "tags": [
+      "enterprise AI",
+      "makers",
+      "taste",
+      "agency",
+      "focus",
+      "resourcefulness",
+      "follow-through",
+      "professional development"
+    ],
+    "date_published": "2026-10-11T00:00:00-07:00",
+    "date_modified": "2026-10-11T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117425180665283202"
+    ],
+    "lastTootTimestamp": 1791766062482
+  },
+  "https://tedt.org/The-Last-Maintenance-Window/": {
+    "id": "/The-Last-Maintenance-Window/",
+    "title": "The Last Maintenance Window",
+    "summary": "A cooperative map-drawing game about patching servers, rebuilding IT systems, and keeping essential services running before general intelligence arrives.",
+    "content_text": "A cooperative map-drawing game about patching servers, rebuilding IT systems, and keeping essential services running before general intelligence arrives. https://tedt.org/The-Last-Maintenance-Window/",
+    "url": "https://tedt.org/The-Last-Maintenance-Window/",
+    "image": "https://tedt.org/img/2026-10/The%20last%20maintenance%20window.webp",
+    "tags": [
+      "AI",
+      "tabletop game",
+      "cybersecurity",
+      "enterprise architecture",
+      "playtest"
+    ],
+    "date_published": "2026-10-11T20:01:30-07:00",
+    "date_modified": "2026-10-11T20:01:30-07:00",
+    "author": {
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/profile/",
+      "uri": "https://tedt.org/profile/",
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "givenname": "Ted",
+      "familyname": "Tschopp",
+      "othernames": "Þeodor Tʃopp | टेड चप | Фёдор Чоп | تد شُپ | Թեդ Չոպպ | Ted Çop | டெட் சாப் | טעד טשאָפּ | Τεντ Τσοπ | 테드 촙 | 特德·察普 | テッド・チョッパ | ტედ ჩოპი | เท็ด ชอพ | ເທດ ຊອບ | ടെഡ് ചോപ്പ് | টেড চপ | ཏེཌ་ ཅོཔ། | ቴድ ቾፕ | ᏖᏗ ᏦᏇ | ᛏᛖᛞ ᛏᛋᚲᛟᛈᛈ | 𐌀𐌄𐌃 𐌕𐌔𐌂𐌏𐌐𐌐 | Ⱅⰵⰴ ⱌⱁⱂⱂ | ܬܝܕ ܟܘܦ | ᠲᠡᠳᠡᠳ ᠴᠣᠫ | ᑌᑎ ᒍᐳᐱ | ꕚꔳ ꗍꖛ | ߕߋߘ ߞߐߔߔ | 𐔓𐔖𐔆 𐔓𐔀𐔚𐔚 | 𐎚𐎄𐎆 𐎚𐎌𐎒𐎒 | 𐎄𐎓𐎆 𐎚𐎔𐎒𐎒 | 𐤕𐤄𐤃 𐤕𐤔𐤐𐤐 | 𐤕𐤃𐤄 𐤕𐤔𐤏𐤐 | 𐎚𐎄𐎆 𐎚𐎘𐎔𐎔 | 𒋼𒁺𒁍 𒋼𒊭𒉺𒉺 | 𓏏𓂧𓂝 𓏏𓊃𓍿𓊪 | ⲧⲉⲇ ⲧϣⲟⲡⲡ | 𐌕𐌄𐌃 𐌕𐌔𐌎𐌐𐌐 | 𐤈𐤃𐤄 𐤈𐤔𐤐𐤐 | 𐌕𐌄𐌃 𐌕𐌔𐌏𐌐𐌐 | 𐌕𐌄𐌃 𐌕𐌔𐌐𐌐 | 𐎄𐎕𐎆 𐎚𐎑𐎔𐎔 | 𐔓𐔖𐔆 𐔓𐔀𐔚𐔚 | 𐀳𐀂𐀅 𐀳𐀴𐀞 | 𐱃𐰀𐰓 𐱃𐰴𐰯 | 𑀢𑁂𑀤𑁆 𑀘𑁄𑀧𑁆 | 𐨟𐨂𐨡 𐨖𐨎𐨿 | 𐦚𐦱𐦟 𐦚𐦷𐦣 | 𐭓𐭐𐭃 𐭓𐭱𐭕𐭕 | 𐭲𐭩𐭣 𐭲𐭱𐭯𐭯 | ᚈᚓᚇ ᚈᚄᚉᚑᚚᚚ | 𒋼𒁺𒁍 𒋼𒊭𒉺𒉺 | ᛏᛖᛞ ᛏᛋᚲᛟᛈᛈ | تيد تشوب | ટેડ ચોક્પ | ਟੇਡ ਚੋਪ | ಟೆಡ್ ಚೊಪ್ | ටෙඩ් චොප් | တက် ချော့ပ် | តេដ ឆប | ꦠꦺꦢ꧀ ꦕꦺꦴꦥ꧀ | ᬢᭂᬤ᭄ ᬘᭀᬧ᭄ | ᜆᜒᜇ᜔ ᜆ᜔ᜐᜓᜉ᜔ | ᏖᏗ ᏣᏊ | ꄊꄮ ꍏꀠ | ଟେଡ୍ ଚୋପ୍ | ⵜⴻⴷ ⵛⵓⵒ | 𐐓𐐯𐐼 𐐟𐐙𐐱𐐹 | 𐑑𐑧𐑛 𐑗𐑪𐑐 | 𐘳𐘂𐘅 𐘳𐘴𐘞 | 𐠔𐠁𐠊 𐠔𐠷𐠡 | 𐊗𐊁𐊅 𐊗𐊐𐊓 | 𐊴𐊭𐊺 𐊴𐋄𐊸 | 𐢞𐢉𐢅 𐢞𐢝𐢘 | ࠕࠄࠃ ࠕࠔࠐࠐ | 𐫤𐫏𐫝 𐫤𐫘𐫖 | ꡈꡦ ꡐꡡꡌ | ꯇꯦꯗ ꯆꯣꯄ | ꨓꨯꨕ ꨌꨱꨚ | ᨲᩮᨯ᩠ ᨩᩮᩫ᩠ | ꪔꫀꪒ ꪊꪮꪚ | ᯖᯩᯑ᯲ ᯙᯬᯇ᯲ | ꥆꥍꤴ ꥓ꥏꥒ | ᨈᨙᨉᨛ ᨌᨚᨄᨛ | ᮒᮨᮓ᮪ ᮎᮧᮕ᮪ | ᜦᜒᜇ᜴ ᜰᜳᜉ᜴ | ᝆᝒᝇ᝔ ᝌᝓᝉ᝔ | ꠔꠦꠖ ꠌꠥꠙ | 𑂞𑂵𑂠 𑂒𑂷𑂣 | 𑆠𑆼𑆢𑇀 𑆖𑆾𑆥𑇀 | 𑚔𑚵𑚖 𑚏𑚴𑚞 | 𑲌𑲹𑲏 𑱰𑲿𑱱 | 𑊢𑋐𑊦 𑊓𑋒𑊪 | 𑈋𑈸𑈍𑈴 𑈑𑈺𑈞𑈴 | 𑅐𑅬𑅒 𑅘𑅺𑅛 | 𑘝𑘿𑘟 𑘓𑘽𑘨 | 𑜔𑜦𑜕 𑜒𑜩𑜞 | 𑣕𑣈𑣙 𑣌𑣏𑣗 | 𞠔𞠀𞠙 𞠌𞠁𞠖 | 𑫎𑫟𑫒 𑫏𑫝𑫐 | 𐓰𐒰𐓈 𐓍𐒷𐓄 | 𞤚𞤫𞤣 𞤷𞤮𞥄 | 𖫐𖫪𖫓 𖫗𖫩𖫞 | 𛰙𛱎𛰣 𛲄𛱖𛱐 |  ",
+      "biography": [
+        "I'm **Ted Tschopp**, a Senior Enterprise Architect based in Los Angeles, working at the intersection of **enterprise architecture, artificial intelligence, software strategy, and digital automation**.",
+        "At **Southern California Edison**, I help shape the architecture strategy for AI, software, and enterprise products that support one of the nation’s largest electric utilities. My work sits where **strategy meets execution**: platforms, guardrails, operating models, governance, risk, developer experience, and the practical realities of making ambitious technology useful, resilient, and sustainable inside a large organization.",
+        "I've spent **25+ years at SCE** helping teams navigate complex technology change. The part of enterprise architecture I care about most is not the diagram. It is the design discipline that makes systems usable, governable, sustainable, and welcoming for the people who depend on them and the teams who build them.",
+        "Before joining Edison, I owned a business featured in *Wired Magazine*, founded one of the largest J.R.R. Tolkien community websites, and worked in automotive market research. That mix of technology, storytelling, community-building, and analysis still shapes how I think about systems today.",
+        "I love working in technology because it lets me watch the future arrive in real time. Some of the things I have worked on were science fiction when I was in school. Now they are platform problems, governance problems, people problems, and architecture problems — which is where the interesting work begins.",
+        "Unless otherwise stated, everything here reflects my own views."
+      ],
+      "email": "ted@tschopp.org",
+      "phonenumber": null,
+      "keybaseio_username": "tedtschopp",
+      "twitter_username": "TedTschopp",
+      "twitter": "TedTschopp",
+      "github_username": "TedTschopp",
+      "linkedin_username": "tedtschopp",
+      "facebook_username": "ted.tschopp",
+      "google_username": "TedTschopp",
+      "youtube_username": "TedTschopp",
+      "pinterest_username": "TedTschopp",
+      "reddit_username": "tedtschopp",
+      "instagram_username": "tedtschopp",
+      "quora_username": "Ted-Tschopp",
+      "indiewebcamp_username": "Www.tedt.org",
+      "mastodon_username": "TedT@twit.social",
+      "mastodon_user_id": 109286944787814820,
+      "threads_username": "TedTschopp@threads.net",
+      "same_as": [
+        "https://www.linkedin.com/in/tedtschopp",
+        "https://github.com/TedTschopp",
+        "https://twit.social/@TedT",
+        "https://bsky.app/profile/tedt.org",
+        "https://twitter.com/TedTschopp",
+        "https://www.youtube.com/channel/UC4Q8pXroTVyXrIxg2u82pwg"
+      ],
+      "knows_about": [
+        "Enterprise architecture",
+        "Enterprise artificial intelligence",
+        "AI governance",
+        "Software and platform strategy",
+        "Digital automation",
+        "Technology-enabled organizational change",
+        "Digital communities and storytelling",
+        "Swiss folklore",
+        "Tabletop role-playing game design"
+      ],
+      "works_for": {
+        "name": "Southern California Edison",
+        "url": "https://www.sce.com/"
+      }
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117426562292648666"
+    ],
+    "lastTootTimestamp": 1791787144456
+  },
+  "https://tedt.org/The-Business-Transformation-Has-Become-a-Software-Process/": {
+    "id": "/The-Business-Transformation-Has-Become-a-Software-Process/",
+    "title": "The Business Transformation has become a Software Process",
+    "summary": "Business transformation depends on the ability to keep changing software. AI changes the development process, but maintenance, testing, and team learning remain continuing responsibilities.",
+    "content_text": "Business transformation depends on the ability to keep changing software. AI changes the development process, but maintenance, testing, and team learning remain continuing responsibilities. https://tedt.org/The-Business-Transformation-Has-Become-a-Software-Process/",
+    "url": "https://tedt.org/The-Business-Transformation-Has-Become-a-Software-Process/",
+    "image": "https://tedt.org/img/2026-10/Software-Foundation.webp",
+    "tags": [
+      "business transformation",
+      "software development",
+      "AI coding agents",
+      "software maintenance",
+      "specification-driven development",
+      "software testing",
+      "engineering leadership",
+      "team learning"
+    ],
+    "date_published": "2026-10-17T00:00:00-07:00",
+    "date_modified": "2026-10-17T00:00:00-07:00",
+    "author": {
+      "avatar": "https://secure.gravatar.com/avatar/a76b4d6291cecb3a738896a971bfb903?s=512&d=mp&r=g",
+      "name": "Ted Tschopp",
+      "url": "https://tedt.org/"
+    },
+    "toots": [
+      "https://tschopp.net/users/Ted/statuses/117457611158583035"
+    ],
+    "lastTootTimestamp": 1792260912554
   }
 }

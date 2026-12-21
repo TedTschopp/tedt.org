@@ -316,6 +316,7 @@ Thumbs.db
 _site/
 .sass-cache/
 .jekyll-cache/
+/cache/webmention-incoming.json
 .jekyll-metadata
 Logs/
 .playwright-mcp/
@@ -336,3 +337,6 @@ vendor/cache/
 .squad/.scratch/
 # Squad: SubSquad activation file (local to this machine)
 .squad-workstream
+
+# Inside AI browser acceptance screenshots and traces
+test-results/
