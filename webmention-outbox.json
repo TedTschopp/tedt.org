@@ -1229,13 +1229,13 @@
         },
         "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=102": {
           "state": "retry",
-          "attempts": 3,
-          "next_attempt": "2026-12-22T13:37:13+00:00"
+          "attempts": 4,
+          "next_attempt": "2026-12-23T01:16:26+00:00"
         },
         "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=56": {
           "state": "retry",
-          "attempts": 3,
-          "next_attempt": "2026-12-22T13:37:13+00:00"
+          "attempts": 4,
+          "next_attempt": "2026-12-23T01:16:26+00:00"
         },
         "https://www.bondcap.com/reports/tai/": {
           "state": "unsupported",
