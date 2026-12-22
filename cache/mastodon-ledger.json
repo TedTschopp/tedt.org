@@ -10693,12 +10693,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "071058abfad06672eb5007b1fab251b2e7d09b95d83fb04f126cae78b83b52d8",
-        "kind": "archive",
-        "started_at": "2026-12-22T23:25:27Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-22T23:25:50.417Z",
+          "id": "117832545102565430",
+          "url": "https://tschopp.net/@Ted/117832545102565430"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10706,8 +10707,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Farmbot-Ecology-Bot--Garden.md"
       ],
-      "state": "uncertain",
-      "title": "Farmbot «Ecology Bot - Garden»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-22T23:25:50.417Z",
+        "id": "117832545102565430",
+        "url": "https://tschopp.net/@Ted/117832545102565430"
+      },
+      "title": "Farmbot «Ecology Bot - Garden»",
+      "verified_at": "2026-12-22T23:25:27Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fashen.html": {
       "aliases": [
@@ -29218,7 +29225,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-22T18:19:43.587Z",
+  "last_publication_at": "2026-12-22T23:25:50.417Z",
   "last_reconciliation_at": "2026-12-22T23:25:27Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 398,
@@ -31334,6 +31341,14 @@
       "kind": "archive",
       "operation": "e53c46a0424ce82ecc80dd4c025894c2b5fa87c323a71dfb0f0c22b3aae7f80f",
       "url": "https://tschopp.net/@Ted/117831341413899483"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Farmbot-Ecology-Bot-Garden.html",
+      "created_at": "2026-12-22T23:25:50.417Z",
+      "id": "117832545102565430",
+      "kind": "archive",
+      "operation": "071058abfad06672eb5007b1fab251b2e7d09b95d83fb04f126cae78b83b52d8",
+      "url": "https://tschopp.net/@Ted/117832545102565430"
     }
   ],
   "run_count": 670,
