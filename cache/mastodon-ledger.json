@@ -10804,12 +10804,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "ed5582df9bdbb8f0670f449334d56af7a624c4978ef88c0b7f66f284b2551b8b",
-        "kind": "archive",
-        "started_at": "2026-12-23T17:42:06Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-23T17:42:33.343Z",
+          "id": "117836857562983978",
+          "url": "https://tschopp.net/@Ted/117836857562983978"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10817,8 +10818,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fear-Deer-Chessex.md"
       ],
-      "state": "uncertain",
-      "title": "Fear Deer «Chessex»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-23T17:42:33.343Z",
+        "id": "117836857562983978",
+        "url": "https://tschopp.net/@Ted/117836857562983978"
+      },
+      "title": "Fear Deer «Chessex»",
+      "verified_at": "2026-12-23T17:42:06Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Feathered-Love-Kiikce.html": {
       "aliases": [
@@ -29260,7 +29267,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-23T10:50:58.798Z",
+  "last_publication_at": "2026-12-23T17:42:33.343Z",
   "last_reconciliation_at": "2026-12-23T17:42:06Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 401,
@@ -31400,6 +31407,14 @@
       "kind": "archive",
       "operation": "6d5ceeead13bf72cad699038ac25ff1382fe50568b97b4de3316d35ae1b57e47",
       "url": "https://tschopp.net/@Ted/117835239181375845"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fear-Deer-Chessex.html",
+      "created_at": "2026-12-23T17:42:33.343Z",
+      "id": "117836857562983978",
+      "kind": "archive",
+      "operation": "ed5582df9bdbb8f0670f449334d56af7a624c4978ef88c0b7f66f284b2551b8b",
+      "url": "https://tschopp.net/@Ted/117836857562983978"
     }
   ],
   "run_count": 673,
