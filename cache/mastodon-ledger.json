@@ -10841,12 +10841,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "de798dd94e6d6dc6149fb45bb6a0dcade0d696b9ba85c56afa090b22b0dfde78",
-        "kind": "archive",
-        "started_at": "2026-12-23T22:15:11Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-23T22:15:32.006Z",
+          "id": "117837930955094789",
+          "url": "https://tschopp.net/@Ted/117837930955094789"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10854,8 +10855,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Feathered-Love-Kiikce.md"
       ],
-      "state": "uncertain",
-      "title": "Feathered Love «Kiikce»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-23T22:15:32.006Z",
+        "id": "117837930955094789",
+        "url": "https://tschopp.net/@Ted/117837930955094789"
+      },
+      "title": "Feathered Love «Kiikce»",
+      "verified_at": "2026-12-23T22:15:11Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fenkuin.html": {
       "aliases": [
@@ -29274,7 +29281,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-23T17:42:33.343Z",
+  "last_publication_at": "2026-12-23T22:15:32.006Z",
   "last_reconciliation_at": "2026-12-23T22:15:11Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 402,
@@ -31422,6 +31429,14 @@
       "kind": "archive",
       "operation": "ed5582df9bdbb8f0670f449334d56af7a624c4978ef88c0b7f66f284b2551b8b",
       "url": "https://tschopp.net/@Ted/117836857562983978"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Feathered-Love-Kiikce.html",
+      "created_at": "2026-12-23T22:15:32.006Z",
+      "id": "117837930955094789",
+      "kind": "archive",
+      "operation": "de798dd94e6d6dc6149fb45bb6a0dcade0d696b9ba85c56afa090b22b0dfde78",
+      "url": "https://tschopp.net/@Ted/117837930955094789"
     }
   ],
   "run_count": 674,
