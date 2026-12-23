@@ -10767,12 +10767,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "6d5ceeead13bf72cad699038ac25ff1382fe50568b97b4de3316d35ae1b57e47",
-        "kind": "archive",
-        "started_at": "2026-12-23T10:50:35Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-23T10:50:58.798Z",
+          "id": "117835239181375845",
+          "url": "https://tschopp.net/@Ted/117835239181375845"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10780,8 +10781,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fast-Trotters-Centisteed.md"
       ],
-      "state": "uncertain",
-      "title": "Fast Trotters «Centisteed»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-23T10:50:58.798Z",
+        "id": "117835239181375845",
+        "url": "https://tschopp.net/@Ted/117835239181375845"
+      },
+      "title": "Fast Trotters «Centisteed»",
+      "verified_at": "2026-12-23T10:50:35Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fear-Deer-Chessex.html": {
       "aliases": [
@@ -29246,7 +29253,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-23T03:30:42.678Z",
+  "last_publication_at": "2026-12-23T10:50:58.798Z",
   "last_reconciliation_at": "2026-12-23T10:50:35Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 400,
@@ -31378,6 +31385,14 @@
       "kind": "archive",
       "operation": "83c3c02cb8f5e6a756c2267efb508ea06d44ada5dc79c0d01d35efbf1d14d401",
       "url": "https://tschopp.net/@Ted/117833507974641553"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fast-Trotters-Centisteed.html",
+      "created_at": "2026-12-23T10:50:58.798Z",
+      "id": "117835239181375845",
+      "kind": "archive",
+      "operation": "6d5ceeead13bf72cad699038ac25ff1382fe50568b97b4de3316d35ae1b57e47",
+      "url": "https://tschopp.net/@Ted/117835239181375845"
     }
   ],
   "run_count": 672,
