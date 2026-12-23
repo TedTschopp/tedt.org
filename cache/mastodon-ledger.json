@@ -10730,12 +10730,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "83c3c02cb8f5e6a756c2267efb508ea06d44ada5dc79c0d01d35efbf1d14d401",
-        "kind": "archive",
-        "started_at": "2026-12-23T03:30:22Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-23T03:30:42.678Z",
+          "id": "117833507974641553",
+          "url": "https://tschopp.net/@Ted/117833507974641553"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10743,8 +10744,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fashen.md"
       ],
-      "state": "uncertain",
-      "title": "Fashen"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-23T03:30:42.678Z",
+        "id": "117833507974641553",
+        "url": "https://tschopp.net/@Ted/117833507974641553"
+      },
+      "title": "Fashen",
+      "verified_at": "2026-12-23T03:30:22Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fast-Trotters-Centisteed.html": {
       "aliases": [
@@ -29232,7 +29239,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-22T23:25:50.417Z",
+  "last_publication_at": "2026-12-23T03:30:42.678Z",
   "last_reconciliation_at": "2026-12-23T03:30:22Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 399,
@@ -31356,6 +31363,14 @@
       "kind": "archive",
       "operation": "071058abfad06672eb5007b1fab251b2e7d09b95d83fb04f126cae78b83b52d8",
       "url": "https://tschopp.net/@Ted/117832545102565430"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fashen.html",
+      "created_at": "2026-12-23T03:30:42.678Z",
+      "id": "117833507974641553",
+      "kind": "archive",
+      "operation": "83c3c02cb8f5e6a756c2267efb508ea06d44ada5dc79c0d01d35efbf1d14d401",
+      "url": "https://tschopp.net/@Ted/117833507974641553"
     }
   ],
   "run_count": 671,
