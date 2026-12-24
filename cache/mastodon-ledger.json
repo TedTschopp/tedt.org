@@ -10878,12 +10878,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "7b7cbb476012e1f8ee1445f21d8f163b7f65678a2a793483f7735764a988197e",
-        "kind": "archive",
-        "started_at": "2026-12-24T09:29:12Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-24T09:29:34.220Z",
+          "id": "117840581376070980",
+          "url": "https://tschopp.net/@Ted/117840581376070980"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10891,8 +10892,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fenkuin.md"
       ],
-      "state": "uncertain",
-      "title": "Fenkuin"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-24T09:29:34.220Z",
+        "id": "117840581376070980",
+        "url": "https://tschopp.net/@Ted/117840581376070980"
+      },
+      "title": "Fenkuin",
+      "verified_at": "2026-12-24T09:29:12Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Feral-Machine.html": {
       "aliases": [
@@ -29288,7 +29295,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-23T22:15:32.006Z",
+  "last_publication_at": "2026-12-24T09:29:34.220Z",
   "last_reconciliation_at": "2026-12-24T09:29:12Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 403,
@@ -31444,6 +31451,14 @@
       "kind": "archive",
       "operation": "de798dd94e6d6dc6149fb45bb6a0dcade0d696b9ba85c56afa090b22b0dfde78",
       "url": "https://tschopp.net/@Ted/117837930955094789"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fenkuin.html",
+      "created_at": "2026-12-24T09:29:34.220Z",
+      "id": "117840581376070980",
+      "kind": "archive",
+      "operation": "7b7cbb476012e1f8ee1445f21d8f163b7f65678a2a793483f7735764a988197e",
+      "url": "https://tschopp.net/@Ted/117840581376070980"
     }
   ],
   "run_count": 675,
