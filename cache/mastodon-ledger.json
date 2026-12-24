@@ -10952,12 +10952,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "1099444ed57841613db93a4b8ba2e104f884a1d4489b4d89ba247cb5e1af2dc0",
-        "kind": "archive",
-        "started_at": "2026-12-24T21:46:04Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-24T21:46:24.312Z",
+          "id": "117843478728708336",
+          "url": "https://tschopp.net/@Ted/117843478728708336"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10965,8 +10966,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fid-Chick.md"
       ],
-      "state": "uncertain",
-      "title": "Fid-Chick"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-24T21:46:24.312Z",
+        "id": "117843478728708336",
+        "url": "https://tschopp.net/@Ted/117843478728708336"
+      },
+      "title": "Fid-Chick",
+      "verified_at": "2026-12-24T21:46:04Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Filamentron.html": {
       "aliases": [
@@ -29316,7 +29323,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-24T16:50:18.643Z",
+  "last_publication_at": "2026-12-24T21:46:24.312Z",
   "last_reconciliation_at": "2026-12-24T21:46:04Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 407,
@@ -31488,6 +31495,14 @@
       "kind": "archive",
       "operation": "6ee6dbc88692be96c6834f795c4cff52418a30f82f8dd64a384e0576191d7b7f",
       "url": "https://tschopp.net/@Ted/117842314437758649"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fid-Chick.html",
+      "created_at": "2026-12-24T21:46:24.312Z",
+      "id": "117843478728708336",
+      "kind": "archive",
+      "operation": "1099444ed57841613db93a4b8ba2e104f884a1d4489b4d89ba247cb5e1af2dc0",
+      "url": "https://tschopp.net/@Ted/117843478728708336"
     }
   ],
   "run_count": 677,
