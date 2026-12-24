@@ -10915,12 +10915,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "6ee6dbc88692be96c6834f795c4cff52418a30f82f8dd64a384e0576191d7b7f",
-        "kind": "archive",
-        "started_at": "2026-12-24T16:49:55Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-24T16:50:18.643Z",
+          "id": "117842314437758649",
+          "url": "https://tschopp.net/@Ted/117842314437758649"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -10928,8 +10929,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Feral-Machine.md"
       ],
-      "state": "uncertain",
-      "title": "Feral Machine"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-24T16:50:18.643Z",
+        "id": "117842314437758649",
+        "url": "https://tschopp.net/@Ted/117842314437758649"
+      },
+      "title": "Feral Machine",
+      "verified_at": "2026-12-24T16:49:55Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fid-Chick.html": {
       "aliases": [
@@ -29302,7 +29309,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-24T09:29:34.220Z",
+  "last_publication_at": "2026-12-24T16:50:18.643Z",
   "last_reconciliation_at": "2026-12-24T16:49:55Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 404,
@@ -31466,6 +31473,14 @@
       "kind": "archive",
       "operation": "7b7cbb476012e1f8ee1445f21d8f163b7f65678a2a793483f7735764a988197e",
       "url": "https://tschopp.net/@Ted/117840581376070980"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Feral-Machine.html",
+      "created_at": "2026-12-24T16:50:18.643Z",
+      "id": "117842314437758649",
+      "kind": "archive",
+      "operation": "6ee6dbc88692be96c6834f795c4cff52418a30f82f8dd64a384e0576191d7b7f",
+      "url": "https://tschopp.net/@Ted/117842314437758649"
     }
   ],
   "run_count": 676,
