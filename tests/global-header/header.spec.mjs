@@ -135,7 +135,9 @@ test('landing artwork follows shared Light, Dark, and System choices', async ({ 
 test('Gamma World paper follows the header theme and DotMatrix stays on creature sheets', async ({ page, request }) => {
   const directory = await request.get('/category/bestiary/');
   expect(directory.ok()).toBe(true);
-  expect(await directory.text()).not.toContain('gamma-world-bestiary.css');
+  const listing = await directory.text();
+  expect(listing).not.toContain('gamma-world-bestiary.css');
+  expect(listing).not.toContain('gamma-world-print.js');
 
   await page.route('https://**/*', route => route.abort());
   await sharedAssets(page);
@@ -150,17 +152,50 @@ test('Gamma World paper follows the header theme and DotMatrix stays on creature
   const choose = name => page.locator('tedt-global-header').getByRole('button', { name, exact: true }).click();
   await expect(sheet.locator('h1 .category-title')).toHaveCSS('font-family', /DotMatrix Mono/);
   await expect(sheet.locator('.gw-stats dd').first()).toHaveCSS('font-family', /DotMatrix Mono/);
+  const artwork = sheet.getByRole('img', { name: 'Abomination', exact: true });
+  const dots = sheet.locator('#gw-illustration canvas');
+  await expect(dots).toBeVisible();
+  await expect(dots).toHaveAttribute('aria-hidden', 'true');
+  await expect(artwork).toHaveCSS('opacity', '0');
+  // The pin strikes must leave some of the striped paper visible.
+  expect(await dots.evaluate(canvas => {
+    const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+    const alpha = pixels.filter((_, i) => i % 4 === 3);
+    return alpha.includes(0) && alpha.includes(255);
+  })).toBe(true);
+  await expect(dots).toHaveCSS('filter', 'none');
   const light = await appearance();
   await choose('Dark');
+  await expect(dots).toHaveCSS('filter', 'invert(1)');
+  await sheet.getByRole('button', { name: 'Show original art' }).click();
+  await expect(artwork).toHaveCSS('opacity', '1');
+  await expect(dots).toBeHidden();
+  await sheet.getByRole('button', { name: 'Show dot matrix' }).click();
+  await expect(dots).toBeVisible();
   const dark = await appearance();
   expect(dark.paper).not.toBe(light.paper);
   expect(dark.ink).not.toBe(light.ink);
   await choose('System');
   await expect.poll(appearance).toEqual(light);
+  await expect(dots).toHaveCSS('filter', 'none');
   await page.emulateMedia({ colorScheme: 'dark' });
   await expect.poll(appearance).toEqual(dark);
+  await expect(dots).toHaveCSS('filter', 'invert(1)');
   await choose('Light');
   await expect.poll(appearance).toEqual(light);
+});
+
+test('Gamma World keeps the original illustration if canvas readback is blocked', async ({ page }) => {
+  await page.route('https://**/*', route => route.abort());
+  await page.addInitScript(() => {
+    CanvasRenderingContext2D.prototype.getImageData = () => { throw new DOMException('Blocked', 'SecurityError'); };
+  });
+  await page.goto('/Gamma-World-Bestiary/Abomination.html');
+  const image = page.locator('#gw-illustration img');
+  await image.evaluate(node => node.decode());
+  await expect(image).toHaveCSS('opacity', '1');
+  await expect(page.locator('#gw-illustration canvas')).toBeHidden();
+  await expect(page.locator('.gw-art-toggle')).toBeHidden();
 });
 
 test('folklore custom domain keeps Stories navigation and its own appearance cookie', async ({ context }) => {
