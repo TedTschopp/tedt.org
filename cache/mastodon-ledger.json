@@ -11100,12 +11100,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "eb831b0a89ea7710149b0d2f6c5cd955a7512306ad1168a891b4e37964ed6f9e",
-        "kind": "archive",
-        "started_at": "2026-12-25T16:00:24Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-25T16:00:45.989Z",
+          "id": "117847781932373919",
+          "url": "https://tschopp.net/@Ted/117847781932373919"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11113,8 +11114,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Firefish-Ert-Telden.md"
       ],
-      "state": "uncertain",
-      "title": "Firefish «Ert Telden»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-25T16:00:45.989Z",
+        "id": "117847781932373919",
+        "url": "https://tschopp.net/@Ted/117847781932373919"
+      },
+      "title": "Firefish «Ert Telden»",
+      "verified_at": "2026-12-25T16:00:24Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fixed.html": {
       "aliases": [
@@ -29372,7 +29379,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-25T05:43:29.491Z",
+  "last_publication_at": "2026-12-25T16:00:45.989Z",
   "last_reconciliation_at": "2026-12-25T16:00:24Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 411,
@@ -31576,6 +31583,14 @@
       "kind": "archive",
       "operation": "e17c4a1b9640b15bd0b5eacf45398a9f29697a6d59e5721a3a80891b8fb0784e",
       "url": "https://tschopp.net/@Ted/117845354708379280"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Firefish-Ert-Telden.html",
+      "created_at": "2026-12-25T16:00:45.989Z",
+      "id": "117847781932373919",
+      "kind": "archive",
+      "operation": "eb831b0a89ea7710149b0d2f6c5cd955a7512306ad1168a891b4e37964ed6f9e",
+      "url": "https://tschopp.net/@Ted/117847781932373919"
     }
   ],
   "run_count": 683,
