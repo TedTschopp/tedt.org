@@ -157,6 +157,15 @@ test('Gamma World paper follows the header theme and DotMatrix stays on creature
   await expect(dots).toBeVisible();
   await expect(dots).toHaveAttribute('aria-hidden', 'true');
   await expect(artwork).toHaveCSS('opacity', '0');
+  await expect(artwork).toHaveCSS('cursor', 'pointer');
+  await artwork.click();
+  await expect(artwork).toHaveCSS('opacity', '1');
+  await expect(dots).toBeHidden();
+  await expect(sheet.getByRole('button', { name: 'Show dot matrix' })).toBeVisible();
+  await artwork.click();
+  await expect(artwork).toHaveCSS('opacity', '0');
+  await expect(dots).toBeVisible();
+  await expect(sheet.getByRole('button', { name: 'Show original art' })).toBeVisible();
   // The pin strikes must leave some of the striped paper visible.
   expect(await dots.evaluate(canvas => {
     const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
@@ -193,6 +202,8 @@ test('Gamma World keeps the original illustration if canvas readback is blocked'
   await page.goto('/Gamma-World-Bestiary/Abomination.html');
   const image = page.locator('#gw-illustration img');
   await image.evaluate(node => node.decode());
+  await expect(image).not.toHaveCSS('cursor', 'pointer');
+  await image.click();
   await expect(image).toHaveCSS('opacity', '1');
   await expect(page.locator('#gw-illustration canvas')).toBeHidden();
   await expect(page.locator('.gw-art-toggle')).toBeHidden();

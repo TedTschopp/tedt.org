@@ -67,6 +67,11 @@
         return printed;
     }
 
+    function toggleArtwork() {
+        const printed = frame.classList.toggle('is-printed');
+        toggle.textContent = printed ? 'Show original art' : 'Show dot matrix';
+    }
+
     function printImage() {
         image.removeEventListener('error', imageUnavailable);
         try {
@@ -76,6 +81,9 @@
             return;
         }
         frame.classList.add('is-printed');
+        frame.style.cursor = 'pointer';
+        frame.addEventListener('click', toggleArtwork);
+        toggle.addEventListener('click', toggleArtwork);
         toggle.hidden = false;
     }
 
@@ -87,11 +95,6 @@
         image.src = '/RPG/MCC-GW/images/Monster-Manual/Creature Image Error ' + number + '.png';
         document.getElementById('image-error-message').textContent = 'Creature illustration unavailable.';
     }
-
-    toggle.addEventListener('click', () => {
-        const printed = frame.classList.toggle('is-printed');
-        toggle.textContent = printed ? 'Show original art' : 'Show dot matrix';
-    });
 
     if (image.complete) {
         if (image.naturalWidth) printImage();
