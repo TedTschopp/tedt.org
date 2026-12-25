@@ -11,6 +11,9 @@
 - key: member
   host: member.tedt.org
   section: about
+- key: ai-ux
+  host: ai-ux.tedt.org
+  section: tools
 - key: ai
   host: ai.tedt.org
   section: tools
