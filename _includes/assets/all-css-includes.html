@@ -93,6 +93,10 @@
         <link rel="stylesheet" type="text/css" href="{{ '/css/table-of-contents.css' | relative_url }}">
     {% endif %}
 
+    {% if page.layout == 'gammaworld' or page.category == 'Bestiary' %}
+        <link rel="stylesheet" href="{{ '/css/gamma-world-bestiary.css' | relative_url }}">
+    {% endif %}
+
     {% if page.mastodon-post-id or page.mastodon-post-url %}
         <link rel="stylesheet" href="{{ '/css/comments-mastodon-tree.css' | relative_url }}">
     {% endif %}

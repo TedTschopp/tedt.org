@@ -1,0 +1,48 @@
+/* DotMatrix Mono by the DotMatrix Project Authors. See /fonts/DotMatrix/OFL.txt.
+   https://github.com/Gissio/font_DotMatrix/tree/32b6de8d13ab080ed7a0b48790c1ab597521b77d */
+@font-face {
+    font-family: "DotMatrix Mono";
+    src: url("../fonts/DotMatrix/DotMatrixMono-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "DotMatrix Mono";
+    src: url("../fonts/DotMatrix/DotMatrixMono-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-display: swap;
+}
+
+/* The directory uses the category layout. Creature entries use the paper layout. */
+main.h-entry,
+#paper_printarea.h-entry {
+    font-family: "DotMatrix Mono", ui-monospace, monospace;
+    overflow-wrap: anywhere;
+}
+
+main.h-entry :is(h1, h2, .card-title, .category-title),
+#paper_printarea :is(h1, h2, h3, .category-title) {
+    font-family: inherit;
+    font-weight: 700;
+}
+
+/* Keep the individual dots sharp against the striped paper. */
+#paper_printarea.h-entry {
+    text-shadow: none;
+}
+
+main.h-entry .category-subtitle {
+    text-wrap: balance;
+}
+
+/* Leave room for the longest stat labels on small phones. */
+@media (max-width: 360px) {
+    #paper_printarea.h-entry {
+        padding-inline: .75rem;
+    }
+
+    .gw-stats dt {
+        padding-inline-end: .25rem;
+    }
+}
