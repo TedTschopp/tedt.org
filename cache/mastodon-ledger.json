@@ -11174,12 +11174,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "c1202776486042cd9c9b710ffc72830113a5d55e9abcd4eb820d0d5c11bfd2f6",
-        "kind": "archive",
-        "started_at": "2026-12-25T21:16:47Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-25T21:17:07.424Z",
+          "id": "117849025899620227",
+          "url": "https://tschopp.net/@Ted/117849025899620227"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11187,8 +11188,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flailers-Triphants.md"
       ],
-      "state": "uncertain",
-      "title": "Flailers «Triphants»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-25T21:17:07.424Z",
+        "id": "117849025899620227",
+        "url": "https://tschopp.net/@Ted/117849025899620227"
+      },
+      "title": "Flailers «Triphants»",
+      "verified_at": "2026-12-25T21:16:47Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flaming-Bush-Smokerth.html": {
       "aliases": [
@@ -29400,7 +29407,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-25T19:38:47.498Z",
+  "last_publication_at": "2026-12-25T21:17:07.424Z",
   "last_reconciliation_at": "2026-12-25T21:16:47Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 413,
@@ -31620,6 +31627,14 @@
       "kind": "archive",
       "operation": "2e5dce59744ad9bc5948b2ff901bb2202b7159d577efafe86f4db7072f6cf814",
       "url": "https://tschopp.net/@Ted/117848639242082382"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flailers-Triphants.html",
+      "created_at": "2026-12-25T21:17:07.424Z",
+      "id": "117849025899620227",
+      "kind": "archive",
+      "operation": "c1202776486042cd9c9b710ffc72830113a5d55e9abcd4eb820d0d5c11bfd2f6",
+      "url": "https://tschopp.net/@Ted/117849025899620227"
     }
   ],
   "run_count": 685,
