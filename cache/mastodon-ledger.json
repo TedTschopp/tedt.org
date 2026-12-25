@@ -11137,12 +11137,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "2e5dce59744ad9bc5948b2ff901bb2202b7159d577efafe86f4db7072f6cf814",
-        "kind": "archive",
-        "started_at": "2026-12-25T19:38:24Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-25T19:38:47.498Z",
+          "id": "117848639242082382",
+          "url": "https://tschopp.net/@Ted/117848639242082382"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11150,8 +11151,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fixed.md"
       ],
-      "state": "uncertain",
-      "title": "Fixed"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-25T19:38:47.498Z",
+        "id": "117848639242082382",
+        "url": "https://tschopp.net/@Ted/117848639242082382"
+      },
+      "title": "Fixed",
+      "verified_at": "2026-12-25T19:38:24Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flailers-Triphants.html": {
       "aliases": [
@@ -29386,7 +29393,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-25T16:00:45.989Z",
+  "last_publication_at": "2026-12-25T19:38:47.498Z",
   "last_reconciliation_at": "2026-12-25T19:38:24Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 412,
@@ -31598,6 +31605,14 @@
       "kind": "archive",
       "operation": "eb831b0a89ea7710149b0d2f6c5cd955a7512306ad1168a891b4e37964ed6f9e",
       "url": "https://tschopp.net/@Ted/117847781932373919"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fixed.html",
+      "created_at": "2026-12-25T19:38:47.498Z",
+      "id": "117848639242082382",
+      "kind": "archive",
+      "operation": "2e5dce59744ad9bc5948b2ff901bb2202b7159d577efafe86f4db7072f6cf814",
+      "url": "https://tschopp.net/@Ted/117848639242082382"
     }
   ],
   "run_count": 684,
