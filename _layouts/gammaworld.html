@@ -28,7 +28,6 @@
 
      <!-- Scripts that need to be at the end of the header -->
      {% include assets/scripts.html %}
-     <script src="{{ site.url }}/js/jscii.js"></script>
 
      <style>
           a[hreflang]:after {
@@ -130,8 +129,12 @@
                                    <figure class="w-100 overflow-hidden">
                                         {%- if creature_image != '' -%}
                                              {% assign _creature_alt = page['image-alt'] | default: page.title | default: 'Gamma World creature illustration' %}
-                                             {% include utility/responsive-image.html src=creature_image id="jscii-element-image" alt=_creature_alt class="img-fluid rounded shadow" sizes="(min-width: 992px) 33vw, 100vw" %}
-                                             <pre class="overflow-hidden" id="ascii-container-image" aria-hidden="true"></pre>
+                                             <div id="gw-illustration">
+                                                  {% include utility/responsive-image.html src=creature_image alt=_creature_alt class="img-fluid" sizes="(min-width: 992px) 33vw, 100vw" %}
+                                                  <canvas aria-hidden="true"></canvas>
+                                             </div>
+                                             <button type="button" class="gw-art-toggle d-print-none" aria-controls="gw-illustration" hidden>Show original art</button>
+                                             <div id="image-error-message" class="small" role="status"></div>
                                              <figcaption class="visually-hidden">{{ page.title | default: "Creature image" }}</figcaption>
                                         {%- else -%}
                                              <div class="ratio ratio-1x1 bg-body-tertiary d-flex align-items-center justify-content-center rounded shadow border text-muted small" style="min-height:200px">
@@ -140,9 +143,6 @@
                                              <figcaption class="visually-hidden">No image available</figcaption>
                                         {%- endif -%}
                                    </figure>
-                              <p id="image-error-message" class="position-absolute text-danger fs-1 m-5 visually-hidden gw-image-error" aria-live="polite">
-                                   <!-- Filled dynamically on error -->
-                              </p>
                          </div>
                          <div class="col-12 col-lg-8">
                               <section aria-label="Creature Details">
@@ -335,98 +335,9 @@
           {% include layout/footer.html %}
      </footer>
      {% include assets/js-bottom-of-body.html %}
-     <script>
-     document.addEventListener('DOMContentLoaded', function() {
-          const imgEl = document.getElementById('jscii-element-image');
-          if (!imgEl) { return; } // No image rendered (no valid file found); abort JS image logic
-          const asciiEl = document.getElementById('ascii-container-image');
-          const errorMsg = document.getElementById('image-error-message');
-          const relativeImagePath = "{{ creature_image }}"; // site-relative path (may start with one or more leading slashes)
-          // Normalize to ensure exactly one slash between site.url and path (avoid https://example.com//path)
-          const absoluteImageUrl = ("{{ site.url | append: '/' }}") + relativeImagePath.replace(/^\/+/, '');
-          const errorImageNumber = Math.floor(Math.random() * 12) + 1; // 1..12 per visit
-          const errorMessages = [
-               'Image file not found.',
-               'Corrupted image file detected.',
-               'Unsupported image format.',
-               'Image load failed due to missing file.',
-               'Error: Unable to display image.',
-               'Image file is incomplete or damaged.',
-               'File path does not point to a valid image.',
-               'Failed to decode image.',
-               'Image data corrupted or unreadable.',
-               'Error: Image cannot be rendered.',
-               'Invalid image file header.',
-               'Image display error: Resource unavailable.'
-          ];
-
-          function checkImage(url, onSuccess, onError) {
-               const probe = new Image();
-               probe.onload = onSuccess;
-               probe.onerror = onError;
-               probe.src = url;
-          }
-
-          // Initialize Jscii AFTER successful load so image remains visible if load fails
-          function initAscii() {
-               // Respect user reduced motion preference (avoid flicker ASCII effect)
-               if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                    return; // Skip ASCII conversion
-               }
-               try {
-                    /* global Jscii */
-                    // When ASCII rendering succeeds we hide the original image (visual layer only)
-                    // to avoid showing both at the same time. Accessibility notes:
-                    // 1. We transfer the descriptive alt text to the ASCII <pre> via aria-label.
-                    // 2. We keep the original <img> in the DOM but mark it aria-hidden so screen readers
-                    //    do not announce duplicate content.
-                    // 3. We only hide after we have non-empty ASCII output to avoid a blank state.
-                    let jsciiRendered = false;
-                    new Jscii({
-                         width: 150,
-                         color: true,
-                         el: imgEl,
-                         fn: function (str) {
-                              // Jscii returns HTML (e.g., <span style="color:#...">) when color:true.
-                              // We intentionally assign via innerHTML so colorized ASCII renders.
-                              // The library output is constrained to span/br tags for coloration; if
-                              // future sanitization is needed, whitelist only span/br before assigning.
-                              asciiEl.innerHTML = str;
-                              if (!jsciiRendered && str && str.trim().length > 0) {
-                                   jsciiRendered = true;
-                                   // Reveal ASCII for assistive tech
-                                   asciiEl.removeAttribute('aria-hidden');
-                                   asciiEl.setAttribute('role', 'img');
-                                   asciiEl.setAttribute('aria-label', imgEl.alt || 'ASCII rendering');
-                                   asciiEl.classList.add('jscii-active');
-                                   // Visually hide original image while keeping it in DOM.
-                                   imgEl.classList.add('d-none');
-                                   imgEl.setAttribute('aria-hidden', 'true');
-                              }
-                         }
-                    });
-               } catch (e) {
-                    // Fail silently if Jscii not available
-               }
-          }
-
-          checkImage(
-               absoluteImageUrl,
-               function() {
-                    imgEl.src = absoluteImageUrl;
-                    errorMsg.classList.add('visually-hidden');
-                    initAscii();
-               },
-               function() {
-                    const fallback = "{{ site.url }}/RPG/MCC-GW/images/Monster-Manual/Creature Image Error " + errorImageNumber + ".png";
-                    imgEl.src = fallback;
-                    errorMsg.textContent = errorMessages[errorImageNumber - 1];
-                    errorMsg.classList.remove('visually-hidden');
-                    initAscii();
-               }
-          );
-     });
-     </script>
+     {% if creature_image != '' %}
+          <script defer src="{{ '/js/gamma-world-print.js' | relative_url }}"></script>
+     {% endif %}
 </body>
 
 </html>
