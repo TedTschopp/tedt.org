@@ -10989,12 +10989,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "5c1ebd066067cdf776a7fdbc51c6e4babfbd8bc0d44e682b75c1ab765e4616fb",
-        "kind": "archive",
-        "started_at": "2026-12-25T01:16:44Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-25T01:17:06.143Z",
+          "id": "117844307223683627",
+          "url": "https://tschopp.net/@Ted/117844307223683627"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11002,8 +11003,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Filamentron.md"
       ],
-      "state": "uncertain",
-      "title": "Filamentron"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-25T01:17:06.143Z",
+        "id": "117844307223683627",
+        "url": "https://tschopp.net/@Ted/117844307223683627"
+      },
+      "title": "Filamentron",
+      "verified_at": "2026-12-25T01:16:44Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Finned-Dragon-Erdgon.html": {
       "aliases": [
@@ -29330,7 +29337,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-24T21:46:24.312Z",
+  "last_publication_at": "2026-12-25T01:17:06.143Z",
   "last_reconciliation_at": "2026-12-25T01:16:44Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 408,
@@ -31510,6 +31517,14 @@
       "kind": "archive",
       "operation": "1099444ed57841613db93a4b8ba2e104f884a1d4489b4d89ba247cb5e1af2dc0",
       "url": "https://tschopp.net/@Ted/117843478728708336"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Filamentron.html",
+      "created_at": "2026-12-25T01:17:06.143Z",
+      "id": "117844307223683627",
+      "kind": "archive",
+      "operation": "5c1ebd066067cdf776a7fdbc51c6e4babfbd8bc0d44e682b75c1ab765e4616fb",
+      "url": "https://tschopp.net/@Ted/117844307223683627"
     }
   ],
   "run_count": 678,
