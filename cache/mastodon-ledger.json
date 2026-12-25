@@ -11026,12 +11026,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "25c45d4ffd14ddb4d6e6006ef01c7c33fba241fa944c4f327843e899addae4bf",
-        "kind": "archive",
-        "started_at": "2026-12-25T04:24:40Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-25T04:25:00.916Z",
+          "id": "117845046127213990",
+          "url": "https://tschopp.net/@Ted/117845046127213990"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11039,8 +11040,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Finned-Dragon-Erdgon.md"
       ],
-      "state": "uncertain",
-      "title": "Finned Dragon «Erdgon»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-25T04:25:00.916Z",
+        "id": "117845046127213990",
+        "url": "https://tschopp.net/@Ted/117845046127213990"
+      },
+      "title": "Finned Dragon «Erdgon»",
+      "verified_at": "2026-12-25T04:24:40Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fire-Eater.html": {
       "aliases": [
@@ -29344,7 +29351,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-25T01:17:06.143Z",
+  "last_publication_at": "2026-12-25T04:25:00.916Z",
   "last_reconciliation_at": "2026-12-25T04:24:40Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 409,
@@ -31532,6 +31539,14 @@
       "kind": "archive",
       "operation": "5c1ebd066067cdf776a7fdbc51c6e4babfbd8bc0d44e682b75c1ab765e4616fb",
       "url": "https://tschopp.net/@Ted/117844307223683627"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Finned-Dragon-Erdgon.html",
+      "created_at": "2026-12-25T04:25:00.916Z",
+      "id": "117845046127213990",
+      "kind": "archive",
+      "operation": "25c45d4ffd14ddb4d6e6006ef01c7c33fba241fa944c4f327843e899addae4bf",
+      "url": "https://tschopp.net/@Ted/117845046127213990"
     }
   ],
   "run_count": 680,
