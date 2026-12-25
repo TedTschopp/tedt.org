@@ -24,6 +24,7 @@
      {% include assets/all-css-includes.html %}
 
      <link href="/css/gamma-world-cards.css" rel="stylesheet">
+     <link href="{{ '/css/gamma-world-bestiary.css' | relative_url }}" rel="stylesheet">
 
      <!-- Scripts that need to be at the end of the header -->
      {% include assets/scripts.html %}
@@ -39,7 +40,7 @@
      </style>
 </head>
 
-<body>
+<body class="gw-bestiary">
     {% include layout/top-nav-bar.html %}
      <header class="container-fluid py-2" role="banner">
           <!-- Optional: Add site navigation or branding here -->
@@ -47,10 +48,14 @@
      
      <main class="container" role="main">
           <div class="row">
-               <aside class="d-none d-lg-block col-lg-1" id="papermargin_left" aria-hidden="true"></aside>
-               <section class="col-12 col-lg-10 h-entry" id="paper_printarea">
+               <section class="col-12 h-entry" id="paper_printarea">
                     {% include seo/entry-metadata.html %}
-                    <p class="small">{% include utility/author-byline.html page=page %}</p>
+                    {% if page.authors or page.author and page.author != '' %}
+                         <p class="small">{% include utility/author-byline.html page=page %}</p>
+                    {% else %}
+                         {% comment %}Match the default site author in the page metadata. The creature's source credit appears under Reported By.{% endcomment %}
+                         <span class="visually-hidden p-author h-card">Site author <span class="p-name">{{ site.profile.name | escape }}</span></span>
+                    {% endif %}
                     {% include social/syndication-links.html %}
                     {% if page.title != "" %}
                          {% assign __primary_category = page.categories | first %}
@@ -121,7 +126,7 @@
                     <!-- creature_image: {{ creature_image }} -->
 
                     <section class="row mb-4 e-content" aria-label="Creature Overview">
-                         <div class="col-12 col-lg-4 d-flex align-items-center justify-content-center mb-3 mb-lg-0">
+                         <div class="col-12 col-lg-4 d-flex align-items-start justify-content-center mb-3 mb-lg-0">
                                    <figure class="w-100 overflow-hidden">
                                         {%- if creature_image != '' -%}
                                              {% assign _creature_alt = page['image-alt'] | default: page.title | default: 'Gamma World creature illustration' %}
@@ -129,7 +134,7 @@
                                              <pre class="overflow-hidden" id="ascii-container-image" aria-hidden="true"></pre>
                                              <figcaption class="visually-hidden">{{ page.title | default: "Creature image" }}</figcaption>
                                         {%- else -%}
-                                             <div class="ratio ratio-1x1 bg-light d-flex align-items-center justify-content-center rounded shadow border text-muted small" style="min-height:200px">
+                                             <div class="ratio ratio-1x1 bg-body-tertiary d-flex align-items-center justify-content-center rounded shadow border text-muted small" style="min-height:200px">
                                                   <span>No image available for {{ page.title | default: 'creature' }}</span>
                                              </div>
                                              <figcaption class="visually-hidden">No image available</figcaption>
@@ -296,9 +301,9 @@
 
                          {% assign grouped_sources = bestiary_posts | group_by: "source" | sort: 'name' %}
                          {% for group in grouped_sources %}
-                              <h3 class="text-dark">{{ group.name | default: 'Unknown Source' }}</h3>
+                              <h3>{{ group.name | default: 'Unknown Source' }}</h3>
                               {%- assign sorted_items = group.items | safe_sort: 'title' -%}
-                              <div class="text-dark w-100 mb-2 mt-1 gw-bestiary-columns" role="list">{%- for Bestiary in sorted_items -%}<div class="gw-bestiary-item" role="listitem">{%- if Bestiary.title != page.title -%}<a href="{{ Bestiary.url | relative_url }}" class="text-primary">{{ Bestiary.title }}</a>{%- else -%}<strong aria-current="page">{{ Bestiary.title }}</strong>{%- endif -%}</div>{%- endfor -%}</div>
+                              <div class="w-100 mb-2 mt-1 gw-bestiary-columns" role="list">{%- for Bestiary in sorted_items -%}<div class="gw-bestiary-item" role="listitem">{%- if Bestiary.title != page.title -%}<a href="{{ Bestiary.url | relative_url }}">{{ Bestiary.title }}</a>{%- else -%}<strong aria-current="page">{{ Bestiary.title }}</strong>{%- endif -%}</div>{%- endfor -%}</div>
                          {% endfor %}
 
                     </section>
@@ -323,7 +328,6 @@
 
                     {% include social/comments-webmentions.html %}
                </section>
-               <aside class="d-none d-lg-block col-lg-1" id="papermargin_right" aria-hidden="true"></aside>
           </div>
      </main>
 
