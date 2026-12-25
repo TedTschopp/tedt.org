@@ -52,6 +52,9 @@
                     {% include seo/entry-metadata.html %}
                     {% if page.authors or page.author and page.author != '' %}
                          <p class="small">{% include utility/author-byline.html page=page %}</p>
+                    {% else %}
+                         {% comment %}Match the default site author in the page metadata. The creature's source credit appears under Reported By.{% endcomment %}
+                         <span class="visually-hidden p-author h-card">Site author <span class="p-name">{{ site.profile.name | escape }}</span></span>
                     {% endif %}
                     {% include social/syndication-links.html %}
                     {% if page.title != "" %}
