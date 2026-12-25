@@ -14,35 +14,131 @@
     font-display: swap;
 }
 
-/* The directory uses the category layout. Creature entries use the paper layout. */
-main.h-entry,
-#paper_printarea.h-entry {
+/* The shared theme controller resolves Light, Dark and System on the root. */
+.gw-bestiary {
+    --gw-desk: #46514f;
+    --gw-paper: #fcfbf2;
+    --gw-bar: #dfefde;
+    --gw-ink: #14221c;
+    --gw-perforation: #a8b6ac;
+    background-color: var(--gw-desk);
+    color: var(--bs-body-color);
+}
+
+@media screen {
+    [data-bs-theme="dark"] .gw-bestiary {
+        --gw-desk: #080e10;
+        --gw-paper: #152420;
+        --gw-bar: #20392f;
+        --gw-ink: #eff8e9;
+        --gw-perforation: #486258;
+    }
+}
+
+.gw-bestiary > footer {
+    background-color: var(--bs-body-bg);
+}
+
+.gw-bestiary a:not(.btn) {
+    color: var(--bs-link-color);
+}
+
+.gw-bestiary a:not(.btn):hover {
+    color: var(--bs-link-hover-color);
+}
+
+#paper_printarea {
+    --gw-line: 1.5rem;
+    --gw-margin: clamp(1rem, 2.5vw, 2.25rem);
+    --bs-secondary-color: var(--gw-ink);
+    position: relative;
+    padding-inline: calc(var(--gw-margin) + clamp(.5rem, 1.6vw, 1.5rem));
     font-family: "DotMatrix Mono", ui-monospace, monospace;
+    color: var(--gw-ink);
+    background: var(--gw-paper) repeating-linear-gradient(
+        var(--gw-paper) 0 var(--gw-line),
+        var(--gw-bar) var(--gw-line) calc(2 * var(--gw-line))
+    );
     overflow-wrap: anywhere;
-}
-
-main.h-entry :is(h1, h2, .card-title, .category-title),
-#paper_printarea :is(h1, h2, h3, .category-title) {
-    font-family: inherit;
-    font-weight: 700;
-}
-
-/* Keep the individual dots sharp against the striped paper. */
-#paper_printarea.h-entry {
     text-shadow: none;
 }
 
-main.h-entry .category-subtitle {
-    text-wrap: balance;
+/* Continuous-feed edges shrink with the sheet, including on phones. */
+#paper_printarea::before,
+#paper_printarea::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    width: var(--gw-margin);
+    background: radial-gradient(circle closest-side, var(--gw-desk) 30%, transparent 36%)
+        center top / 100% calc(1.5 * var(--gw-margin)) repeat-y var(--gw-paper);
+    pointer-events: none;
+}
+
+#paper_printarea::before {
+    left: 0;
+    border-right: 1px dashed var(--gw-perforation);
+}
+
+#paper_printarea::after {
+    right: 0;
+    border-left: 1px dashed var(--gw-perforation);
+}
+
+#paper_printarea :is(h1, h2, h3, .category-title) {
+    font-family: inherit;
+    font-weight: 700;
+    color: inherit;
+    text-shadow: none;
+}
+
+/* Keep the metadata, heading and stat rows on the same pitch as the green bars. */
+#paper_printarea > .small {
+    line-height: var(--gw-line);
+    margin-bottom: 0 !important; /* Shared entry metadata includes Bootstrap mb-3. */
+}
+
+#paper_printarea .gammaworld-hero {
+    padding-block: var(--gw-line);
+}
+
+#paper_printarea h1.MCC {
+    margin: 0;
+    font-size: var(--theme-title-size);
+}
+
+@media (min-width: 992px) {
+    #paper_printarea :is(h1.MCC, .category-title) {
+        line-height: calc(2 * var(--gw-line));
+    }
+}
+
+#paper_printarea .gw-stats {
+    margin-block: 0 var(--gw-line);
+}
+
+.gw-stats dl.row,
+.gw-stats dd {
+    line-height: var(--gw-line);
+    margin-bottom: 0;
+}
+
+#paper_printarea .btn-outline-primary {
+    --bs-btn-color: var(--bs-link-color);
+    --bs-btn-border-color: var(--bs-link-color);
+    --bs-btn-hover-bg: var(--gw-ink);
+    --bs-btn-hover-color: var(--gw-paper);
+    --bs-btn-hover-border-color: var(--gw-ink);
+    max-width: 100%;
 }
 
 /* Leave room for the longest stat labels on small phones. */
 @media (max-width: 360px) {
-    #paper_printarea.h-entry {
-        padding-inline: .75rem;
+    #paper_printarea {
+        padding-inline: 1.25rem;
     }
 
     .gw-stats dt {
-        padding-inline-end: .25rem;
+        padding-inline-end: 0;
     }
 }

@@ -132,6 +132,37 @@ test('landing artwork follows shared Light, Dark, and System choices', async ({ 
   }
 });
 
+test('Gamma World paper follows the header theme and DotMatrix stays on creature sheets', async ({ page, request }) => {
+  const directory = await request.get('/category/bestiary/');
+  expect(directory.ok()).toBe(true);
+  expect(await directory.text()).not.toContain('gamma-world-bestiary.css');
+
+  await page.route('https://**/*', route => route.abort());
+  await sharedAssets(page);
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto('/Gamma-World-Bestiary/Abomination.html');
+  await ready(page);
+  const sheet = page.locator('#paper_printarea');
+  const appearance = () => sheet.evaluate(node => {
+    const style = getComputedStyle(node);
+    return { paper: style.backgroundImage, ink: style.color };
+  });
+  const choose = name => page.locator('tedt-global-header').getByRole('button', { name, exact: true }).click();
+  await expect(sheet.locator('h1 .category-title')).toHaveCSS('font-family', /DotMatrix Mono/);
+  await expect(sheet.locator('.gw-stats dd').first()).toHaveCSS('font-family', /DotMatrix Mono/);
+  const light = await appearance();
+  await choose('Dark');
+  const dark = await appearance();
+  expect(dark.paper).not.toBe(light.paper);
+  expect(dark.ink).not.toBe(light.ink);
+  await choose('System');
+  await expect.poll(appearance).toEqual(light);
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await expect.poll(appearance).toEqual(dark);
+  await choose('Light');
+  await expect.poll(appearance).toEqual(light);
+});
+
 test('folklore custom domain keeps Stories navigation and its own appearance cookie', async ({ context }) => {
   const consumer = `<!doctype html><html lang="en"><head><meta charset="utf-8"><script defer src="https://tedt.org/assets/global-header/v1/header.js"></script></head><body><tedt-global-header site="folklore" section="stories"><nav aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a></nav></tedt-global-header><main>Folklore consumer</main></body></html>`;
   await context.route('https://folklore.tschopp.org/', route => route.fulfill({ contentType: 'text/html', body: consumer }));
