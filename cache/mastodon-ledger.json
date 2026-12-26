@@ -11285,12 +11285,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "1ed2eb2c037b88f3588538c1193e07cf6f45b065cb3f28964225ce967cdbe778",
-        "kind": "archive",
-        "started_at": "2026-12-26T14:26:33Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-26T14:26:57.086Z",
+          "id": "117853075346992042",
+          "url": "https://tschopp.net/@Ted/117853075346992042"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11298,8 +11299,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flesh-Cutter-Ant.md"
       ],
-      "state": "uncertain",
-      "title": "Flesh Cutter Ant"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-26T14:26:57.086Z",
+        "id": "117853075346992042",
+        "url": "https://tschopp.net/@Ted/117853075346992042"
+      },
+      "title": "Flesh Cutter Ant",
+      "verified_at": "2026-12-26T14:26:33Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flitters-Buzzbirds.html": {
       "aliases": [
@@ -29442,7 +29449,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-26T07:31:41.442Z",
+  "last_publication_at": "2026-12-26T14:26:57.086Z",
   "last_reconciliation_at": "2026-12-26T14:26:33Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 416,
@@ -31686,6 +31693,14 @@
       "kind": "archive",
       "operation": "8645386bb033cdff3f58d793802b606831080f5b99e737c20cd1122cd0b41def",
       "url": "https://tschopp.net/@Ted/117851442475414327"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flesh-Cutter-Ant.html",
+      "created_at": "2026-12-26T14:26:57.086Z",
+      "id": "117853075346992042",
+      "kind": "archive",
+      "operation": "1ed2eb2c037b88f3588538c1193e07cf6f45b065cb3f28964225ce967cdbe778",
+      "url": "https://tschopp.net/@Ted/117853075346992042"
     }
   ],
   "run_count": 688,
