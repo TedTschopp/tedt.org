@@ -11248,12 +11248,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "8645386bb033cdff3f58d793802b606831080f5b99e737c20cd1122cd0b41def",
-        "kind": "archive",
-        "started_at": "2026-12-26T07:31:22Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-26T07:31:41.442Z",
+          "id": "117851442475414327",
+          "url": "https://tschopp.net/@Ted/117851442475414327"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11261,8 +11262,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flat-Render-Guman.md"
       ],
-      "state": "uncertain",
-      "title": "Flat Render «Guman»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-26T07:31:41.442Z",
+        "id": "117851442475414327",
+        "url": "https://tschopp.net/@Ted/117851442475414327"
+      },
+      "title": "Flat Render «Guman»",
+      "verified_at": "2026-12-26T07:31:22Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flesh-Cutter-Ant.html": {
       "aliases": [
@@ -29428,7 +29435,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-26T01:22:15.385Z",
+  "last_publication_at": "2026-12-26T07:31:41.442Z",
   "last_reconciliation_at": "2026-12-26T07:31:22Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 415,
@@ -31664,6 +31671,14 @@
       "kind": "archive",
       "operation": "86dd279b6ec6abfeca0af8eb51d8ffaebca22640aba3ba9b82702b5a98a373b5",
       "url": "https://tschopp.net/@Ted/117849989800636630"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flat-Render-Guman.html",
+      "created_at": "2026-12-26T07:31:41.442Z",
+      "id": "117851442475414327",
+      "kind": "archive",
+      "operation": "8645386bb033cdff3f58d793802b606831080f5b99e737c20cd1122cd0b41def",
+      "url": "https://tschopp.net/@Ted/117851442475414327"
     }
   ],
   "run_count": 687,
