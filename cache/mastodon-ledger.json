@@ -11211,12 +11211,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "86dd279b6ec6abfeca0af8eb51d8ffaebca22640aba3ba9b82702b5a98a373b5",
-        "kind": "archive",
-        "started_at": "2026-12-26T01:21:51Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-26T01:22:15.385Z",
+          "id": "117849989800636630",
+          "url": "https://tschopp.net/@Ted/117849989800636630"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11224,8 +11225,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flaming-Bush-Smokerth.md"
       ],
-      "state": "uncertain",
-      "title": "Flaming Bush «Smokerth»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-26T01:22:15.385Z",
+        "id": "117849989800636630",
+        "url": "https://tschopp.net/@Ted/117849989800636630"
+      },
+      "title": "Flaming Bush «Smokerth»",
+      "verified_at": "2026-12-26T01:21:51Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flat-Render-Guman.html": {
       "aliases": [
@@ -29414,7 +29421,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-25T21:17:07.424Z",
+  "last_publication_at": "2026-12-26T01:22:15.385Z",
   "last_reconciliation_at": "2026-12-26T01:21:51Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 414,
@@ -31642,6 +31649,14 @@
       "kind": "archive",
       "operation": "c1202776486042cd9c9b710ffc72830113a5d55e9abcd4eb820d0d5c11bfd2f6",
       "url": "https://tschopp.net/@Ted/117849025899620227"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flaming-Bush-Smokerth.html",
+      "created_at": "2026-12-26T01:22:15.385Z",
+      "id": "117849989800636630",
+      "kind": "archive",
+      "operation": "86dd279b6ec6abfeca0af8eb51d8ffaebca22640aba3ba9b82702b5a98a373b5",
+      "url": "https://tschopp.net/@Ted/117849989800636630"
     }
   ],
   "run_count": 686,
