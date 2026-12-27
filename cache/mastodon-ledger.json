@@ -11507,12 +11507,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "3d68dd92d7570df07229ef82e5b16038377d12637381987f67f0efb89f553add",
-        "kind": "archive",
-        "started_at": "2026-12-27T20:07:47Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-27T20:08:11.031Z",
+          "id": "117860079437795759",
+          "url": "https://tschopp.net/@Ted/117860079437795759"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11520,8 +11521,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flying-Fish-Fleshin.md"
       ],
-      "state": "uncertain",
-      "title": "Flying Fish «Fleshin»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-27T20:08:11.031Z",
+        "id": "117860079437795759",
+        "url": "https://tschopp.net/@Ted/117860079437795759"
+      },
+      "title": "Flying Fish «Fleshin»",
+      "verified_at": "2026-12-27T20:07:47Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flying-Frogs-Ribbets.html": {
       "aliases": [
@@ -29526,7 +29533,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-27T15:43:25.693Z",
+  "last_publication_at": "2026-12-27T20:08:11.031Z",
   "last_reconciliation_at": "2026-12-27T20:07:47Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 422,
@@ -31818,6 +31825,14 @@
       "kind": "archive",
       "operation": "df4f9a258d4f2d4a66b7d3638e5f7bee58daf55a7008f09554c6365585a97973",
       "url": "https://tschopp.net/@Ted/117859038376265714"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flying-Fish-Fleshin.html",
+      "created_at": "2026-12-27T20:08:11.031Z",
+      "id": "117860079437795759",
+      "kind": "archive",
+      "operation": "3d68dd92d7570df07229ef82e5b16038377d12637381987f67f0efb89f553add",
+      "url": "https://tschopp.net/@Ted/117860079437795759"
     }
   ],
   "run_count": 694,
