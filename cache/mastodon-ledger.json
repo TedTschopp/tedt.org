@@ -11544,12 +11544,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "0adb83da9ccc59a0d2a0ff7dabcad4a9f583a05e877118c5fbfc6f8349b94f51",
-        "kind": "archive",
-        "started_at": "2026-12-27T23:47:24Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-27T23:47:41.083Z",
+          "id": "117860942550287199",
+          "url": "https://tschopp.net/@Ted/117860942550287199"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11557,8 +11558,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flying-Frogs-Ribbets.md"
       ],
-      "state": "uncertain",
-      "title": "Flying Frogs «Ribbets»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-27T23:47:41.083Z",
+        "id": "117860942550287199",
+        "url": "https://tschopp.net/@Ted/117860942550287199"
+      },
+      "title": "Flying Frogs «Ribbets»",
+      "verified_at": "2026-12-27T23:47:24Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flying-Lobster-Garbug.html": {
       "aliases": [
@@ -29540,7 +29547,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-27T20:08:11.031Z",
+  "last_publication_at": "2026-12-27T23:47:41.083Z",
   "last_reconciliation_at": "2026-12-27T23:47:24Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 423,
@@ -31840,6 +31847,14 @@
       "kind": "archive",
       "operation": "3d68dd92d7570df07229ef82e5b16038377d12637381987f67f0efb89f553add",
       "url": "https://tschopp.net/@Ted/117860079437795759"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flying-Frogs-Ribbets.html",
+      "created_at": "2026-12-27T23:47:41.083Z",
+      "id": "117860942550287199",
+      "kind": "archive",
+      "operation": "0adb83da9ccc59a0d2a0ff7dabcad4a9f583a05e877118c5fbfc6f8349b94f51",
+      "url": "https://tschopp.net/@Ted/117860942550287199"
     }
   ],
   "run_count": 695,
