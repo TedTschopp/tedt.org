@@ -11470,12 +11470,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "df4f9a258d4f2d4a66b7d3638e5f7bee58daf55a7008f09554c6365585a97973",
-        "kind": "archive",
-        "started_at": "2026-12-27T15:43:02Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-27T15:43:25.693Z",
+          "id": "117859038376265714",
+          "url": "https://tschopp.net/@Ted/117859038376265714"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11483,8 +11484,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flying-Eyes-Obb.md"
       ],
-      "state": "uncertain",
-      "title": "Flying Eyes «Obb»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-27T15:43:25.693Z",
+        "id": "117859038376265714",
+        "url": "https://tschopp.net/@Ted/117859038376265714"
+      },
+      "title": "Flying Eyes «Obb»",
+      "verified_at": "2026-12-27T15:43:02Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flying-Fish-Fleshin.html": {
       "aliases": [
@@ -29512,7 +29519,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-27T08:42:28.898Z",
+  "last_publication_at": "2026-12-27T15:43:25.693Z",
   "last_reconciliation_at": "2026-12-27T15:43:02Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 421,
@@ -31796,6 +31803,14 @@
       "kind": "archive",
       "operation": "2549b9a16bee1d0f75ada6110905ee5efdc0f74983e67acdf0c928f10eb86f89",
       "url": "https://tschopp.net/@Ted/117857383146962560"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flying-Eyes-Obb.html",
+      "created_at": "2026-12-27T15:43:25.693Z",
+      "id": "117859038376265714",
+      "kind": "archive",
+      "operation": "df4f9a258d4f2d4a66b7d3638e5f7bee58daf55a7008f09554c6365585a97973",
+      "url": "https://tschopp.net/@Ted/117859038376265714"
     }
   ],
   "run_count": 693,
