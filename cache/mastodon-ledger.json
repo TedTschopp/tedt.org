@@ -11433,12 +11433,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "2549b9a16bee1d0f75ada6110905ee5efdc0f74983e67acdf0c928f10eb86f89",
-        "kind": "archive",
-        "started_at": "2026-12-27T08:42:11Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-27T08:42:28.898Z",
+          "id": "117857383146962560",
+          "url": "https://tschopp.net/@Ted/117857383146962560"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11446,8 +11447,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Flying-Death-Katal.md"
       ],
-      "state": "uncertain",
-      "title": "Flying Death «Ka'tal»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-27T08:42:28.898Z",
+        "id": "117857383146962560",
+        "url": "https://tschopp.net/@Ted/117857383146962560"
+      },
+      "title": "Flying Death «Ka'tal»",
+      "verified_at": "2026-12-27T08:42:11Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Flying-Eyes-Obb.html": {
       "aliases": [
@@ -29498,7 +29505,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-27T01:58:32.383Z",
+  "last_publication_at": "2026-12-27T08:42:28.898Z",
   "last_reconciliation_at": "2026-12-27T08:42:11Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 420,
@@ -31774,6 +31781,14 @@
       "kind": "archive",
       "operation": "a667e6cf3349941acbb73797b24c0aac312b14fd9b52843afce0067e572d9947",
       "url": "https://tschopp.net/@Ted/117855794782678781"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Flying-Death-Katal.html",
+      "created_at": "2026-12-27T08:42:28.898Z",
+      "id": "117857383146962560",
+      "kind": "archive",
+      "operation": "2549b9a16bee1d0f75ada6110905ee5efdc0f74983e67acdf0c928f10eb86f89",
+      "url": "https://tschopp.net/@Ted/117857383146962560"
     }
   ],
   "run_count": 692,
