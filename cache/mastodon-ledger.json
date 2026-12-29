@@ -11766,12 +11766,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "4ccecef080d5aee66a94b1af525d2402acb8da82f8ab221caa94333a37c5d882",
-        "kind": "archive",
-        "started_at": "2026-12-29T20:39:48Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-29T20:40:08.451Z",
+          "id": "117871529718582573",
+          "url": "https://tschopp.net/@Ted/117871529718582573"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11779,8 +11780,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Frakenpet.md"
       ],
-      "state": "uncertain",
-      "title": "Frakenpet"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-29T20:40:08.451Z",
+        "id": "117871529718582573",
+        "url": "https://tschopp.net/@Ted/117871529718582573"
+      },
+      "title": "Frakenpet",
+      "verified_at": "2026-12-29T20:39:48Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Frankenstein.html": {
       "aliases": [
@@ -29624,7 +29631,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-29T12:56:40.089Z",
+  "last_publication_at": "2026-12-29T20:40:08.451Z",
   "last_reconciliation_at": "2026-12-29T20:39:48Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 429,
@@ -31972,6 +31979,14 @@
       "kind": "archive",
       "operation": "6a54e568a54b74daaead02f6b320d470f59819d1470452486c2e0bb91e420425",
       "url": "https://tschopp.net/@Ted/117869707269709537"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Frakenpet.html",
+      "created_at": "2026-12-29T20:40:08.451Z",
+      "id": "117871529718582573",
+      "kind": "archive",
+      "operation": "4ccecef080d5aee66a94b1af525d2402acb8da82f8ab221caa94333a37c5d882",
+      "url": "https://tschopp.net/@Ted/117871529718582573"
     }
   ],
   "run_count": 701,
