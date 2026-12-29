@@ -11729,12 +11729,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "6a54e568a54b74daaead02f6b320d470f59819d1470452486c2e0bb91e420425",
-        "kind": "archive",
-        "started_at": "2026-12-29T12:56:18Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-29T12:56:40.089Z",
+          "id": "117869707269709537",
+          "url": "https://tschopp.net/@Ted/117869707269709537"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11742,8 +11743,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fragger.md"
       ],
-      "state": "uncertain",
-      "title": "Fragger"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-29T12:56:40.089Z",
+        "id": "117869707269709537",
+        "url": "https://tschopp.net/@Ted/117869707269709537"
+      },
+      "title": "Fragger",
+      "verified_at": "2026-12-29T12:56:18Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Frakenpet.html": {
       "aliases": [
@@ -29610,7 +29617,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-29T04:25:36.379Z",
+  "last_publication_at": "2026-12-29T12:56:40.089Z",
   "last_reconciliation_at": "2026-12-29T12:56:18Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 428,
@@ -31950,6 +31957,14 @@
       "kind": "archive",
       "operation": "e8ad1ef57a629ca26c43573c3e6b31204a74a10385d4e4143c1952b1b0d8c238",
       "url": "https://tschopp.net/@Ted/117867697692901964"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fragger.html",
+      "created_at": "2026-12-29T12:56:40.089Z",
+      "id": "117869707269709537",
+      "kind": "archive",
+      "operation": "6a54e568a54b74daaead02f6b320d470f59819d1470452486c2e0bb91e420425",
+      "url": "https://tschopp.net/@Ted/117869707269709537"
     }
   ],
   "run_count": 700,
