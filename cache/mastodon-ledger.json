@@ -11840,12 +11840,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "c8346653702818972ea4d0347c1c1a4c56884b7539947a0b2465d3a5d0a5501f",
-        "kind": "archive",
-        "started_at": "2026-12-30T08:42:39Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-30T08:42:59.117Z",
+          "id": "117874372058584159",
+          "url": "https://tschopp.net/@Ted/117874372058584159"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11853,8 +11854,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Free-Car.md"
       ],
-      "state": "uncertain",
-      "title": "Free Car"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-30T08:42:59.117Z",
+        "id": "117874372058584159",
+        "url": "https://tschopp.net/@Ted/117874372058584159"
+      },
+      "title": "Free Car",
+      "verified_at": "2026-12-30T08:42:39Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Freleng.html": {
       "aliases": [
@@ -29652,7 +29659,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-30T01:41:05.610Z",
+  "last_publication_at": "2026-12-30T08:42:59.117Z",
   "last_reconciliation_at": "2026-12-30T08:42:39Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 431,
@@ -32016,6 +32023,14 @@
       "kind": "archive",
       "operation": "b994e963d70fcff37820ff275c0f2ca6fbd67e6bd809039b3ca26105f22b8710",
       "url": "https://tschopp.net/@Ted/117872713112571741"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Free-Car.html",
+      "created_at": "2026-12-30T08:42:59.117Z",
+      "id": "117874372058584159",
+      "kind": "archive",
+      "operation": "c8346653702818972ea4d0347c1c1a4c56884b7539947a0b2465d3a5d0a5501f",
+      "url": "https://tschopp.net/@Ted/117874372058584159"
     }
   ],
   "run_count": 703,
