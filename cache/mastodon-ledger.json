@@ -11914,12 +11914,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "259c5f1a4ee649425473670cdc90fe4078f1bc3ffc9bad17c8bd550898316b4f",
-        "kind": "archive",
-        "started_at": "2026-12-30T22:28:40Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-30T22:29:00.814Z",
+          "id": "117877620133973583",
+          "url": "https://tschopp.net/@Ted/117877620133973583"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11927,8 +11928,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Friendlies-Harmony-Tree.md"
       ],
-      "state": "uncertain",
-      "title": "Friendlies «Harmony Tree»"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-30T22:29:00.814Z",
+        "id": "117877620133973583",
+        "url": "https://tschopp.net/@Ted/117877620133973583"
+      },
+      "title": "Friendlies «Harmony Tree»",
+      "verified_at": "2026-12-30T22:28:40Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Froghemoth.html": {
       "aliases": [
@@ -29680,7 +29687,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-30T16:37:10.483Z",
+  "last_publication_at": "2026-12-30T22:29:00.814Z",
   "last_reconciliation_at": "2026-12-30T22:28:40Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 433,
@@ -32060,6 +32067,14 @@
       "kind": "archive",
       "operation": "8564984782a880069c027c91e6c814687b48d266cf26e996057a6035371b2af0",
       "url": "https://tschopp.net/@Ted/117876236647286599"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Friendlies-Harmony-Tree.html",
+      "created_at": "2026-12-30T22:29:00.814Z",
+      "id": "117877620133973583",
+      "kind": "archive",
+      "operation": "259c5f1a4ee649425473670cdc90fe4078f1bc3ffc9bad17c8bd550898316b4f",
+      "url": "https://tschopp.net/@Ted/117877620133973583"
     }
   ],
   "run_count": 705,
