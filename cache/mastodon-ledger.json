@@ -11877,12 +11877,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "8564984782a880069c027c91e6c814687b48d266cf26e996057a6035371b2af0",
-        "kind": "archive",
-        "started_at": "2026-12-30T16:36:48Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-30T16:37:10.483Z",
+          "id": "117876236647286599",
+          "url": "https://tschopp.net/@Ted/117876236647286599"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11890,8 +11891,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Freleng.md"
       ],
-      "state": "uncertain",
-      "title": "Freleng"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-30T16:37:10.483Z",
+        "id": "117876236647286599",
+        "url": "https://tschopp.net/@Ted/117876236647286599"
+      },
+      "title": "Freleng",
+      "verified_at": "2026-12-30T16:36:48Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Friendlies-Harmony-Tree.html": {
       "aliases": [
@@ -29666,7 +29673,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-30T08:42:59.117Z",
+  "last_publication_at": "2026-12-30T16:37:10.483Z",
   "last_reconciliation_at": "2026-12-30T16:36:48Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 432,
@@ -32038,6 +32045,14 @@
       "kind": "archive",
       "operation": "c8346653702818972ea4d0347c1c1a4c56884b7539947a0b2465d3a5d0a5501f",
       "url": "https://tschopp.net/@Ted/117874372058584159"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Freleng.html",
+      "created_at": "2026-12-30T16:37:10.483Z",
+      "id": "117876236647286599",
+      "kind": "archive",
+      "operation": "8564984782a880069c027c91e6c814687b48d266cf26e996057a6035371b2af0",
+      "url": "https://tschopp.net/@Ted/117876236647286599"
     }
   ],
   "run_count": 704,
