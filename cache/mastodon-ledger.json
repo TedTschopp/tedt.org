@@ -11803,12 +11803,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "b994e963d70fcff37820ff275c0f2ca6fbd67e6bd809039b3ca26105f22b8710",
-        "kind": "archive",
-        "started_at": "2026-12-30T01:40:41Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-30T01:41:05.610Z",
+          "id": "117872713112571741",
+          "url": "https://tschopp.net/@Ted/117872713112571741"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -11816,8 +11817,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Frankenstein.md"
       ],
-      "state": "uncertain",
-      "title": "Frankenstein"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-30T01:41:05.610Z",
+        "id": "117872713112571741",
+        "url": "https://tschopp.net/@Ted/117872713112571741"
+      },
+      "title": "Frankenstein",
+      "verified_at": "2026-12-30T01:40:41Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Free-Car.html": {
       "aliases": [
@@ -29638,7 +29645,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-29T20:40:08.451Z",
+  "last_publication_at": "2026-12-30T01:41:05.610Z",
   "last_reconciliation_at": "2026-12-30T01:40:41Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 430,
@@ -31994,6 +32001,14 @@
       "kind": "archive",
       "operation": "4ccecef080d5aee66a94b1af525d2402acb8da82f8ab221caa94333a37c5d882",
       "url": "https://tschopp.net/@Ted/117871529718582573"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Frankenstein.html",
+      "created_at": "2026-12-30T01:41:05.610Z",
+      "id": "117872713112571741",
+      "kind": "archive",
+      "operation": "b994e963d70fcff37820ff275c0f2ca6fbd67e6bd809039b3ca26105f22b8710",
+      "url": "https://tschopp.net/@Ted/117872713112571741"
     }
   ],
   "run_count": 702,
