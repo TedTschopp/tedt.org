@@ -238,8 +238,8 @@
         },
         "https://tedt.org/RFP-Response-Review/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tedt.org/Reprint-Accenture-to-exit-staff-who-cannot-be-retrained-for-age-of-AI/": {
           "state": "accepted",
@@ -774,8 +774,8 @@
         },
         "https://transformer-circuits.pub/2026/nla/index.html#introduction": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -1337,18 +1337,18 @@
         },
         "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-4446.2000.00005.x": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://onlinelibrary.wiley.com/doi/10.1111/newe.12023": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/": {
           "state": "unsupported",
@@ -2003,8 +2003,8 @@
       "deliveries": {
         "https://fortune.com/2026/01/31/ai-agent-OpenClaw-clawdbot-openclaw-data-privacy-security-nightmare-moltbook-social-network/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://openclaw.ai/blog/introducing-openclaw": {
           "state": "unsupported",
@@ -2056,28 +2056,28 @@
         },
         "https://www.barrons.com/articles/cloudflare-stock-OpenClaw-viral-ai-bot-fdb3e77b?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.businessinsider.com/clawdbot-changes-name-OpenClaw-anthropic-trademark-2026-1?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.ft.com/content/078fe849-cc4f-43be-ab40-8bdd30c1187d?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.paloaltonetworks.com/blog/network-security/why-OpenClaw-may-signal-ai-crisis/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.reuters.com/business/cloudflare-surges-viral-ai-agent-buzz-lifts-expectations-2026-01-27/?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.theverge.com/ai-artificial-intelligence/871006/social-network-facebook-for-ai-agents-moltbook-OpenClaw-openclaw": {
           "state": "unsupported",
@@ -2250,8 +2250,8 @@
         },
         "https://doi.org/10.1177/09500170211015067": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://en.wikipedia.org/wiki/Erik_Davis": {
           "state": "unsupported",
@@ -2259,8 +2259,8 @@
         },
         "https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tedt.org/Agents-Dont-Click/": {
           "state": "accepted",
@@ -2735,8 +2735,8 @@
         },
         "https://datacenters.atmeta.com/wp-content/uploads/2024/10/Denmark-Odense.pdf": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://doi.org/10.1016/j.joule.2026.102430": {
           "state": "unsupported",
@@ -3130,13 +3130,13 @@
         },
         "https://mbzuai.ac.ae/news/k2-an-open-source-model-that-delivers-frontier-capabilities/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://mbzuai.ac.ae/news/k2-think-v2-a-fully-sovereign-reasoning-model/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://mimo.mi.com/docs/en-US/news/latest/1000tps": {
           "state": "unsupported",
@@ -3226,8 +3226,8 @@
         },
         "https://www.axios.com/2026/07/09/meta-ai-spark-model-update-developer": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.minimax.io/blog/minimax-m3": {
           "state": "unsupported",
@@ -3235,8 +3235,8 @@
         },
         "https://www.spglobal.com/ratings/en/regulatory/article/creditweek-will-rising-capex-test-hyperscalers-credit-strength-s101685676": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.upstage.ai/blog/en/solar-pro-3-0323": {
           "state": "unsupported",
@@ -4061,8 +4061,8 @@
         },
         "https://tedt.org/Artisanal-Software-Craftsman/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tedt.org/Beyond-the-Light-Bulb/": {
           "state": "accepted",
@@ -4869,8 +4869,8 @@
         },
         "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -4985,8 +4985,8 @@
         },
         "https://nordvpn.com/blog/is-github-copilot-safe-to-use-at-work/#:~:text=,what%20they%20are%3A%20just%20suggestions": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tedt.org/AI-Engineer-Coach/": {
           "state": "accepted",
@@ -5490,13 +5490,13 @@
         },
         "https://venturebeat.com/ai/google-and-openais-coding-wins-at-university-competition-show-enterprise-ai": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://venturebeat.com/ai/openai-unveils-new-model-gpt-5-codex-optimized-for-agentic-coding": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://x.com/sama/status/1969835407421374910": {
           "state": "unsupported",
@@ -5934,8 +5934,8 @@
         },
         "https://www.businesswire.com/news/home/20251014317368/en/SUPERAGENT-AI-Launches-Suite-of-AI-Agents-to-Automate-the-Entire-Insurance-Sales-Funnel-From-First-Call-to-Final-Quote": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.cbinsights.com/research/report/ai-trends-q1-2025/": {
           "state": "unsupported",
@@ -5943,8 +5943,8 @@
         },
         "https://www.congress.gov/bill/119th-congress/house-bill/238": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.forbes.com/councils/forbestechcouncil/2025/05/19/intelligence-too-cheap-to-meter-positioning-for-the-future-of-ai/": {
           "state": "unsupported",
@@ -5960,8 +5960,8 @@
         },
         "https://www.wsj.com/opinion/the-robots-that-handle-your-amazon-orders-0eb2f6e7": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://x.com/dwarkesh_sp/status/1885357384866160762": {
           "state": "unsupported",
@@ -6276,8 +6276,8 @@
         },
         "https://tedt.org/prompts/Simulation-Creator.md": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -10701,8 +10701,8 @@
         },
         "https://www.alvarezandmarsal.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.bain.com": {
           "state": "unsupported",
@@ -10718,8 +10718,8 @@
         },
         "https://www.ft.com/content/2b15601b-8d02-4abe-a789-7862874042be": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.linkedin.com/in/antonio-alvarez-iii-80090/": {
           "state": "unsupported",
@@ -10731,8 +10731,8 @@
         },
         "https://www.linkedin.com/in/marco-amitrano-b4155b19/?originalSubdomain=uk": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.linkedin.com/in/marksbunker/?originalSubdomain=uk": {
           "state": "unsupported",
@@ -10752,13 +10752,13 @@
         },
         "https://www.mckinsey.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.pwc.com": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www2.deloitte.com": {
           "state": "unsupported",
@@ -10854,8 +10854,8 @@
       "deliveries": {
         "https://americanhistory.si.edu/lighting/19thcent/consq19.htm": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/": {
           "state": "unsupported",
@@ -10871,8 +10871,8 @@
         },
         "https://jods.mitpress.mit.edu/pub/ageofentanglement/release/1": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/": {
           "state": "unsupported",
@@ -10940,13 +10940,13 @@
         },
         "https://www.metmuseum.org/exhibitions/listings/2012/printed-image-in-china": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/": {
           "state": "retry",
-          "attempts": 56,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 57,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction": {
           "state": "unsupported",
@@ -11092,8 +11092,8 @@
         },
         "https://doi.org/10.1093/qje/qjae044": {
           "state": "retry",
-          "attempts": 42,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 43,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://openai.com/index/sycophancy-in-gpt-4o/": {
           "state": "unsupported",
@@ -11333,13 +11333,13 @@
         },
         "https://www.loc.gov/item/97502309/": {
           "state": "retry",
-          "attempts": 29,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 30,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.nasdaq.com/videos/anthropic-pbc-rings-nasdaq-stock-market-opening-bell": {
           "state": "retry",
-          "attempts": 29,
-          "next_attempt": "2026-12-31T02:17:09+00:00"
+          "attempts": 30,
+          "next_attempt": "2027-01-01T03:47:12+00:00"
         },
         "https://www.withplayground.ai/research/robot-frontier-accelerating": {
           "state": "unsupported",
@@ -11554,6 +11554,1708 @@
         "https://tools.tedt.org/shared-secret-clock.html": {
           "state": "unsupported",
           "attempts": 1
+        }
+      }
+    },
+    "https://tedt.org/Live-and-Drink-a-Journal-of-Qud/": {
+      "fingerprint": "09dbd4d157dcc11dfbb3439977c3f688ded1339dcfef43b83e787e62c33c15bc",
+      "targets": [
+        "https://cavesofqud.com/",
+        "https://cavesofqud.com/roadmap/",
+        "https://cavesofqud.com/the-black-glass/",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/148582/tomb-of-the-eaters-feature-friday-may-23-2020-beta-branch",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/162886/the-tomb-of-the-eaters-is-here",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/307634/the-palladium-reef-feature-arc-is-complete-and-now-live-patch-notes-here",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/323574/feature-friday-december-10-2021",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/461946/feature-friday-december-9-2022",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/464757/the-moon-stair-is-here",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/49325/feature-friday-september-21-2018-hindren-patch",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/679743/feature-friday-february-9-2024",
+        "https://freeholdgames.itch.io/cavesofqud/devlog/68922/feature-friday-february-22-2019",
+        "https://kitfoxgames.medium.com/the-2025-nebula-award-for-best-game-writing-a-case-for-caves-of-qud-17a00794b809",
+        "https://media.tedt.org/files/00b1cda1c5b31145ebbd7a3841d61435463d7f741ca0811cc8c42f6852ace162.webp",
+        "https://media.tedt.org/files/030469636da4658b3f146a8ab63f41217e7d4cd3c8b2c1a641edc2cf6a4c3708.webp",
+        "https://media.tedt.org/files/0793d63377cd6295fda4d36e6e74664349e8e6a5acf41e4492413577aed6a492.webp",
+        "https://media.tedt.org/files/0ab1df5b7be07733b72ae05b0e760e56e82ab59d84fa9078817eb1f1cdb0ffa1.webp",
+        "https://media.tedt.org/files/0b7889cd1a21c469144b2b181e82f7ac65be03bcd8a5548482e9a845165dc741.webp",
+        "https://media.tedt.org/files/0b984231b593f19b74aeb3eb5e98f3c28a0cb6ecbf70f28c0b8a5a4869ef39ee.webp",
+        "https://media.tedt.org/files/0dd740ac46e52caf76b7d81b5408e64ac82214910fe4962fd3a71fc181fed5fa.webp",
+        "https://media.tedt.org/files/0f5c0704f8b74dbf06625b83014747ef6161ddbe1b3309621ebb28fb6fc9d6cd.webp",
+        "https://media.tedt.org/files/10adb5809756ac113523d685227c68fc7da0febde3b8f2023b8d408b97febcce.webp",
+        "https://media.tedt.org/files/140ac0fad227bcc5aa8e5a9b5d2042d23dc01eac8c85a526e379c055f1fe5230.webp",
+        "https://media.tedt.org/files/161c9a00b7e0b3135411797383bbe50b58eb711401177ab8639e65a51b80a943.webp",
+        "https://media.tedt.org/files/16597afb06a6a0af85740a2737492b68cdf8d2bdac0989c762e27bce2c01d372.webp",
+        "https://media.tedt.org/files/17127cb2909e4564b0f4cd365669d4cb0e617b411c0e9da94885a16c68a646e5.webp",
+        "https://media.tedt.org/files/1a99734da95c882fab7073dfe67b1da675e46b27d2227694b87df63e11d48209.webp",
+        "https://media.tedt.org/files/1ae0a3748474715551a387fcb173ab74787cd666501a179d41a9b30d5e970d9e.webp",
+        "https://media.tedt.org/files/1c44f855727ac6525afdd013c0ffa931049ad48f2e46d130c1f645a16c08c192.webp",
+        "https://media.tedt.org/files/1cbd83d29e5c5ed7f9e756b72f39a4aeef962ad521cc4e54f78bce749c343ed7.webp",
+        "https://media.tedt.org/files/1d01805d32fcfdeb50bd00d4679b67bf923fe08a444d284788d7b85548ee789c.webp",
+        "https://media.tedt.org/files/1e6fafc8073bdbf9a2794c12e502a998bf38fee3d375d47d2ce4991847850e8e.webp",
+        "https://media.tedt.org/files/1f67368f28a9b43cfee402812cb280fc04e73faf1e4c75d77672808743b25101.webp",
+        "https://media.tedt.org/files/210a208634cde03aef227113948481f649775b58bbd01e82c3e2671b23d3e616.webp",
+        "https://media.tedt.org/files/2426022f486455a83832e791caf31e3f1a3d56126ddf42c59a8febe5fd575828.webp",
+        "https://media.tedt.org/files/246da2259ffee29d408ec9f59d1a65d63f7b9d4442dac752cb2c6a47600fb0a7.webp",
+        "https://media.tedt.org/files/28fac3bc25ccdd083b364a3cb1e28e4960fd1b0f3d6c3bc5778ee43f59fc17de.webp",
+        "https://media.tedt.org/files/2a59ef8c9eaa370f9eb2171f7ed417e031330070fa29ddcf1801cdbeed3077e1.webp",
+        "https://media.tedt.org/files/2d2ead6d643d3134309263187239933e94ec6902a632f42991cc1a834694b643.webp",
+        "https://media.tedt.org/files/2e1b05fae0e11386dfc77defa19f33aef1c27de020cb3b4d7ebceb07674d9ef9.webp",
+        "https://media.tedt.org/files/2fa3bc6224c217781e3726b0452e930d19348f1d442d585238d174e8eccef869.webp",
+        "https://media.tedt.org/files/35e05be3aafde3099b6750cc84b2c48f29ee27a941e4d14b3c9e01b1074d78a4.webp",
+        "https://media.tedt.org/files/366c6a4bde307fb2e90d6c1ee34019baea172921a4be15970f726602edf869f0.webp",
+        "https://media.tedt.org/files/367114fb9d2c54bbc29e62f9acfd25ef6f0902f4114d6090d2cc76b39a9390a8.webp",
+        "https://media.tedt.org/files/37899bd043c5bf9b0d468858ddab85f8c504a6eae52300c4889f749c7e467602.webp",
+        "https://media.tedt.org/files/380ff6a41cd35d65c9ec45b70debcd02313286b4da8383d64035643ff882061f.webp",
+        "https://media.tedt.org/files/383a1a9f1dbe037684985cbe2c0a3c5a7f1f1f06d1af662adb0d20b40d92498f.webp",
+        "https://media.tedt.org/files/38e861e9aa02744cce1f9056de19e864cf27d7a4a15b8b1f9dfa8749a7ba692b.webp",
+        "https://media.tedt.org/files/398ad41e766d1f794a21d1bfa777260266d20dc78b0c9ed5859fa77cef18cace.webp",
+        "https://media.tedt.org/files/3b7730aeac8edda00f89165de546858582d3d12784446a18e44a9fc343c0f803.webp",
+        "https://media.tedt.org/files/3e7d0052cf8817eedf20de2fc512f0d46a7a06d333d749a36fb43648c34d6a2d.webp",
+        "https://media.tedt.org/files/41518aeff2c4f81be3cb1fc8911006545aec8672c0d30e481870debb2dd7649c.webp",
+        "https://media.tedt.org/files/416f9260d7ec50ee92fc46649fb898642bbbbd50cd45e7d76549a150e87120b4.webp",
+        "https://media.tedt.org/files/41cfddf3deb3efd7617aba3ea4de173960bbf993d61e0c0962b00e6f212ceab1.webp",
+        "https://media.tedt.org/files/41f42e201044eacc47065b361e709d8e10024a4bae663ac9be43103b207bc5e5.webp",
+        "https://media.tedt.org/files/44b30b5dd128917aa8b3eb218ba12c41464a9bf35c284b01e31f620889827508.webp",
+        "https://media.tedt.org/files/48277fe58f903d2ea745a2db93c2213c98e53c8ac6e48a87a90d8b797ad1456b.webp",
+        "https://media.tedt.org/files/4a6093a67b64a6cac624c38b38c2fbc413f863dba8fde7b110f81793565f5ffd.webp",
+        "https://media.tedt.org/files/4cf2d58ace3e7cc0c3e109648e3c3c95b890dfb3dd6d7573eb7a25289f7a9ad2.webp",
+        "https://media.tedt.org/files/4ed4015dd12f7b29b01b41c0a9da2a0b1148ad06e258ab912f3c4dc956e3c1b5.webp",
+        "https://media.tedt.org/files/4fc2fa4374a97ea801667514ee52d5ff65f11dbed85d6a8a148036046d9682f3.webp",
+        "https://media.tedt.org/files/51653ac7cc0405ac6c18a8720dfab55ce4b8099eef2faebfc332a03b5c7ba067.webp",
+        "https://media.tedt.org/files/53ec91b216d79258774fc31d434dc45010941dbb78a40dd10aa218aaaf492fc1.webp",
+        "https://media.tedt.org/files/55436e893ef3b2464753cb88e83550de227de6ef988161e62b4686906b984c39.webp",
+        "https://media.tedt.org/files/562659e82e8f687e555ff459da1e665c36d3f607de71e53c43cdfbd2f10b4bb5.webp",
+        "https://media.tedt.org/files/56c659092a2e50ede7a780eb084e44380274045ddd4f31819c15cf6a13c1092f.webp",
+        "https://media.tedt.org/files/578c8988591ef40ef30ccef85c581cba95e945a64d7bf59c7250daabc8c978c7.webp",
+        "https://media.tedt.org/files/57ea2650ab9ca24d7040916dd983e43769f77a54c6c88a27f1a9be41e6127a4c.webp",
+        "https://media.tedt.org/files/582d2b221f18e36da08568269aebc3b7cf3aca975630c74eee490413a7b527c3.webp",
+        "https://media.tedt.org/files/5cd5d01d2152c7fc51f17274d9581621bf6dc22bd8d99c87b41f398212d9f551.webp",
+        "https://media.tedt.org/files/5efe0515c3e3aa6e68e446551c489d62841ae2362e07b37e0fe6e3811468e733.webp",
+        "https://media.tedt.org/files/63b3c40e18d7f5ce156a54193a4e57f2cdd2a06b44c60541b3e21877b3a69cc1.webp",
+        "https://media.tedt.org/files/643f4380858362a46e0839d8f37afaf5d0a4a2ce739d72fd152bee053a8d23da.webp",
+        "https://media.tedt.org/files/64abd16acf8727e9a2620dca1545dc02213a5224d8b962f9fcdde5b882c2ba4c.webp",
+        "https://media.tedt.org/files/657f88d3030174166c4fc21b6556812503979c662cb2ceb5f53fb230089cda6d.webp",
+        "https://media.tedt.org/files/6756a114234fd75d952fa682b6db2b66fed09e2ad6e6a2e5b4fcb1675f8155db.webp",
+        "https://media.tedt.org/files/67a8a2b21bf373ee91e00d47a152e09ebeea4909054f718fdec3e2c5413a5121.webp",
+        "https://media.tedt.org/files/6825753a6229d59340d49b6aebbea846c0be04b97c324041a555333bcb6bf0f3.webp",
+        "https://media.tedt.org/files/6b3a7693047225a337b654bc6b2eeb0f511063a27af6329ea715c2079c2c5352.webp",
+        "https://media.tedt.org/files/6b679424e634dbacd2ff8958375b31d9d7f22a32c3b57e824ee235a447796d94.webp",
+        "https://media.tedt.org/files/6bb1a0e59574891cf2ebb4003012c9ae9032f9dffcb15ffc8c0f57ce8b3561ba.webp",
+        "https://media.tedt.org/files/6c276669725df8d8e9a52f29cc002b059bda401d297d543ddcd1dedebd6cad0a.webp",
+        "https://media.tedt.org/files/6d4808ce45ae8598414e5c9e582c3dcfd08f590fbcee6d9c75292deb31ab3aac.webp",
+        "https://media.tedt.org/files/6d48196fc2130567ba934d51a68fb1c3bf525a42add77521daecc5f65b118782.webp",
+        "https://media.tedt.org/files/6e4d4aefdf7512bbbe2c34950b6222d1885de7f0e9002d89561bf67252c3cdfb.webp",
+        "https://media.tedt.org/files/70ef9d7ec474ad53d0f65574d0f94c435b0d65f7f8c92225ac96b30ab4708453.webp",
+        "https://media.tedt.org/files/71356dbbe6c8970d14dff1b7995c73147d633c1f40d9e2dccd5b6ae174afc7e7.webp",
+        "https://media.tedt.org/files/71704a9f2ddb7419612f54174d66432443cd2deb8a42644975627ff33aee5a56.webp",
+        "https://media.tedt.org/files/73fcb90ff86ebe2fe24633a5ca9a57d8e5ca6bff4f19814ad210b7754ec59fd1.webp",
+        "https://media.tedt.org/files/75190b1eff400925dedf43da4b42f8b28303339a0bbf26484414c10517bddd95.webp",
+        "https://media.tedt.org/files/754abf129766f1220fd149c1faec5c55a3d48157ddba7e37c6eaf9855a6673e1.webp",
+        "https://media.tedt.org/files/77f46b6eb1a3820a018697b5f1bdd5f2c7009ddbcea26b4827ce54bd6d2ecbae.webp",
+        "https://media.tedt.org/files/7a22dfebbf1ae5edacdd707b9dff96c22e0e86562462a5d35627b87986df0af4.webp",
+        "https://media.tedt.org/files/7a2a96611d0d7184dfa142b99389900dc1fb10d03c42d4f610442c53675f9df9.webp",
+        "https://media.tedt.org/files/80b56c76bdf9d142197cf61785069c515734635b077275680861b896da4768a6.webp",
+        "https://media.tedt.org/files/80bfb9d78da6957e6d85c20f517b077cd0ff376c29a400696650e5e173bcd55f.webp",
+        "https://media.tedt.org/files/81beaa36f338c75bd186f09c4329723f4c0503719c9ac1fecd8e160e24381c42.webp",
+        "https://media.tedt.org/files/83ac84fe211bc2ab1b376c9abc08a2510d166bdd8253eb951571f6b369692fda.webp",
+        "https://media.tedt.org/files/865927c24c00be04532ad33f04165ec1048d9d3b9effd821f179e7fd715de371.webp",
+        "https://media.tedt.org/files/885372f3282ae1bbf2cd86167d2e8a372c6bf788ceca65cc4259eb142b311e3c.webp",
+        "https://media.tedt.org/files/8cc535165256db4a308c921aeb9fd8282ceb2ef09ff294b16549aca7ba43086a.webp",
+        "https://media.tedt.org/files/8cea225b58eac71e5d5261c79df9e6af097f88186d5131b9a386c83d062226ac.webp",
+        "https://media.tedt.org/files/8d7969e48a992b2ce14abb01cd8d4e8f13fec2356e956327a262343aca733b54.webp",
+        "https://media.tedt.org/files/8dca7dbd67311f0e3560b6cf6edcfcc944b64b8eb1376d49779d4d18f8a775a9.webp",
+        "https://media.tedt.org/files/8e012d18565a5604eba1e8496a5c4cad6d693bb605337186c88ba45cbe54adf4.webp",
+        "https://media.tedt.org/files/908e06bd308ef24ee624a2457a2cf1187d5520055ee953b8d88b33638707fffb.webp",
+        "https://media.tedt.org/files/926aecaed8a0af7ff74570dac8446a6e9365b5a6d09c1970ed799d1b6e44a222.webp",
+        "https://media.tedt.org/files/96ea2309a293ec0a390f0fce2e1b9dad9b7ce13f39195b29c45cd026d1264db6.webp",
+        "https://media.tedt.org/files/994266d55c95b92954669f9205a111ccfb6a32fc39a65e91b237a8e7ded1c38f.webp",
+        "https://media.tedt.org/files/9bb62a6b1f093153f4a2bdb429c37fd09181d908267775c1141a19faeb06d142.webp",
+        "https://media.tedt.org/files/9ed9dabe2f20b65e7cd4045dce3a699bbd99ab8b23c04cb1c12f41f7933334d1.webp",
+        "https://media.tedt.org/files/a0e41de18d8093a0469b4d658aab52dd520f72e2c16209ee969c5c0026b1fd59.webp",
+        "https://media.tedt.org/files/a0f1f91f3d35ca28a57405cb2dff945c179780b515c99066c250508819ad3c3c.webp",
+        "https://media.tedt.org/files/a2d8e9908aba1bf97d00cff727d2168d25f03f6e0ac56a03f1f2dd35259f207f.webp",
+        "https://media.tedt.org/files/a554323cdb74e735eee6bd2ea2a2bb3b0fc62b5cad0312faa42f562685ac1acf.webp",
+        "https://media.tedt.org/files/a596ef8713bb15131158a287d35c1825a95fb4d5f14ce359fb5a05931cdbbfc6.webp",
+        "https://media.tedt.org/files/a70c282c416d2dc02c99a1daedec43433b381d07e4e925c6a5ffd29fc377b0eb.webp",
+        "https://media.tedt.org/files/a8f4944a832f4d25b569a8f3bcfbe9153751a0643896f360386e95ad781ed21a.webp",
+        "https://media.tedt.org/files/aa5ae527eee19c5278cbeea129c3dbec3db6882fb4b80735da2db39ecc6533ae.webp",
+        "https://media.tedt.org/files/ace52a89faf7b87d2977e1494b00acac9c5bc38502494a8314988988dde45174.webp",
+        "https://media.tedt.org/files/ad5d13ce21f587fc19767ca1b1044b4d4c36cd212cdad03827c38b9d864a022a.webp",
+        "https://media.tedt.org/files/af4ee9e711299572fa1637ef9727d5083cfcf21b7da71e5c8ef31973d32b4278.webp",
+        "https://media.tedt.org/files/af9f126021dce36aca5ad96f544e486600b3bfbff6aff7c737478a23f9763d37.webp",
+        "https://media.tedt.org/files/b1405fa8be71f512aee418cacc1c2785c0dbf8d941f6d998d8162aa0e928deab.webp",
+        "https://media.tedt.org/files/b253b01b723222dac47d0856bf32a85eee2316b52edf20b681e263d52730ebbe.webp",
+        "https://media.tedt.org/files/b49123b40e966b3af2d0ae3b3f2d8a561320b8752f7e0f99fd1e2f42f5f908c8.webp",
+        "https://media.tedt.org/files/b569320f3c0ceddb22e65004e834733c36d33c62612df87b0b6777fcb3c2be2d.webp",
+        "https://media.tedt.org/files/b7350f0defe15476c8928fe49e870ef1b5dc20f19c8728cb509003d1c34cfc97.webp",
+        "https://media.tedt.org/files/b7fe68e173858bde571ef94f0fe4379581da662b12e34a80301388ceccd7c67c.webp",
+        "https://media.tedt.org/files/b8faa558be78c8c17ffcf6e85bd948b0b2cdae81ac4be2136835906188313118.webp",
+        "https://media.tedt.org/files/b92ddd677d7c5d1fc6e5a8b4bdee90214c89d36f2fbca261a6d811532aa8d7e8.webp",
+        "https://media.tedt.org/files/b9910be5eb511578cc5457af892f480dfc87eb429dc53bf831bb1eccb2b86939.webp",
+        "https://media.tedt.org/files/baa615b008550df953ba02403be5f68fa6914a38a766c1aa3190e4d719dba43e.webp",
+        "https://media.tedt.org/files/bc1bd7bf994da559411692345a161a5f2c26ac7c9386b3e1fbe77f1d1f73003a.webp",
+        "https://media.tedt.org/files/bca798359fcae73b56d8e0e56050d73dd1f606dd87ec4f779658959cd56ad040.webp",
+        "https://media.tedt.org/files/bee865757586b4a4e12503124919b9ada97b791a22bc75204c8580e794d7c30a.webp",
+        "https://media.tedt.org/files/bfe7d520c696abda6808172d0421f049e31e48d46e462c4d022e790fabdaf880.webp",
+        "https://media.tedt.org/files/c0df01403a4c8f3930e25962e34d09fe4d9da07234f94defac8b3483b33d9440.webp",
+        "https://media.tedt.org/files/c145582d858c00ee4bd2c9a686a959e5fd331ced87da8b585329a9e65a65977c.webp",
+        "https://media.tedt.org/files/c505a515b63ad632a0b6732b2c6cfbf9a4e2807ba9b9a4476e854edac6c0531c.webp",
+        "https://media.tedt.org/files/c64b14751125ba957c5bed628a0b467f976a3ff5ed584597f37508425d7af39e.webp",
+        "https://media.tedt.org/files/c7df77cadef124f0a29e5b07a44c5abc0360afd270ffbbcccfb2fe4f049715be.webp",
+        "https://media.tedt.org/files/c847003434cca3fbbf0c718cf6235226a85be5503ff6af88f6945ec2c0875365.webp",
+        "https://media.tedt.org/files/c853b35dee63addd545301518e9473546ab1b715b8276be699d572eea70b8c23.webp",
+        "https://media.tedt.org/files/ca53b235280b3b5bfe612d5cb11e7f78914bd7ab411e2653be22b728c46dcf90.webp",
+        "https://media.tedt.org/files/cb8556536839c2e8b538de567dee9f84a279360c1c3c46c5a1167540c4b3a271.webp",
+        "https://media.tedt.org/files/ceecf1fbc6b4ff1cf6887b36a23e99b033370afe6c30868b8ae432bf7caf37b2.webp",
+        "https://media.tedt.org/files/cf7f928390c13de5b7e7012096a323781144e4f84c35652ab66f314f8ea11b90.webp",
+        "https://media.tedt.org/files/d17a0486774c2ff63e6d294d63dca8034b1250b21a54491b38315ce7aad35146.webp",
+        "https://media.tedt.org/files/d1830c7d914bd37ff1e4ecc76021818e844dff993af70dab2efdc3d1929624a5.webp",
+        "https://media.tedt.org/files/d2d6d0d85fdb4258eccbffaff19c3b4ad8d23ac8f4f8ab13d7670f80e71d5ec9.webp",
+        "https://media.tedt.org/files/d300296265e8ee25ce539f84465e310a5c38421e517e85fdeea9f43b40c1011b.webp",
+        "https://media.tedt.org/files/d3ff2871903947afb732d195a2d1609c07f7fb879df1cfdf4170fc13aee8357f.webp",
+        "https://media.tedt.org/files/d68a879dd15fc6d9f68d5c99f96c7fd95cb43ec19760334733062c04b46092e5.webp",
+        "https://media.tedt.org/files/d6f89aac556fb8aea63f6295cac3c46eae8e4f5142d880c3d6b67a179b34828b.webp",
+        "https://media.tedt.org/files/d9af90bb5f616992311b955aaf7d93ec7d05e86b9d9d97728779fb92823e6157.webp",
+        "https://media.tedt.org/files/d9ea4fe6caa5506b9ae10c6fa6bbfcf7dad72a9f1476e0b2343b9e655081d37d.webp",
+        "https://media.tedt.org/files/db7d54df8b7d06ebe441637a387ca31387d3c90f416b41a16d09f7c1db63a2bc.webp",
+        "https://media.tedt.org/files/db95d9e4755a68c8ada716336b796255d1bc1d6ba5bd8e96fcf761f5393a7dc5.webp",
+        "https://media.tedt.org/files/dc3b301d749625a9e4dc229c47bf60ec23adf0945752794b1f1bdd255bb16142.webp",
+        "https://media.tedt.org/files/dcebe9aa5fa23825d7306bdbd6e6386dffc7eb49f2be5acacbbc5df15acad1af.webp",
+        "https://media.tedt.org/files/dd7463f88b3048831fea13bc0a9ef6c8973086eb1c2054f12f98b5a6abd035bf.webp",
+        "https://media.tedt.org/files/de8bb1c29b6c56bfa1a5321d0827bc61bf32b4c39bc9f442706f71dead967e55.webp",
+        "https://media.tedt.org/files/e0917cdf8f10ce962c061df156cdad5ecd15ece42b9f4aca6ea830f6b6313517.webp",
+        "https://media.tedt.org/files/e0f55aca99da0fb84a8226bbb1a3a99fd6609681e67748b422107f1ab95bc1d5.webp",
+        "https://media.tedt.org/files/e124f5f3914c38fd22141d33bd4ca9ade3f8225c38a4a543a5c21b77e0ed3ba2.webp",
+        "https://media.tedt.org/files/e1c2588029136e8a57ea64fc46cc16d83b1af55d0caa4d6ee058f67574a782b0.webp",
+        "https://media.tedt.org/files/e28365f9f169ca3ed23509d1c3b8e0586c1291220e931629ca88b334ee78708d.webp",
+        "https://media.tedt.org/files/e748d1d6c4b5c3670fd98df8689825f212966fe6cbe57a8a7ba2c530c8228cd8.webp",
+        "https://media.tedt.org/files/ea869389167de2b1020a944ae588155093eba8a47fd16ed3edc15c318ef74ec4.webp",
+        "https://media.tedt.org/files/eaae41e42d101f3c99a9d1195af175ba80c39a00fb4c6fdd216c67b8c54ee625.webp",
+        "https://media.tedt.org/files/ec8e237730e64da850dda0323448b911f5d38d8ea6fe5a475f4dcbdbbbe5282e.webp",
+        "https://media.tedt.org/files/ef8a8f8e63e30c2ff35396b0730c5018ee6a4c0f465c9ff65dbb531a31d34052.webp",
+        "https://media.tedt.org/files/f0fa3bbcaf904dbe32e8eb0cd95b8688b90b1d8f8150e3260a56f1924f0ae4a6.webp",
+        "https://media.tedt.org/files/f2269229e6e54f3c3aded84588e1cf2b901eed5f2bde869e86d46e15f6a1544d.webp",
+        "https://media.tedt.org/files/f419f2ca9de76bf9533af268c97ee4d622c3a22278d0e73adfbaecd0bedbe5d7.webp",
+        "https://media.tedt.org/files/f5600c5fcdb3fb24fdc463994ec41e614c90acf74152e9f7ad0236ddf8343164.webp",
+        "https://media.tedt.org/files/f93dde2db6d3227947549107dc8552716adce1dd4747a215171ace59005decd1.webp",
+        "https://media.tedt.org/files/fad35a27cf035f9cc1e66fd534f7091660e86d2e30a0224830bbfc5270648352.webp",
+        "https://media.tedt.org/files/fb9660544dbb85ed99c0e66791fdbde36396f6002e7d6d5e4d5447385caae00a.webp",
+        "https://media.tedt.org/files/fcb8b0af14b381c5d23fee5dfea652f9bffa332bf570260822f15642e26ed633.webp",
+        "https://media.tedt.org/files/fd6e886b5b4e3ba89558bfcd5787b6c67c254728b8be652b1450b4ee4481f2bd.webp",
+        "https://media.tedt.org/files/ff0cab9197a1c37fa42480f706e50c927480c26bdc119fff99f3f6a7db673d56.webp",
+        "https://steamcommunity.com/app/333640/discussions/0/1484358860935962761/",
+        "https://steamcommunity.com/app/333640/discussions/0/2275953283816783922/",
+        "https://steamcommunity.com/app/333640/discussions/0/3969311271662590611/",
+        "https://steamcommunity.com/app/333640/discussions/0/530646080848194826/?ctp=30&l=portuguese",
+        "https://steamcommunity.com/app/333640/discussions/0/598513885981474104/",
+        "https://steamcommunity.com/app/333640/discussions/0/598514808890864239/",
+        "https://steamcommunity.com/app/333640/discussions/3/2765630416828281565/?l=ukrainian",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3008491742",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3012073658",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3020418374&l=hungarian",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3441842366",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=484204201",
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=485294321",
+        "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/",
+        "https://store.steampowered.com/news/app/333640/view/711168036880517656",
+        "https://store.steampowered.com/news/posts/?appgroupname=Caves+of+Qud&appids=333640&enddate=1647065484&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1448566919",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1452926371",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1462598733",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1478210840",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1592626843&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1596260131&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1637711613&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1643428439&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1677099092&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1695449147&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1702717949&feed=steam_community_announcements",
+        "https://store.steampowered.com/news/posts/?enddate=1716599289&feed=steam_community_announcements",
+        "https://tools.tedt.org/inside-ai/",
+        "https://wiki.cavesofqud.com/",
+        "https://wiki.cavesofqud.com/wiki/3D_cobblers",
+        "https://wiki.cavesofqud.com/wiki/A_Canticle_for_Barathrum",
+        "https://wiki.cavesofqud.com/wiki/Amaranthine_prism",
+        "https://wiki.cavesofqud.com/wiki/Argyve",
+        "https://wiki.cavesofqud.com/wiki/Asphodel,_Earl_of_Omonporch",
+        "https://wiki.cavesofqud.com/wiki/Astral_tabby",
+        "https://wiki.cavesofqud.com/wiki/Barathrum_the_Old",
+        "https://wiki.cavesofqud.com/wiki/Bits",
+        "https://wiki.cavesofqud.com/wiki/Bits/Items_by_bits",
+        "https://wiki.cavesofqud.com/wiki/Blue_jell",
+        "https://wiki.cavesofqud.com/wiki/Brain_brine",
+        "https://wiki.cavesofqud.com/wiki/Carbide_shield",
+        "https://wiki.cavesofqud.com/wiki/Cat_cherub",
+        "https://wiki.cavesofqud.com/wiki/Ceremonial_vibrokhopesh",
+        "https://wiki.cavesofqud.com/wiki/Cherub",
+        "https://wiki.cavesofqud.com/wiki/Chrome_key",
+        "https://wiki.cavesofqud.com/wiki/Chromeling",
+        "https://wiki.cavesofqud.com/wiki/Cloning_draught",
+        "https://wiki.cavesofqud.com/wiki/Convalessence",
+        "https://wiki.cavesofqud.com/wiki/Corpus_Choliys",
+        "https://wiki.cavesofqud.com/wiki/Crystalline_halo",
+        "https://wiki.cavesofqud.com/wiki/Crystalline_jile",
+        "https://wiki.cavesofqud.com/wiki/Crysteel_aegis",
+        "https://wiki.cavesofqud.com/wiki/Ctesiphus",
+        "https://wiki.cavesofqud.com/wiki/Decarbonizer",
+        "https://wiki.cavesofqud.com/wiki/Detuned_antimatter_microreactor",
+        "https://wiki.cavesofqud.com/wiki/Droid_scrambler",
+        "https://wiki.cavesofqud.com/wiki/Drop_of_nectar",
+        "https://wiki.cavesofqud.com/wiki/Dysfunctional_AI_master_unit",
+        "https://wiki.cavesofqud.com/wiki/Earth_Face",
+        "https://wiki.cavesofqud.com/wiki/Eater%27s_flesh",
+        "https://wiki.cavesofqud.com/wiki/Eaters%27_nectar_injector",
+        "https://wiki.cavesofqud.com/wiki/Elastyne_skin_suit",
+        "https://wiki.cavesofqud.com/wiki/Elder_Irudad",
+        "https://wiki.cavesofqud.com/wiki/Enigma_snail",
+        "https://wiki.cavesofqud.com/wiki/Entropy_cyst",
+        "https://wiki.cavesofqud.com/wiki/Flawless_crysteel_aegis",
+        "https://wiki.cavesofqud.com/wiki/Floating_glowsphere",
+        "https://wiki.cavesofqud.com/wiki/Folded_carbide_long_sword",
+        "https://wiki.cavesofqud.com/wiki/Fullerite_flake_armor",
+        "https://wiki.cavesofqud.com/wiki/Fullerite_two-handed_axe",
+        "https://wiki.cavesofqud.com/wiki/Girsh_Bethsaida",
+        "https://wiki.cavesofqud.com/wiki/Glowfish",
+        "https://wiki.cavesofqud.com/wiki/Great_saltback",
+        "https://wiki.cavesofqud.com/wiki/Grit_Gate",
+        "https://wiki.cavesofqud.com/wiki/If,_Then,_Else",
+        "https://wiki.cavesofqud.com/wiki/Irritable_tortoise",
+        "https://wiki.cavesofqud.com/wiki/Jilted_lover",
+        "https://wiki.cavesofqud.com/wiki/Joppa",
+        "https://wiki.cavesofqud.com/wiki/Joppa_recoiler",
+        "https://wiki.cavesofqud.com/wiki/Juice_sap",
+        "https://wiki.cavesofqud.com/wiki/Kesil_Face",
+        "https://wiki.cavesofqud.com/wiki/Levant_Face",
+        "https://wiki.cavesofqud.com/wiki/Mechanical_wings",
+        "https://wiki.cavesofqud.com/wiki/Mehmet",
+        "https://wiki.cavesofqud.com/wiki/Metamorphic_core",
+        "https://wiki.cavesofqud.com/wiki/Metamorphic_polygel",
+        "https://wiki.cavesofqud.com/wiki/Mirror_dust",
+        "https://wiki.cavesofqud.com/wiki/Mirror_shard",
+        "https://wiki.cavesofqud.com/wiki/Nanoweave_vest",
+        "https://wiki.cavesofqud.com/wiki/Neutron_flux",
+        "https://wiki.cavesofqud.com/wiki/Nima_Ruda",
+        "https://wiki.cavesofqud.com/wiki/Null_Face",
+        "https://wiki.cavesofqud.com/wiki/Olive_Face",
+        "https://wiki.cavesofqud.com/wiki/Otho",
+        "https://wiki.cavesofqud.com/wiki/Palladium_strut",
+        "https://wiki.cavesofqud.com/wiki/Palladium_strut_with_coral_growth",
+        "https://wiki.cavesofqud.com/wiki/Partial_monomatter_assembly",
+        "https://wiki.cavesofqud.com/wiki/Pax_Klanq",
+        "https://wiki.cavesofqud.com/wiki/Phase_silk",
+        "https://wiki.cavesofqud.com/wiki/Phase_spider",
+        "https://wiki.cavesofqud.com/wiki/Phase_web",
+        "https://wiki.cavesofqud.com/wiki/Phial",
+        "https://wiki.cavesofqud.com/wiki/Plastifer_chem_vest",
+        "https://wiki.cavesofqud.com/wiki/Primordial_soup",
+        "https://wiki.cavesofqud.com/wiki/Psychodyne_helmet",
+        "https://wiki.cavesofqud.com/wiki/Q_Girl",
+        "https://wiki.cavesofqud.com/wiki/Quartz_baboon",
+        "https://wiki.cavesofqud.com/wiki/Quartzfur_cloak",
+        "https://wiki.cavesofqud.com/wiki/Quartziferous_mirror",
+        "https://wiki.cavesofqud.com/wiki/Ray_cat",
+        "https://wiki.cavesofqud.com/wiki/Rhinox",
+        "https://wiki.cavesofqud.com/wiki/Rhinox-skull_maul",
+        "https://wiki.cavesofqud.com/wiki/Ruin_of_House_Isner",
+        "https://wiki.cavesofqud.com/wiki/Schrodinger_page_from_the_Annals_of_Qud",
+        "https://wiki.cavesofqud.com/wiki/Scoped_masterwork_carbine",
+        "https://wiki.cavesofqud.com/wiki/Scratched_data_disk",
+        "https://wiki.cavesofqud.com/wiki/Shemesh_Face",
+        "https://wiki.cavesofqud.com/wiki/Small_sphere_of_negative_weight",
+        "https://wiki.cavesofqud.com/wiki/Sparafucile",
+        "https://wiki.cavesofqud.com/wiki/Sparking_baetyl",
+        "https://wiki.cavesofqud.com/wiki/Spray-a-Brain",
+        "https://wiki.cavesofqud.com/wiki/Stamped_data_disk",
+        "https://wiki.cavesofqud.com/wiki/Still_crystal_chime",
+        "https://wiki.cavesofqud.com/wiki/Sultan_masks",
+        "https://wiki.cavesofqud.com/wiki/Sunslag",
+        "https://wiki.cavesofqud.com/wiki/Swollen_bulb",
+        "https://wiki.cavesofqud.com/wiki/Tam,_dromad_merchant",
+        "https://wiki.cavesofqud.com/wiki/Tau",
+        "https://wiki.cavesofqud.com/wiki/Tetraxenonoglass",
+        "https://wiki.cavesofqud.com/wiki/Tetraxenonoglass_wall",
+        "https://wiki.cavesofqud.com/wiki/Timecube",
+        "https://wiki.cavesofqud.com/wiki/Unimax",
+        "https://wiki.cavesofqud.com/wiki/Vinewafer",
+        "https://wiki.cavesofqud.com/wiki/Wandering_Tau",
+        "https://wiki.cavesofqud.com/wiki/Warden_1-FF,_reprogrammed_conservator",
+        "https://wiki.cavesofqud.com/wiki/Warden_Indrix,_Goatfolk_Pariah",
+        "https://wiki.cavesofqud.com/wiki/Warden_Yrame",
+        "https://wiki.cavesofqud.com/wiki/Warm_static",
+        "https://wiki.cavesofqud.com/wiki/Water_ritual",
+        "https://wiki.cavesofqud.com/wiki/Waterskin",
+        "https://wiki.cavesofqud.com/wiki/Watervine",
+        "https://wiki.cavesofqud.com/wiki/Watervine_farmer",
+        "https://wiki.cavesofqud.com/wiki/Waydroid",
+        "https://wiki.cavesofqud.com/wiki/Zero_jell",
+        "https://wiki.cavesofqud.com/wiki/Zetachrome_apex",
+        "https://www.cavesofqud.com/",
+        "https://www.gamedeveloper.com/design/encouraging-player-creativity-in-caves-of-qud",
+        "https://www.qudzoo.com/advice/breakdown",
+        "https://www.qudzoo.com/advice/map-breakdown",
+        "https://www.qudzoo.com/advice/novice/application",
+        "https://www.qudzoo.com/advice/quests/decoding-the-signal",
+        "https://www.qudzoo.com/advice/quests/more-than-a-willing-spirit",
+        "https://www.qudzoo.com/advice/quests/pax-klanq",
+        "https://www.qudzoo.com/advice/quests/the-earl-of-omonporch",
+        "https://www.qudzoo.com/advice/reputation"
+      ],
+      "deliveries": {
+        "https://cavesofqud.com/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://cavesofqud.com/roadmap/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://cavesofqud.com/the-black-glass/": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/148582/tomb-of-the-eaters-feature-friday-may-23-2020-beta-branch": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/162886/the-tomb-of-the-eaters-is-here": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/307634/the-palladium-reef-feature-arc-is-complete-and-now-live-patch-notes-here": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/323574/feature-friday-december-10-2021": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/461946/feature-friday-december-9-2022": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/464757/the-moon-stair-is-here": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/49325/feature-friday-september-21-2018-hindren-patch": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/679743/feature-friday-february-9-2024": {
+          "state": "unsupported",
+          "attempts": 1
+        },
+        "https://freeholdgames.itch.io/cavesofqud/devlog/68922/feature-friday-february-22-2019": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://kitfoxgames.medium.com/the-2025-nebula-award-for-best-game-writing-a-case-for-caves-of-qud-17a00794b809": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/00b1cda1c5b31145ebbd7a3841d61435463d7f741ca0811cc8c42f6852ace162.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/030469636da4658b3f146a8ab63f41217e7d4cd3c8b2c1a641edc2cf6a4c3708.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/0793d63377cd6295fda4d36e6e74664349e8e6a5acf41e4492413577aed6a492.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/0ab1df5b7be07733b72ae05b0e760e56e82ab59d84fa9078817eb1f1cdb0ffa1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/0b7889cd1a21c469144b2b181e82f7ac65be03bcd8a5548482e9a845165dc741.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/0b984231b593f19b74aeb3eb5e98f3c28a0cb6ecbf70f28c0b8a5a4869ef39ee.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/0dd740ac46e52caf76b7d81b5408e64ac82214910fe4962fd3a71fc181fed5fa.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/0f5c0704f8b74dbf06625b83014747ef6161ddbe1b3309621ebb28fb6fc9d6cd.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/10adb5809756ac113523d685227c68fc7da0febde3b8f2023b8d408b97febcce.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/140ac0fad227bcc5aa8e5a9b5d2042d23dc01eac8c85a526e379c055f1fe5230.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/161c9a00b7e0b3135411797383bbe50b58eb711401177ab8639e65a51b80a943.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/16597afb06a6a0af85740a2737492b68cdf8d2bdac0989c762e27bce2c01d372.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/17127cb2909e4564b0f4cd365669d4cb0e617b411c0e9da94885a16c68a646e5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1a99734da95c882fab7073dfe67b1da675e46b27d2227694b87df63e11d48209.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1ae0a3748474715551a387fcb173ab74787cd666501a179d41a9b30d5e970d9e.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1c44f855727ac6525afdd013c0ffa931049ad48f2e46d130c1f645a16c08c192.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1cbd83d29e5c5ed7f9e756b72f39a4aeef962ad521cc4e54f78bce749c343ed7.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1d01805d32fcfdeb50bd00d4679b67bf923fe08a444d284788d7b85548ee789c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1e6fafc8073bdbf9a2794c12e502a998bf38fee3d375d47d2ce4991847850e8e.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/1f67368f28a9b43cfee402812cb280fc04e73faf1e4c75d77672808743b25101.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/210a208634cde03aef227113948481f649775b58bbd01e82c3e2671b23d3e616.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/2426022f486455a83832e791caf31e3f1a3d56126ddf42c59a8febe5fd575828.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/246da2259ffee29d408ec9f59d1a65d63f7b9d4442dac752cb2c6a47600fb0a7.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/28fac3bc25ccdd083b364a3cb1e28e4960fd1b0f3d6c3bc5778ee43f59fc17de.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/2a59ef8c9eaa370f9eb2171f7ed417e031330070fa29ddcf1801cdbeed3077e1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/2d2ead6d643d3134309263187239933e94ec6902a632f42991cc1a834694b643.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/2e1b05fae0e11386dfc77defa19f33aef1c27de020cb3b4d7ebceb07674d9ef9.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/2fa3bc6224c217781e3726b0452e930d19348f1d442d585238d174e8eccef869.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/35e05be3aafde3099b6750cc84b2c48f29ee27a941e4d14b3c9e01b1074d78a4.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/366c6a4bde307fb2e90d6c1ee34019baea172921a4be15970f726602edf869f0.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/367114fb9d2c54bbc29e62f9acfd25ef6f0902f4114d6090d2cc76b39a9390a8.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/37899bd043c5bf9b0d468858ddab85f8c504a6eae52300c4889f749c7e467602.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/380ff6a41cd35d65c9ec45b70debcd02313286b4da8383d64035643ff882061f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/383a1a9f1dbe037684985cbe2c0a3c5a7f1f1f06d1af662adb0d20b40d92498f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/38e861e9aa02744cce1f9056de19e864cf27d7a4a15b8b1f9dfa8749a7ba692b.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/398ad41e766d1f794a21d1bfa777260266d20dc78b0c9ed5859fa77cef18cace.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/3b7730aeac8edda00f89165de546858582d3d12784446a18e44a9fc343c0f803.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/3e7d0052cf8817eedf20de2fc512f0d46a7a06d333d749a36fb43648c34d6a2d.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/41518aeff2c4f81be3cb1fc8911006545aec8672c0d30e481870debb2dd7649c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/416f9260d7ec50ee92fc46649fb898642bbbbd50cd45e7d76549a150e87120b4.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/41cfddf3deb3efd7617aba3ea4de173960bbf993d61e0c0962b00e6f212ceab1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/41f42e201044eacc47065b361e709d8e10024a4bae663ac9be43103b207bc5e5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/44b30b5dd128917aa8b3eb218ba12c41464a9bf35c284b01e31f620889827508.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/48277fe58f903d2ea745a2db93c2213c98e53c8ac6e48a87a90d8b797ad1456b.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/4a6093a67b64a6cac624c38b38c2fbc413f863dba8fde7b110f81793565f5ffd.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/4cf2d58ace3e7cc0c3e109648e3c3c95b890dfb3dd6d7573eb7a25289f7a9ad2.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/4ed4015dd12f7b29b01b41c0a9da2a0b1148ad06e258ab912f3c4dc956e3c1b5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/4fc2fa4374a97ea801667514ee52d5ff65f11dbed85d6a8a148036046d9682f3.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/51653ac7cc0405ac6c18a8720dfab55ce4b8099eef2faebfc332a03b5c7ba067.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/53ec91b216d79258774fc31d434dc45010941dbb78a40dd10aa218aaaf492fc1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/55436e893ef3b2464753cb88e83550de227de6ef988161e62b4686906b984c39.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/562659e82e8f687e555ff459da1e665c36d3f607de71e53c43cdfbd2f10b4bb5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/56c659092a2e50ede7a780eb084e44380274045ddd4f31819c15cf6a13c1092f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/578c8988591ef40ef30ccef85c581cba95e945a64d7bf59c7250daabc8c978c7.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/57ea2650ab9ca24d7040916dd983e43769f77a54c6c88a27f1a9be41e6127a4c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/582d2b221f18e36da08568269aebc3b7cf3aca975630c74eee490413a7b527c3.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/5cd5d01d2152c7fc51f17274d9581621bf6dc22bd8d99c87b41f398212d9f551.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/5efe0515c3e3aa6e68e446551c489d62841ae2362e07b37e0fe6e3811468e733.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/63b3c40e18d7f5ce156a54193a4e57f2cdd2a06b44c60541b3e21877b3a69cc1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/643f4380858362a46e0839d8f37afaf5d0a4a2ce739d72fd152bee053a8d23da.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/64abd16acf8727e9a2620dca1545dc02213a5224d8b962f9fcdde5b882c2ba4c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/657f88d3030174166c4fc21b6556812503979c662cb2ceb5f53fb230089cda6d.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6756a114234fd75d952fa682b6db2b66fed09e2ad6e6a2e5b4fcb1675f8155db.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/67a8a2b21bf373ee91e00d47a152e09ebeea4909054f718fdec3e2c5413a5121.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6825753a6229d59340d49b6aebbea846c0be04b97c324041a555333bcb6bf0f3.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6b3a7693047225a337b654bc6b2eeb0f511063a27af6329ea715c2079c2c5352.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6b679424e634dbacd2ff8958375b31d9d7f22a32c3b57e824ee235a447796d94.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6bb1a0e59574891cf2ebb4003012c9ae9032f9dffcb15ffc8c0f57ce8b3561ba.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6c276669725df8d8e9a52f29cc002b059bda401d297d543ddcd1dedebd6cad0a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6d4808ce45ae8598414e5c9e582c3dcfd08f590fbcee6d9c75292deb31ab3aac.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6d48196fc2130567ba934d51a68fb1c3bf525a42add77521daecc5f65b118782.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/6e4d4aefdf7512bbbe2c34950b6222d1885de7f0e9002d89561bf67252c3cdfb.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/70ef9d7ec474ad53d0f65574d0f94c435b0d65f7f8c92225ac96b30ab4708453.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/71356dbbe6c8970d14dff1b7995c73147d633c1f40d9e2dccd5b6ae174afc7e7.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/71704a9f2ddb7419612f54174d66432443cd2deb8a42644975627ff33aee5a56.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/73fcb90ff86ebe2fe24633a5ca9a57d8e5ca6bff4f19814ad210b7754ec59fd1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/75190b1eff400925dedf43da4b42f8b28303339a0bbf26484414c10517bddd95.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/754abf129766f1220fd149c1faec5c55a3d48157ddba7e37c6eaf9855a6673e1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/77f46b6eb1a3820a018697b5f1bdd5f2c7009ddbcea26b4827ce54bd6d2ecbae.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/7a22dfebbf1ae5edacdd707b9dff96c22e0e86562462a5d35627b87986df0af4.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/7a2a96611d0d7184dfa142b99389900dc1fb10d03c42d4f610442c53675f9df9.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/80b56c76bdf9d142197cf61785069c515734635b077275680861b896da4768a6.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/80bfb9d78da6957e6d85c20f517b077cd0ff376c29a400696650e5e173bcd55f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/81beaa36f338c75bd186f09c4329723f4c0503719c9ac1fecd8e160e24381c42.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/83ac84fe211bc2ab1b376c9abc08a2510d166bdd8253eb951571f6b369692fda.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/865927c24c00be04532ad33f04165ec1048d9d3b9effd821f179e7fd715de371.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/885372f3282ae1bbf2cd86167d2e8a372c6bf788ceca65cc4259eb142b311e3c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/8cc535165256db4a308c921aeb9fd8282ceb2ef09ff294b16549aca7ba43086a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/8cea225b58eac71e5d5261c79df9e6af097f88186d5131b9a386c83d062226ac.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/8d7969e48a992b2ce14abb01cd8d4e8f13fec2356e956327a262343aca733b54.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/8dca7dbd67311f0e3560b6cf6edcfcc944b64b8eb1376d49779d4d18f8a775a9.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/8e012d18565a5604eba1e8496a5c4cad6d693bb605337186c88ba45cbe54adf4.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/908e06bd308ef24ee624a2457a2cf1187d5520055ee953b8d88b33638707fffb.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/926aecaed8a0af7ff74570dac8446a6e9365b5a6d09c1970ed799d1b6e44a222.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/96ea2309a293ec0a390f0fce2e1b9dad9b7ce13f39195b29c45cd026d1264db6.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/994266d55c95b92954669f9205a111ccfb6a32fc39a65e91b237a8e7ded1c38f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/9bb62a6b1f093153f4a2bdb429c37fd09181d908267775c1141a19faeb06d142.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/9ed9dabe2f20b65e7cd4045dce3a699bbd99ab8b23c04cb1c12f41f7933334d1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a0e41de18d8093a0469b4d658aab52dd520f72e2c16209ee969c5c0026b1fd59.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a0f1f91f3d35ca28a57405cb2dff945c179780b515c99066c250508819ad3c3c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a2d8e9908aba1bf97d00cff727d2168d25f03f6e0ac56a03f1f2dd35259f207f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a554323cdb74e735eee6bd2ea2a2bb3b0fc62b5cad0312faa42f562685ac1acf.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a596ef8713bb15131158a287d35c1825a95fb4d5f14ce359fb5a05931cdbbfc6.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a70c282c416d2dc02c99a1daedec43433b381d07e4e925c6a5ffd29fc377b0eb.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/a8f4944a832f4d25b569a8f3bcfbe9153751a0643896f360386e95ad781ed21a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/aa5ae527eee19c5278cbeea129c3dbec3db6882fb4b80735da2db39ecc6533ae.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ace52a89faf7b87d2977e1494b00acac9c5bc38502494a8314988988dde45174.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ad5d13ce21f587fc19767ca1b1044b4d4c36cd212cdad03827c38b9d864a022a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/af4ee9e711299572fa1637ef9727d5083cfcf21b7da71e5c8ef31973d32b4278.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/af9f126021dce36aca5ad96f544e486600b3bfbff6aff7c737478a23f9763d37.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b1405fa8be71f512aee418cacc1c2785c0dbf8d941f6d998d8162aa0e928deab.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b253b01b723222dac47d0856bf32a85eee2316b52edf20b681e263d52730ebbe.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b49123b40e966b3af2d0ae3b3f2d8a561320b8752f7e0f99fd1e2f42f5f908c8.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b569320f3c0ceddb22e65004e834733c36d33c62612df87b0b6777fcb3c2be2d.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b7350f0defe15476c8928fe49e870ef1b5dc20f19c8728cb509003d1c34cfc97.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b7fe68e173858bde571ef94f0fe4379581da662b12e34a80301388ceccd7c67c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b8faa558be78c8c17ffcf6e85bd948b0b2cdae81ac4be2136835906188313118.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b92ddd677d7c5d1fc6e5a8b4bdee90214c89d36f2fbca261a6d811532aa8d7e8.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/b9910be5eb511578cc5457af892f480dfc87eb429dc53bf831bb1eccb2b86939.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/baa615b008550df953ba02403be5f68fa6914a38a766c1aa3190e4d719dba43e.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/bc1bd7bf994da559411692345a161a5f2c26ac7c9386b3e1fbe77f1d1f73003a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/bca798359fcae73b56d8e0e56050d73dd1f606dd87ec4f779658959cd56ad040.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/bee865757586b4a4e12503124919b9ada97b791a22bc75204c8580e794d7c30a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/bfe7d520c696abda6808172d0421f049e31e48d46e462c4d022e790fabdaf880.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c0df01403a4c8f3930e25962e34d09fe4d9da07234f94defac8b3483b33d9440.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c145582d858c00ee4bd2c9a686a959e5fd331ced87da8b585329a9e65a65977c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c505a515b63ad632a0b6732b2c6cfbf9a4e2807ba9b9a4476e854edac6c0531c.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c64b14751125ba957c5bed628a0b467f976a3ff5ed584597f37508425d7af39e.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c7df77cadef124f0a29e5b07a44c5abc0360afd270ffbbcccfb2fe4f049715be.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c847003434cca3fbbf0c718cf6235226a85be5503ff6af88f6945ec2c0875365.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/c853b35dee63addd545301518e9473546ab1b715b8276be699d572eea70b8c23.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ca53b235280b3b5bfe612d5cb11e7f78914bd7ab411e2653be22b728c46dcf90.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/cb8556536839c2e8b538de567dee9f84a279360c1c3c46c5a1167540c4b3a271.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ceecf1fbc6b4ff1cf6887b36a23e99b033370afe6c30868b8ae432bf7caf37b2.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/cf7f928390c13de5b7e7012096a323781144e4f84c35652ab66f314f8ea11b90.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d17a0486774c2ff63e6d294d63dca8034b1250b21a54491b38315ce7aad35146.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d1830c7d914bd37ff1e4ecc76021818e844dff993af70dab2efdc3d1929624a5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d2d6d0d85fdb4258eccbffaff19c3b4ad8d23ac8f4f8ab13d7670f80e71d5ec9.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d300296265e8ee25ce539f84465e310a5c38421e517e85fdeea9f43b40c1011b.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d3ff2871903947afb732d195a2d1609c07f7fb879df1cfdf4170fc13aee8357f.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d68a879dd15fc6d9f68d5c99f96c7fd95cb43ec19760334733062c04b46092e5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d6f89aac556fb8aea63f6295cac3c46eae8e4f5142d880c3d6b67a179b34828b.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d9af90bb5f616992311b955aaf7d93ec7d05e86b9d9d97728779fb92823e6157.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/d9ea4fe6caa5506b9ae10c6fa6bbfcf7dad72a9f1476e0b2343b9e655081d37d.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/db7d54df8b7d06ebe441637a387ca31387d3c90f416b41a16d09f7c1db63a2bc.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/db95d9e4755a68c8ada716336b796255d1bc1d6ba5bd8e96fcf761f5393a7dc5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/dc3b301d749625a9e4dc229c47bf60ec23adf0945752794b1f1bdd255bb16142.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/dcebe9aa5fa23825d7306bdbd6e6386dffc7eb49f2be5acacbbc5df15acad1af.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/dd7463f88b3048831fea13bc0a9ef6c8973086eb1c2054f12f98b5a6abd035bf.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/de8bb1c29b6c56bfa1a5321d0827bc61bf32b4c39bc9f442706f71dead967e55.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/e0917cdf8f10ce962c061df156cdad5ecd15ece42b9f4aca6ea830f6b6313517.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/e0f55aca99da0fb84a8226bbb1a3a99fd6609681e67748b422107f1ab95bc1d5.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/e124f5f3914c38fd22141d33bd4ca9ade3f8225c38a4a543a5c21b77e0ed3ba2.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/e1c2588029136e8a57ea64fc46cc16d83b1af55d0caa4d6ee058f67574a782b0.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/e28365f9f169ca3ed23509d1c3b8e0586c1291220e931629ca88b334ee78708d.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/e748d1d6c4b5c3670fd98df8689825f212966fe6cbe57a8a7ba2c530c8228cd8.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ea869389167de2b1020a944ae588155093eba8a47fd16ed3edc15c318ef74ec4.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/eaae41e42d101f3c99a9d1195af175ba80c39a00fb4c6fdd216c67b8c54ee625.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ec8e237730e64da850dda0323448b911f5d38d8ea6fe5a475f4dcbdbbbe5282e.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ef8a8f8e63e30c2ff35396b0730c5018ee6a4c0f465c9ff65dbb531a31d34052.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/f0fa3bbcaf904dbe32e8eb0cd95b8688b90b1d8f8150e3260a56f1924f0ae4a6.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/f2269229e6e54f3c3aded84588e1cf2b901eed5f2bde869e86d46e15f6a1544d.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/f419f2ca9de76bf9533af268c97ee4d622c3a22278d0e73adfbaecd0bedbe5d7.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/f5600c5fcdb3fb24fdc463994ec41e614c90acf74152e9f7ad0236ddf8343164.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/f93dde2db6d3227947549107dc8552716adce1dd4747a215171ace59005decd1.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/fad35a27cf035f9cc1e66fd534f7091660e86d2e30a0224830bbfc5270648352.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/fb9660544dbb85ed99c0e66791fdbde36396f6002e7d6d5e4d5447385caae00a.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/fcb8b0af14b381c5d23fee5dfea652f9bffa332bf570260822f15642e26ed633.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/fd6e886b5b4e3ba89558bfcd5787b6c67c254728b8be652b1450b4ee4481f2bd.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://media.tedt.org/files/ff0cab9197a1c37fa42480f706e50c927480c26bdc119fff99f3f6a7db673d56.webp": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/0/1484358860935962761/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/0/2275953283816783922/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/0/3969311271662590611/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/0/530646080848194826/?ctp=30&l=portuguese": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/0/598513885981474104/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/0/598514808890864239/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/app/333640/discussions/3/2765630416828281565/?l=ukrainian": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3008491742": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3012073658": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3020418374&l=hungarian": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=3441842366": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=484204201": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://steamcommunity.com/sharedfiles/filedetails/?id=485294321": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/app/5249200/Caves_of_Qud_Diaspora/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/app/333640/view/711168036880517656": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appgroupname=Caves+of+Qud&appids=333640&enddate=1647065484&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1448566919": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1452926371": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1462598733": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1478210840": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1592626843&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1596260131&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1637711613&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1643428439&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1677099092&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1695449147&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?appids=333640&enddate=1702717949&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://store.steampowered.com/news/posts/?enddate=1716599289&feed=steam_community_announcements": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/3D_cobblers": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/A_Canticle_for_Barathrum": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Amaranthine_prism": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Argyve": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Asphodel,_Earl_of_Omonporch": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Astral_tabby": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Barathrum_the_Old": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Bits": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Bits/Items_by_bits": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Blue_jell": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Brain_brine": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Carbide_shield": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Cat_cherub": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Ceremonial_vibrokhopesh": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Cherub": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Chrome_key": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Chromeling": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Cloning_draught": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Convalessence": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Corpus_Choliys": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Crystalline_halo": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Crystalline_jile": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Crysteel_aegis": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Ctesiphus": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Decarbonizer": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Detuned_antimatter_microreactor": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Droid_scrambler": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Drop_of_nectar": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Dysfunctional_AI_master_unit": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Earth_Face": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Eater%27s_flesh": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Eaters%27_nectar_injector": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Elastyne_skin_suit": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Elder_Irudad": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Enigma_snail": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Entropy_cyst": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Flawless_crysteel_aegis": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Floating_glowsphere": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Folded_carbide_long_sword": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Fullerite_flake_armor": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Fullerite_two-handed_axe": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Girsh_Bethsaida": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Glowfish": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Great_saltback": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Grit_Gate": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/If,_Then,_Else": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Irritable_tortoise": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Jilted_lover": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Joppa": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Joppa_recoiler": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Juice_sap": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Kesil_Face": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Levant_Face": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Mechanical_wings": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Mehmet": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Metamorphic_core": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Metamorphic_polygel": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Mirror_dust": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Mirror_shard": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Nanoweave_vest": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Neutron_flux": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Nima_Ruda": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Null_Face": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Olive_Face": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Otho": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Palladium_strut": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Palladium_strut_with_coral_growth": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Partial_monomatter_assembly": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Pax_Klanq": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Phase_silk": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Phase_spider": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Phase_web": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Phial": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Plastifer_chem_vest": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Primordial_soup": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Psychodyne_helmet": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Q_Girl": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Quartz_baboon": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Quartzfur_cloak": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Quartziferous_mirror": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Ray_cat": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Rhinox": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Rhinox-skull_maul": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Ruin_of_House_Isner": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Schrodinger_page_from_the_Annals_of_Qud": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Scoped_masterwork_carbine": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Scratched_data_disk": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Shemesh_Face": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Small_sphere_of_negative_weight": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Sparafucile": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Sparking_baetyl": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Spray-a-Brain": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Stamped_data_disk": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Still_crystal_chime": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Sultan_masks": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Sunslag": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Swollen_bulb": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Tam,_dromad_merchant": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Tau": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Tetraxenonoglass": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Tetraxenonoglass_wall": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Timecube": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Unimax": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Vinewafer": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Wandering_Tau": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Warden_1-FF,_reprogrammed_conservator": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Warden_Indrix,_Goatfolk_Pariah": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Warden_Yrame": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Warm_static": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Water_ritual": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Waterskin": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Watervine": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Watervine_farmer": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Waydroid": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Zero_jell": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://wiki.cavesofqud.com/wiki/Zetachrome_apex": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.cavesofqud.com/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.gamedeveloper.com/design/encouraging-player-creativity-in-caves-of-qud": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/breakdown": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/map-breakdown": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/novice/application": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/quests/decoding-the-signal": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/quests/more-than-a-willing-spirit": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/quests/pax-klanq": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/quests/the-earl-of-omonporch": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.qudzoo.com/advice/reputation": {
+          "state": "pending",
+          "attempts": 0
         }
       }
     }
