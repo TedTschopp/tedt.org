@@ -1,0 +1,96 @@
+@font-face{font-family:QudLora;src:url(Lora_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:QudLora;src:url(Lora_400Regular_Italic.woff) format("woff");font-style:italic;font-display:swap}
+@font-face{font-family:QudDisplay;src:url(CormorantGaramond_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:QudSans;src:url(DMSans_700Bold.woff) format("woff");font-weight:700;font-display:swap}
+#qud-journal{--ink:#172e2e;--coast:#12665e;--oxide:#94451b;--sep:#c7c5b6;--paper:#faf8f0;--sub:#52625c;--face:QudDisplay,Georgia,serif;--sans:QudSans,system-ui,sans-serif;box-sizing:border-box;background:var(--paper);color:var(--ink);color-scheme:light;margin:0 auto;font:normal 18px/1.72 QudLora,Georgia,serif;overflow-wrap:anywhere;container-type:inline-size;position:relative;isolation:isolate;text-align:left}
+#qud-journal *{box-sizing:border-box}
+#qud-journal [hidden]{display:none!important}
+#qud-journal p,#qud-journal h1,#qud-journal h2,#qud-journal h3,#qud-journal figure{margin:0;padding:0;border:0;background:none;text-align:left}
+#qud-journal a{color:var(--coast);text-decoration:underline;text-underline-offset:.19em}
+#qud-journal button,#qud-journal select,#qud-journal input{background:transparent;color:inherit;min-height:44px;padding:8px 13px;border-radius:3px;border:1px solid var(--sep);font:700 15px var(--sans);cursor:pointer}
+#qud-journal input{cursor:text;font-size:16px;min-width:0;flex:1}
+#qud-journal summary{cursor:pointer}
+#qud-journal button:hover,#qud-journal summary:hover{color:var(--oxide)}
+#qud-journal :focus-visible{outline:3px solid #c56d29;outline-offset:3px}
+#qud-journal .qt{font:700 12px/1.5 var(--sans);letter-spacing:.145em;text-transform:uppercase}
+#qud-journal .qh{height:clamp(370px,49vw,760px);position:relative;background:#143f50;overflow:hidden}
+#qud-journal .qh img{height:100%;width:100%;object-fit:cover;object-position:35% 53%;display:block}
+#qud-journal .qhtext{position:absolute;inset:0 0 auto;padding:clamp(28px,4vw,65px) 10px 6%;color:white;text-align:center;background:linear-gradient(#002237ad,#083d5260,transparent);text-shadow:0 2px 16px #0b374a75}
+#qud-journal .qh h1{font:700 clamp(46px,7.4vw,104px)/1.05 var(--face);text-align:center;letter-spacing:-.035em;color:inherit;margin:.08em 0}
+#qud-journal .qhtext i{font-size:clamp(17px,1.65vw,26px)}
+#qud-journal .qnav{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.7em;padding:14px 4.5%;border-top:1px solid var(--sep);border-bottom:1px solid var(--sep);position:relative;color:var(--coast)}
+#qud-journal .qnav a,#qud-journal .qnav summary{font:700 13px/1.5 var(--sans);text-decoration:none}
+#qud-journal .qnav .by{font:italic 16px QudLora,serif;color:var(--sub)}
+#qud-journal .qnav details>div{position:absolute;left:0;top:100%;z-index:2;display:grid;gap:3px;background:var(--paper);padding:12px 5% 25px;box-shadow:0 15px 20px #10272926;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));width:100%}
+#qud-journal .qnav details>div a{padding:.55em;border-bottom:1px solid var(--sep)}
+#qud-journal .qleaf,#qud-journal .qintro,#qud-journal .qafter{margin:0 auto;width:min(91%,1080px);padding-block:clamp(40px,6vw,82px) 0}
+#qud-journal p{font:normal clamp(17px,2.35cqw,20px)/1.75 QudLora,Georgia,serif;margin:0 auto 1.05em;max-width:650px;color:inherit}
+#qud-journal .qintro p:first-child{font:italic clamp(24px,3.6cqw,33px)/1.4 QudLora,Georgia,serif;color:var(--coast);margin-bottom:.7em}
+#qud-journal .qintro p:nth-child(2):first-letter{float:left;font:700 4.1em/.78 var(--face);padding:6px .075em 0 0;color:var(--oxide)}
+#qud-journal .qhead{max-width:650px;margin:auto;border-top:1px solid var(--sep);padding:18px 0 25px;color:var(--oxide)}
+#qud-journal h2{font:700 clamp(34px,6cqw,59px)/1.05 var(--face);letter-spacing:-.025em;color:var(--ink);margin-top:7px}
+#qud-journal .qscene{margin:2em auto 2.3em;max-width:990px}
+#qud-journal .qhead+.qscene{margin-top:0}
+#qud-journal .qframe{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:9px}
+#qud-journal a.qopen{position:relative;display:block;text-decoration:none;cursor:zoom-in;overflow:hidden}
+#qud-journal .qopen img{width:100%;max-width:none;aspect-ratio:1672/941;height:auto;object-fit:cover;display:block;margin:0;border:0;padding:0;box-shadow:none;border-radius:0}
+#qud-journal .qscene figcaption{font:italic clamp(14px,1.75cqw,16px)/1.55 QudLora,serif;margin:10px auto 0;color:var(--sub);text-align:left;display:flex;align-items:baseline;gap:1em}
+#qud-journal .qscene .qt{color:var(--oxide);white-space:nowrap;font-size:11px}
+#qud-journal .qafter{border-top:2px solid var(--ink);margin-top:4em;padding-block:2.5em 1.5em}
+#qud-journal .qafter h2,#qud-journal .qafter p{max-width:650px;margin:0 auto 1em}
+#qud-journal .qafter h2{font-size:35px;margin-bottom:.65em}
+#qud-journal .qafter p{font:400 16px/1.7 QudLora,serif}
+#qud-journal .qguide{padding:22px 4.5% 54px;border-top:1px solid var(--sep);background:#f1eee3}
+#qud-journal .qguide>summary{font:700 clamp(27px,4cqw,41px)/1.3 var(--face);padding:.3em 0}
+#qud-journal .qguide>summary small{display:block;color:var(--oxide);margin:7px 0 0}
+#qud-journal .qcontrols{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:22px 0}
+#qud-journal .qcontrols input,#qud-journal .qcontrols select{background:var(--paper);min-width:min(100%,220px)}
+#qud-journal .qcontrols output{font:700 14px var(--sans)}
+#qud-journal .qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,245px),1fr));gap:29px 18px;align-items:start}
+#qud-journal .qcard figcaption{margin:10px 0 0}
+#qud-journal .qcard .qt{font-size:11px;color:var(--oxide);margin-bottom:4px}
+#qud-journal .qcard summary{font:700 22px/1.2 var(--face)}
+#qud-journal .qcard summary::marker{font-size:.7em;color:var(--coast)}
+#qud-journal .qbody{font-size:15px}
+#qud-journal .qbody p{margin:.65em 0 0;font:400 1em/1.6 QudLora,Georgia,serif}
+#qud-journal .qbody .qloc,#qud-journal .qrefs{font:700 13px/1.55 var(--sans);margin-top:.95em}
+#qud-journal .qrefs{display:flex;gap:6px 15px;flex-wrap:wrap}
+#qud-journal .qend{padding:22px 5%;display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between;background:#123e3d;color:white}
+#qud-journal .qend a{color:inherit}
+#qud-journal dialog{border:0;border-radius:4px;background:#fbf8f0;color:var(--ink);padding:0;margin:auto;width:min(1000px,96vw);max-width:100%;max-height:96dvh;overscroll-behavior:contain}
+#qud-journal dialog::backdrop{background:#061010e8}
+#qud-journal .qbar{display:flex;align-items:center;justify-content:space-between;background:#103b3a;padding:6px 10px;position:sticky;top:0;color:white;z-index:2;gap:6px}
+#qud-journal .qbar button{border-color:#608884;font:700 14px var(--sans);padding:6px 10px}
+#qud-journal .qbar button:hover{background:#1c5151;color:white}
+#qud-journal .qbar span{flex:1;text-align:center;letter-spacing:.035em;font-size:12px}
+#qud-journal .qbig{display:block;width:100%;max-height:58dvh;object-fit:contain;background:#0b1f20;margin:0}
+#qud-journal .qinfo{padding:20px 5% 28px}
+#qud-journal .qinfo h3{font:700 32px/1.1 var(--face);margin:4px 0}
+#qud-journal .qinfo .qbody{font-size:16px}
+#qud-journal .qinfo p{max-width:100%}
+@container (width<600px){
+ #qud-journal .qh{height:355px}
+ #qud-journal .qhtext{padding-top:24px}
+ #qud-journal .qh h1{font-size:10cqw;line-height:1.08;margin:8px 0}
+ #qud-journal .qh img{object-position:20% 50%}
+ #qud-journal .qnav .by{display:none}
+ #qud-journal .qt{font-size:11px;letter-spacing:.09em}
+ #qud-journal .qscene figcaption{display:block}
+ #qud-journal .qscene figcaption span{margin-right:10px}
+ #qud-journal .qscene{margin:1.7em 0}
+ #qud-journal .qcard summary{font-size:24px}
+ #qud-journal .qcontrols input,#qud-journal .qcontrols select{flex:1 0 100%;max-width:100%}
+}
+@media print{#qud-journal .qnav,#qud-journal .qguide,#qud-journal .qend{display:none}#qud-journal figure,#qud-journal .qhead{break-inside:avoid}#qud-journal .qleaf p{font-size:13px}}
+
+
+#qud-journal .qnav {z-index:4}
+#qud-journal .qnav .qroute>div{max-height:72vh;overflow-y:auto}
+#qud-journal .qbar button {color:#fff}
+#qud-journal .qguide summary,#qud-journal .qinfo h3{color:var(--ink)}
+#qud-journal .qhead,#qud-journal .qleaf,#qud-journal .qcard,#qud-journal .qguide{scroll-margin-top:6rem}
+#qud-journal dialog:not([open]){display:none}
+#qud-journal dialog .qbig{margin:0;max-width:100%;border:0;box-shadow:none;border-radius:0}
+#qud-journal .qinfo a,#qud-journal .qrefs a{overflow-wrap:anywhere}
+#qud-journal :is(.qhead,.qnav,.qend){position:relative}
+#qud-journal .qscene .qframe{margin:0 auto}
