@@ -11,7 +11,6 @@ author:
   url: https://tedt.org/
 categories:
 - Role Playing Games
-- Artificial Intelligence
 tags:
 - Caves of Qud
 - travel writing
