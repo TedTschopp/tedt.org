@@ -12025,12 +12025,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "db1f7e94d54f5e81894779729f17d06e62e728709569ed255fc1c9cdd6253a04",
-        "kind": "archive",
-        "started_at": "2026-12-31T10:37:27Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-31T10:37:53.161Z",
+          "id": "117880486177137677",
+          "url": "https://tschopp.net/@Ted/117880486177137677"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -12038,8 +12039,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Fungimal.md"
       ],
-      "state": "uncertain",
-      "title": "Fungimal"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-31T10:37:53.161Z",
+        "id": "117880486177137677",
+        "url": "https://tschopp.net/@Ted/117880486177137677"
+      },
+      "title": "Fungimal",
+      "verified_at": "2026-12-31T10:37:27Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Furball-Ekola.html": {
       "aliases": [
@@ -29722,7 +29729,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-31T04:05:41.258Z",
+  "last_publication_at": "2026-12-31T10:37:53.161Z",
   "last_reconciliation_at": "2026-12-31T10:37:27Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 436,
@@ -32126,6 +32133,14 @@
       "kind": "archive",
       "operation": "dc1dc5cb58151e00d80774af5430b21f3fac2ddb6aa1b75c813cc84c7937d3fe",
       "url": "https://tschopp.net/@Ted/117878943990254628"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Fungimal.html",
+      "created_at": "2026-12-31T10:37:53.161Z",
+      "id": "117880486177137677",
+      "kind": "archive",
+      "operation": "db1f7e94d54f5e81894779729f17d06e62e728709569ed255fc1c9cdd6253a04",
+      "url": "https://tschopp.net/@Ted/117880486177137677"
     }
   ],
   "run_count": 709,
