@@ -11988,12 +11988,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "dc1dc5cb58151e00d80774af5430b21f3fac2ddb6aa1b75c813cc84c7937d3fe",
-        "kind": "archive",
-        "started_at": "2026-12-31T04:05:23Z"
-      },
+      "history": [
+        {
+          "created_at": "2026-12-31T04:05:41.258Z",
+          "id": "117878943990254628",
+          "url": "https://tschopp.net/@Ted/117878943990254628"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -12001,8 +12002,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Funes-Symbiot.md"
       ],
-      "state": "uncertain",
-      "title": "Funes' Symbiot"
+      "state": "published",
+      "status": {
+        "created_at": "2026-12-31T04:05:41.258Z",
+        "id": "117878943990254628",
+        "url": "https://tschopp.net/@Ted/117878943990254628"
+      },
+      "title": "Funes' Symbiot",
+      "verified_at": "2026-12-31T04:05:23Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Fungimal.html": {
       "aliases": [
@@ -29708,7 +29715,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-31T03:01:30.935Z",
+  "last_publication_at": "2026-12-31T04:05:41.258Z",
   "last_reconciliation_at": "2026-12-31T04:05:23Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 435,
@@ -32104,6 +32111,14 @@
       "kind": "archive",
       "operation": "1bbede1565dc66d039c1655fc1645e1dc88a5acd2c1ef985e518d324a385c6eb",
       "url": "https://tschopp.net/@Ted/117878691655495868"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Funes-Symbiot.html",
+      "created_at": "2026-12-31T04:05:41.258Z",
+      "id": "117878943990254628",
+      "kind": "archive",
+      "operation": "dc1dc5cb58151e00d80774af5430b21f3fac2ddb6aa1b75c813cc84c7937d3fe",
+      "url": "https://tschopp.net/@Ted/117878943990254628"
     }
   ],
   "run_count": 708,
