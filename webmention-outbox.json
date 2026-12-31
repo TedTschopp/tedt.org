@@ -11950,8 +11950,8 @@
         },
         "https://kitfoxgames.medium.com/the-2025-nebula-award-for-best-game-writing-a-case-for-caves-of-qud-17a00794b809": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2026-12-31T05:05:24+00:00"
+          "attempts": 2,
+          "next_attempt": "2026-12-31T09:27:53+00:00"
         },
         "https://media.tedt.org/files/00b1cda1c5b31145ebbd7a3841d61435463d7f741ca0811cc8c42f6852ace162.webp": {
           "state": "unsupported",
@@ -12102,200 +12102,200 @@
           "attempts": 1
         },
         "https://media.tedt.org/files/3e7d0052cf8817eedf20de2fc512f0d46a7a06d333d749a36fb43648c34d6a2d.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/41518aeff2c4f81be3cb1fc8911006545aec8672c0d30e481870debb2dd7649c.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/416f9260d7ec50ee92fc46649fb898642bbbbd50cd45e7d76549a150e87120b4.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/41cfddf3deb3efd7617aba3ea4de173960bbf993d61e0c0962b00e6f212ceab1.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/41f42e201044eacc47065b361e709d8e10024a4bae663ac9be43103b207bc5e5.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/44b30b5dd128917aa8b3eb218ba12c41464a9bf35c284b01e31f620889827508.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/48277fe58f903d2ea745a2db93c2213c98e53c8ac6e48a87a90d8b797ad1456b.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/4a6093a67b64a6cac624c38b38c2fbc413f863dba8fde7b110f81793565f5ffd.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/4cf2d58ace3e7cc0c3e109648e3c3c95b890dfb3dd6d7573eb7a25289f7a9ad2.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/4ed4015dd12f7b29b01b41c0a9da2a0b1148ad06e258ab912f3c4dc956e3c1b5.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/4fc2fa4374a97ea801667514ee52d5ff65f11dbed85d6a8a148036046d9682f3.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/51653ac7cc0405ac6c18a8720dfab55ce4b8099eef2faebfc332a03b5c7ba067.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/53ec91b216d79258774fc31d434dc45010941dbb78a40dd10aa218aaaf492fc1.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/55436e893ef3b2464753cb88e83550de227de6ef988161e62b4686906b984c39.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/562659e82e8f687e555ff459da1e665c36d3f607de71e53c43cdfbd2f10b4bb5.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/56c659092a2e50ede7a780eb084e44380274045ddd4f31819c15cf6a13c1092f.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/578c8988591ef40ef30ccef85c581cba95e945a64d7bf59c7250daabc8c978c7.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/57ea2650ab9ca24d7040916dd983e43769f77a54c6c88a27f1a9be41e6127a4c.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/582d2b221f18e36da08568269aebc3b7cf3aca975630c74eee490413a7b527c3.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/5cd5d01d2152c7fc51f17274d9581621bf6dc22bd8d99c87b41f398212d9f551.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/5efe0515c3e3aa6e68e446551c489d62841ae2362e07b37e0fe6e3811468e733.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/63b3c40e18d7f5ce156a54193a4e57f2cdd2a06b44c60541b3e21877b3a69cc1.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/643f4380858362a46e0839d8f37afaf5d0a4a2ce739d72fd152bee053a8d23da.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/64abd16acf8727e9a2620dca1545dc02213a5224d8b962f9fcdde5b882c2ba4c.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/657f88d3030174166c4fc21b6556812503979c662cb2ceb5f53fb230089cda6d.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6756a114234fd75d952fa682b6db2b66fed09e2ad6e6a2e5b4fcb1675f8155db.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/67a8a2b21bf373ee91e00d47a152e09ebeea4909054f718fdec3e2c5413a5121.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6825753a6229d59340d49b6aebbea846c0be04b97c324041a555333bcb6bf0f3.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6b3a7693047225a337b654bc6b2eeb0f511063a27af6329ea715c2079c2c5352.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6b679424e634dbacd2ff8958375b31d9d7f22a32c3b57e824ee235a447796d94.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6bb1a0e59574891cf2ebb4003012c9ae9032f9dffcb15ffc8c0f57ce8b3561ba.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6c276669725df8d8e9a52f29cc002b059bda401d297d543ddcd1dedebd6cad0a.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6d4808ce45ae8598414e5c9e582c3dcfd08f590fbcee6d9c75292deb31ab3aac.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6d48196fc2130567ba934d51a68fb1c3bf525a42add77521daecc5f65b118782.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/6e4d4aefdf7512bbbe2c34950b6222d1885de7f0e9002d89561bf67252c3cdfb.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/70ef9d7ec474ad53d0f65574d0f94c435b0d65f7f8c92225ac96b30ab4708453.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/71356dbbe6c8970d14dff1b7995c73147d633c1f40d9e2dccd5b6ae174afc7e7.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/71704a9f2ddb7419612f54174d66432443cd2deb8a42644975627ff33aee5a56.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/73fcb90ff86ebe2fe24633a5ca9a57d8e5ca6bff4f19814ad210b7754ec59fd1.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/75190b1eff400925dedf43da4b42f8b28303339a0bbf26484414c10517bddd95.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/754abf129766f1220fd149c1faec5c55a3d48157ddba7e37c6eaf9855a6673e1.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/77f46b6eb1a3820a018697b5f1bdd5f2c7009ddbcea26b4827ce54bd6d2ecbae.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/7a22dfebbf1ae5edacdd707b9dff96c22e0e86562462a5d35627b87986df0af4.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/7a2a96611d0d7184dfa142b99389900dc1fb10d03c42d4f610442c53675f9df9.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/80b56c76bdf9d142197cf61785069c515734635b077275680861b896da4768a6.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/80bfb9d78da6957e6d85c20f517b077cd0ff376c29a400696650e5e173bcd55f.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/81beaa36f338c75bd186f09c4329723f4c0503719c9ac1fecd8e160e24381c42.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/83ac84fe211bc2ab1b376c9abc08a2510d166bdd8253eb951571f6b369692fda.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/865927c24c00be04532ad33f04165ec1048d9d3b9effd821f179e7fd715de371.webp": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://media.tedt.org/files/885372f3282ae1bbf2cd86167d2e8a372c6bf788ceca65cc4259eb142b311e3c.webp": {
           "state": "pending",
