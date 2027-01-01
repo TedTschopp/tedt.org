@@ -12284,12 +12284,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "cafda91382c2a9247fd27259b6ea81f584468c23f026059677a10d1ce1898564",
-        "kind": "archive",
-        "started_at": "2027-01-01T20:33:16Z"
-      },
+      "history": [
+        {
+          "created_at": "2027-01-01T20:33:34.357Z",
+          "id": "117888490822564421",
+          "url": "https://tschopp.net/@Ted/117888490822564421"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -12297,8 +12298,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Garf.md"
       ],
-      "state": "uncertain",
-      "title": "Garf"
+      "state": "published",
+      "status": {
+        "created_at": "2027-01-01T20:33:34.357Z",
+        "id": "117888490822564421",
+        "url": "https://tschopp.net/@Ted/117888490822564421"
+      },
+      "title": "Garf",
+      "verified_at": "2027-01-01T20:33:16Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Gas-Cloud-Mught.html": {
       "aliases": [
@@ -29820,7 +29827,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2027-01-01T12:42:07.309Z",
+  "last_publication_at": "2027-01-01T20:33:34.357Z",
   "last_reconciliation_at": "2027-01-01T20:33:16Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 443,
@@ -32280,6 +32287,14 @@
       "kind": "archive",
       "operation": "f3d868ecfe15b2534208d411628fb0ec39d8505ab7b7b941aa0c3ce71ef40492",
       "url": "https://tschopp.net/@Ted/117886637002484297"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Garf.html",
+      "created_at": "2027-01-01T20:33:34.357Z",
+      "id": "117888490822564421",
+      "kind": "archive",
+      "operation": "cafda91382c2a9247fd27259b6ea81f584468c23f026059677a10d1ce1898564",
+      "url": "https://tschopp.net/@Ted/117888490822564421"
     }
   ],
   "run_count": 718,
