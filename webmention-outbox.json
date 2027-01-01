@@ -13260,7 +13260,7 @@
       }
     },
     "https://tedt.org/Harness-Loop-and-Graph/": {
-      "fingerprint": "fbe65fc6bdb72d1c022f4b39112990b71ac808b1b7348afa736cdf7104fa1f68",
+      "fingerprint": "e5f9f76b39e9638ca09846bb1dd9d40e85e942128481139adc6925d8ea445ff4",
       "targets": [
         "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
         "https://code.visualstudio.com/docs/agents/guides/fix-a-bug-with-agents",
@@ -13379,152 +13379,156 @@
           "attempts": 1
         },
         "https://developers.openai.com/api/docs/guides/evaluation-best-practices/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://developers.openai.com/api/docs/guides/prompt-caching/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://developers.openai.com/blog/eval-skills/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://docs.github.com/en/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://docs.github.com/en/copilot/how-tos/github-copilot-app/using-automations": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://docs.langchain.com/oss/python/langgraph/interrupts": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://genai.owasp.org/llmrisk/llm01-prompt-injection/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://ghuntley.com/ralph/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "accepted",
+          "status": 202,
+          "attempts": 1
         },
         "https://github.com/github/app/releases/tag/v1.8.0": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://learn.chatgpt.com/docs/agent-approvals-security": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://learn.chatgpt.com/docs/agent-configuration/agents-md": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://learn.chatgpt.com/docs/automations?surface=app": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://learn.chatgpt.com/docs/build-skills": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://learn.chatgpt.com/docs/changelog?date=2026-12-10": {
-          "state": "pending",
-          "attempts": 0
+          "state": "retry",
+          "attempts": 1,
+          "next_attempt": "2027-01-01T08:15:49+00:00"
         },
         "https://learn.chatgpt.com/docs/code-review?surface=app": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://learn.chatgpt.com/docs/non-interactive-mode": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://openai.com/index/unlocking-the-codex-harness/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://resend.com/docs/dashboard/emails/idempotency-keys": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "accepted",
+          "status": 201,
+          "receipt": "https://webmention.io/simonwillison.net/webmention/ter4TpM5cnn1SnWGmedF",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-01.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-02.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-03.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-04.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-05.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-06.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-07.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-08.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-09.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-10.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-11.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-12.svg": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://tools.tedt.org/inside-ai/": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://www.anthropic.com/research/building-effective-agents": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents": {
           "state": "pending",
