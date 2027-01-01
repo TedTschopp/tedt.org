@@ -28,16 +28,16 @@ keywords:
   - verification loops
   - workflow graphs
   - AI agent evals
-image: "/img/2026-12/harness-loop-and-graph/Figure-01.svg"
-image-alt: "A harness supplies the tools for a repair loop inside a graph that takes a support ticket through testing, review and approval."
+image: "/img/2026-12/harness-loop-and-graph/Harness-Loop-and-Graph-Hero.webp"
+image-alt: "Black brackets hold a red loop around a compass needle. A path from its center branches, with one route ending in a download tray."
 image-title: "Harness, Loop and Graph"
-image-credits-title: "Figure 1. Harness, Loop and Graph"
-image-credits-URL: "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-01.svg"
+image-credits-title: "Harness, Loop and Graph"
+image-credits-URL: "https://tedt.org/img/2026-12/harness-loop-and-graph/Harness-Loop-and-Graph-Hero.webp"
 image-artist: "Ted Tschopp using ChatGPT"
 image-artist-URL: "https://tedt.org/"
-image-description: "The agent tries a repair, checks the result and works within a five-attempt budget before a person decides whether to merge."
-image_width: 1660
-image_height: 848
+image-description: "The brackets mark the limits of the harness. The red arrow shows the loop. One path through the graph delivers the file the customer expected from Safari."
+image_width: 1672
+image_height: 941
 mastodon-skip: true
 ---
 
@@ -67,7 +67,9 @@ A good many agent failures get fixed at the wrong layer. Somebody rewrites the p
 
 <a id="figure-01-field-guide"></a>
 
-*[Figure 1](/img/2026-12/harness-loop-and-graph/Figure-01.svg) shows the path from the customer’s email to a change a person can approve. Each diagram opens at full size.*
+[![The harness surrounds the graph. The repair loop is on attempt three of five before review and human approval.](/img/2026-12/harness-loop-and-graph/Figure-01.svg){: .img-fluid .w-100 }](/img/2026-12/harness-loop-and-graph/Figure-01.svg)
+
+*Figure 1. Follow the report ticket from the customer’s email to a change a person can approve. Each diagram opens at full size.*
 
 ### How a Model Call Became a Program
 
