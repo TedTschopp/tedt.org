@@ -12136,12 +12136,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "399df169da67908a1d63569362af5cfe14b54cce6ddca85f5717afc46c90c262",
-        "kind": "archive",
-        "started_at": "2027-01-01T04:05:11Z"
-      },
+      "history": [
+        {
+          "created_at": "2027-01-01T04:05:31.613Z",
+          "id": "117884605668475360",
+          "url": "https://tschopp.net/@Ted/117884605668475360"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -12149,8 +12150,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Gamma-Bushes-Perth.md"
       ],
-      "state": "uncertain",
-      "title": "Gamma Bushes «Perth»"
+      "state": "published",
+      "status": {
+        "created_at": "2027-01-01T04:05:31.613Z",
+        "id": "117884605668475360",
+        "url": "https://tschopp.net/@Ted/117884605668475360"
+      },
+      "title": "Gamma Bushes «Perth»",
+      "verified_at": "2027-01-01T04:05:11Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Gamma-Grass-Zeeth.html": {
       "aliases": [
@@ -29764,7 +29771,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2026-12-31T23:40:27.287Z",
+  "last_publication_at": "2027-01-01T04:05:31.613Z",
   "last_reconciliation_at": "2027-01-01T04:05:11Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 439,
@@ -32192,6 +32199,14 @@
       "kind": "archive",
       "operation": "abeb4f87132e092ae3eb6d9893a5d73b84179e891022d4ef89c98d6ebb208f20",
       "url": "https://tschopp.net/@Ted/117883563362626777"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Gamma-Bushes-Perth.html",
+      "created_at": "2027-01-01T04:05:31.613Z",
+      "id": "117884605668475360",
+      "kind": "archive",
+      "operation": "399df169da67908a1d63569362af5cfe14b54cce6ddca85f5717afc46c90c262",
+      "url": "https://tschopp.net/@Ted/117884605668475360"
     }
   ],
   "run_count": 712,
