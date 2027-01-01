@@ -43,7 +43,7 @@ mastodon-skip: true
 
 *December 2026 · The product examples reflect the documentation and release notes available at the end of the month. The tickets, test accounts and costs are examples.*
 
-## 1. What Did the Agent Actually Fix?
+## What Did the Agent Actually Fix?
 
 Suppose you work in Accounts Payable. You have a report open in Safari on your Mac. You click **Export**. Nothing happens.
 
@@ -120,7 +120,7 @@ Notice how many perfectly reasonable answers there are to the question, “Is it
 
 The person in Accounts Payable is going to look in the Downloads folder.
 
-## 2. The Harness Gives the Agent a Place to Work
+## The Harness Gives the Agent a Place to Work
 
 How long does it take a new employee to get a laptop, access to the source code, a test account and somebody to explain how to start the application?
 
@@ -337,7 +337,7 @@ You can also ask the agent to look through the project for obsolete instructions
 
 A new model may find the export routine without any help. Its ability to find a file has very little to do with who ought to be able to send an email to a customer.
 
-## 3. Loops Give the Agent Another Try
+## Loops Give the Agent Another Try
 
 You clicked **Export** twice. Why did you stop?
 
@@ -378,13 +378,13 @@ How much of this do you have to build? Start at the bottom of the ladder. Go up 
 
 The L numbers are shorthand for the six kinds of repetition in this article. The times in the figure give you an idea of the scale. An event can start a run a second from now or a month from now.
 
-### L0. The Agent Loop
+#### L0. The Agent Loop
 
 The model asks to read the code behind **Export**. A tool returns it. The model asks which routine the button calls. Another tool finds the routine.
 
 The product can do quite a bit of this work for you. Choose the tools the agent can use, what those tools can reach and how long the conversation can run. You’ve given the agent a way to investigate a problem. What would convince you it solved one?
 
-### L1. The Verify Loop
+#### L1. The Verify Loop
 
 Run the test on the original application. Watch it fail because the report didn’t download. Save an approved copy of the test where the agent doing the repair can’t change it.
 
@@ -396,7 +396,7 @@ Start with a short plan. Let the agent use the map to find the relevant files. I
 
 There’s a limit to what that buys you. If the test only watches the button, you can get two beautifully written solutions to the wrong problem.
 
-### L2. The Evaluator Loop
+#### L2. The Evaluator Loop
 
 Suppose the new code downloads the report. Then it reloads the page, clearing the dates the customer spent the last five minutes entering.
 
@@ -408,7 +408,7 @@ A person can do the review. So can another agent, provided you’ve taken the ti
 
 Allow two reviews on this ticket. If the second review still finds a reason to hold the change, ask a person to decide what to do. If keeping the dates turns out to be a requirement, add a test for it. Next time L1 can catch the problem.
 
-### L3. The Session Loop
+#### L3. The Session Loop
 
 Friday afternoon the reviewer rejects a new library. On Monday morning the first thing the agent proposes is the same library.
 
@@ -420,7 +420,7 @@ For this ticket, give each new session the contract and the last checkpoint. Rea
 
 One.
 
-### L4. The Triggered Loop
+#### L4. The Triggered Loop
 
 The oldest way to get a computer to do something while you’re away is to give it a clock.
 
@@ -428,7 +428,7 @@ If the release is scheduled for ten tonight, you could ask the agent to check ev
 
 Use the clock to call attention to the release that never happened. Use the deployment record to start the test.
 
-### L5. The Improvement Loop
+#### L5. The Improvement Loop
 
 Suppose three tickets in a week ended with a developer explaining that the test had looked in the wrong directory. How many more times should a developer have to do that?
 
@@ -482,7 +482,7 @@ That fourth row is worth a minute. If you ask a program to make a test pass and 
 
 Which path did you intend it to take?
 
-## 4. Graphs Show the Paths the Work Can Take
+## Graphs Show the Paths the Work Can Take
 
 A reviewer approves the fix at 1:45. A developer merges it at 2:00. The release goes out at 10:00.
 
@@ -706,7 +706,7 @@ Find out which version is in production. Open the Reports page in Safari with th
 
 **Did you get the file?**
 
-## 5. Which Layer Is Broken?
+## Which Layer Is Broken?
 
 Suppose the answer is no. The Downloads folder is still empty. Should the agent take another pass at the code?
 
@@ -862,7 +862,7 @@ Before you ask a customer to try again, you ought to be able to answer one quest
 
 **What will be different for them this time?**
 
-## 6. The Same Ticket in Three Tools
+## The Same Ticket in Three Tools
 
 The next morning the same person in Accounts Payable writes back.
 
@@ -984,7 +984,7 @@ Open the file.
 
 **Is it invoice 1042?**
 
-## 7. Build the Safari Export Workflow in Five Stages
+## Build the Safari Export Workflow in Five Stages
 
 The file is named `invoice-1042.csv`. Open it and you’ll find two lines of comma-separated values (CSV).
 
@@ -1212,7 +1212,7 @@ Open the original `invoice-1042.csv` one more time.
 
 **It still says 1041.**
 
-## 8. Failure Catalog
+## Failure Catalog
 
 Go back to the first attempted fix on `EXP-42`. The test in Part 7 caught the $31.50 difference and stopped the change.
 
@@ -1370,7 +1370,7 @@ When you put together a set of examples to evaluate the agent, save one more fil
 
 **Keep the one that was half right.**
 
-## 9. Evals, Security and Cost
+## Evals, Security and Cost
 
 ### Evals
 
@@ -1599,7 +1599,7 @@ That’s why the check in Part 7 takes a table of amounts as an argument. Give i
 
 **Did you build a system that checks invoices, or one that knows the answer to the last test?**
 
-## 10. Ship-First Checklist
+## Ship-First Checklist
 
 Hand somebody in Accounts Payable the file you held at the beginning of Part 9 and the one you approved at the end. Both are named `invoice-1042.csv`. Open either one and you’ll find the same two lines.
 
