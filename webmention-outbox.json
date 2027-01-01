@@ -13445,8 +13445,8 @@
         },
         "https://learn.chatgpt.com/docs/changelog?date=2026-12-10": {
           "state": "retry",
-          "attempts": 1,
-          "next_attempt": "2027-01-01T08:15:49+00:00"
+          "attempts": 2,
+          "next_attempt": "2027-01-01T13:53:39+00:00"
         },
         "https://learn.chatgpt.com/docs/code-review?surface=app": {
           "state": "unsupported",
