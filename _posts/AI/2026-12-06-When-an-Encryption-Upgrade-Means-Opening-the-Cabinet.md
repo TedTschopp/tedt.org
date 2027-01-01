@@ -21,6 +21,16 @@ tags:
   - certificate authorities
   - secure boot
   - firmware
+image: "/img/2026-12/opening-the-cabinet-hero.webp"
+image-alt: "An open control cabinet reveals a red microchip with a keyhole at its center. A conveyor carrying a single package extends to the right."
+image-title: "Opening the Cabinet"
+image-credits-title: "Opening the Cabinet"
+image-credits-URL: "https://tedt.org/img/2026-12/opening-the-cabinet-hero.webp"
+image-artist: "Ted Tschopp using ChatGPT"
+image-artist-URL: "https://tedt.org/"
+image-description: "The keyhole in the conveyor controller’s chip shows where the machine’s trust begins."
+image_width: 1672
+image_height: 941
 mastodon-skip: true
 ---
 
