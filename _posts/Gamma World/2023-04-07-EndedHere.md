@@ -170,4 +170,6 @@ categories:
 - Bestiary
 - Mutant Crawl Classics
 date: 2023-04-07 08:37:35
+mastodon-post-id: "117801926511084026"
+mastodon-post-url: "https://tschopp.net/@Ted/117801926511084026"
 ---

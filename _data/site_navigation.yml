@@ -122,6 +122,8 @@
   - prompts
   - projects
   children:
+  - title: AI-UX Design Patterns
+    url: https://ai-ux.tedt.org/
   - title: AI Library
     url: https://ai.tedt.org/
   - title: BUSY Apps
@@ -139,6 +141,8 @@
   image_alt: steps rise through a rectangular frame, crossed by a circular arc and grid lines.
   image_focus: 50% 50%
   children:
+  - title: UI/UX Design
+    url: https://ai-ux.tedt.org/learn/
   - title: Inside AI
     url: https://tedt.org/learn/#inside-ai
   - title: Game Theory Playground

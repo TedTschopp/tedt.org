@@ -312,4 +312,6 @@ categories:
 date: 2023-04-07 08:37:35
 image_width: 512
 image_height: 836
+mastodon-post-id: "117740923082221475"
+mastodon-post-url: "https://tschopp.net/@Ted/117740923082221475"
 ---

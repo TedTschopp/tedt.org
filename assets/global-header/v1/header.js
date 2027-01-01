@@ -91,7 +91,12 @@ permalink: /assets/global-header/v1/header.js
       shadow.addEventListener('click', event => { if (event.target.closest('a')) closePanel(); });
       this._outside = event => { if (!event.composedPath().includes(this)) closePanel(); };
       document.addEventListener('click', this._outside);
-      shadow.addEventListener('focusout', () => { queueMicrotask(() => { if (!shadow.activeElement) this.closeMenus(); }); });
+      shadow.addEventListener('focusout', event => {
+        // A pointer can move focus from the disclosure to its link before
+        // shadow.activeElement has updated. Do not hide that target.
+        if (event.relatedTarget && shadow.contains(event.relatedTarget)) return;
+        queueMicrotask(() => { if (!shadow.activeElement) this.closeMenus(); });
+      });
       this._viewport = closePanel; desktop.addEventListener('change', this._viewport); this._desktop = desktop;
       this._theme = () => theme.querySelectorAll('button').forEach(button => {
         button.setAttribute('aria-pressed', String(button.dataset.preference === window.TedTTheme.get()));

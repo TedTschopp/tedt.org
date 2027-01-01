@@ -39,6 +39,8 @@ image-title: "The AI Timeline Through 2037"
 image-description: "Hero image for a year-by-year forecast of AI research and deployment under continued U.S.–China competition."
 image_width: 1672
 image_height: 941
+mastodon-post-id: "117712654059299877"
+mastodon-post-url: "https://tschopp.net/@Ted/117712654059299877"
 ---
 
 A lab can design a better chip years before a factory ships the first one. A utility can approve a sound plan for a power line and still be years away from delivering electricity. Meanwhile, the software that produced the design can go back to work the same afternoon.

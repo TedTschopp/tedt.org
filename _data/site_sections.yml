@@ -152,6 +152,12 @@ games:
   - title: All Maps & Generators
     url: https://tools.tedt.org/
 learn:
+- id: ai-ux
+  title: UI/UX Design
+  description: Compare AI design patterns and see how to correct common mistakes.
+  links:
+  - title: Explore guided examples
+    url: https://ai-ux.tedt.org/learn/
 - id: inside-ai
   title: Inside AI
   description: An interactive explanation of how a language model works.

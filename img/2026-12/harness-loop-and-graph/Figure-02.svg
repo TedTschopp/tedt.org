@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 752" width="1320" height="752" role="img" aria-labelledby="fig02-title" class="fig02-art" aria-describedby="fig02-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig02-title">Harness, Loop, Graph — Three layers, nested</title>
+  <desc id="fig02-desc">The harness supplies tools, permissions, context, state, sensors, traces, and a sandbox. The graph moves through triage, reproduction, the loop, review, and shipping. The loop runs the model, calls tools, and checks the result until all checks pass, progress stalls or the budget runs out.</desc>
+  <style type="text/css">
+.fig02-art .fig02-HarnessBox{fill:#E3EAF2;stroke:#526780}
+.fig02-art .fig02-HarnessLabel{fill:#12263A}
+.fig02-art .fig02-GraphBox{fill:#EFF5FF;stroke:#285C99}
+.fig02-art .fig02-GraphLabel{fill:#112E52}
+.fig02-art .fig02-LoopBox{fill:#CEEFE6;stroke:#006A59}
+.fig02-art .fig02-LoopLabel{fill:#003E35}
+.fig02-art .fig02-capabilityBox{fill:#F8FAFC;stroke:#526780}
+.fig02-art .fig02-capabilityLabel{fill:#12263A}
+.fig02-art .fig02-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig02-art .fig02-stepLabel{fill:#112E52}
+.fig02-art .fig02-cycleBox{fill:#F4FFFC;stroke:#006A59}
+.fig02-art .fig02-cycleLabel{fill:#003E35}
+.fig02-art .fig02-canvas{fill:#F8FAFC}
+.fig02-art .fig02-workflow{stroke:#1C436F}
+.fig02-art .fig02-inner{stroke:#005548}
+@media (prefers-color-scheme: dark) {
+.fig02-art .fig02-HarnessBox{fill:#141E2B;stroke:#92A8C0}
+.fig02-art .fig02-HarnessLabel{fill:#F1F6FF}
+.fig02-art .fig02-GraphBox{fill:#102541;stroke:#81B9FC}
+.fig02-art .fig02-GraphLabel{fill:#C7E2FF}
+.fig02-art .fig02-LoopBox{fill:#0C332F;stroke:#54D8BA}
+.fig02-art .fig02-LoopLabel{fill:#AFFFEA}
+.fig02-art .fig02-capabilityBox{fill:#202F42;stroke:#96B0CA}
+.fig02-art .fig02-capabilityLabel{fill:#F8FBFF}
+.fig02-art .fig02-stepBox{fill:#183A61;stroke:#88C2FF}
+.fig02-art .fig02-stepLabel{fill:#FFFFFF}
+.fig02-art .fig02-cycleBox{fill:#114D44;stroke:#65E8CC}
+.fig02-art .fig02-cycleLabel{fill:#F4FFFB}
+.fig02-art .fig02-canvas{fill:#0D141F}
+.fig02-art .fig02-workflow{stroke:#C3E2FF}
+.fig02-art .fig02-inner{stroke:#94F4D9}
+}
+@media print {
+.fig02-art .fig02-HarnessBox{fill:#E3EAF2;stroke:#526780}
+.fig02-art .fig02-HarnessLabel{fill:#12263A}
+.fig02-art .fig02-GraphBox{fill:#EFF5FF;stroke:#285C99}
+.fig02-art .fig02-GraphLabel{fill:#112E52}
+.fig02-art .fig02-LoopBox{fill:#CEEFE6;stroke:#006A59}
+.fig02-art .fig02-LoopLabel{fill:#003E35}
+.fig02-art .fig02-capabilityBox{fill:#F8FAFC;stroke:#526780}
+.fig02-art .fig02-capabilityLabel{fill:#12263A}
+.fig02-art .fig02-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig02-art .fig02-stepLabel{fill:#112E52}
+.fig02-art .fig02-cycleBox{fill:#F4FFFC;stroke:#006A59}
+.fig02-art .fig02-cycleLabel{fill:#003E35}
+.fig02-art .fig02-canvas{fill:#F8FAFC}
+.fig02-art .fig02-workflow{stroke:#1C436F}
+.fig02-art .fig02-inner{stroke:#005548}
+}
+</style>
+  <rect width="1320" height="752" class="fig02-canvas" fill="#F8FAFC"/>
+  <g id="fig02-harness">
+    <rect x="13" y="13" width="1294" height="726" rx="24" class="fig02-HarnessBox" stroke-width="2.5" fill="#E3EAF2" stroke="#526780"/>
+    <text x="660" y="56" class="fig02-HarnessLabel fig02-heading" font-size="21" font-weight="700" letter-spacing="2.5px" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.5px !important;text-transform:none !important;font-size:21px !important;font-weight:700 !important">HARNESS · THE SPACE</text>
+    <rect x="288" y="77" width="148" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="362" y="109" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Tools</text>
+    <rect x="460" y="77" width="214" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="567" y="109" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Permissions</text>
+    <rect x="698" y="77" width="166" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="781" y="109" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Context</text>
+    <rect x="888" y="77" width="144" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="960" y="109" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">State</text>
+    <g id="fig02-graph">
+      <rect x="39" y="151" width="1242" height="478" rx="19" class="fig02-GraphBox" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+      <text x="660" y="193" class="fig02-GraphLabel fig02-heading" font-size="21" font-weight="700" letter-spacing="2.5px" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.5px !important;text-transform:none !important;font-size:21px !important;font-weight:700 !important">GRAPH · THE STRUCTURE</text>
+      <g id="fig02-loop">
+        <rect x="461" y="218" width="398" height="380" rx="16" class="fig02-LoopBox" stroke-width="2.5" fill="#CEEFE6" stroke="#006A59"/>
+        <text x="660" y="256" class="fig02-LoopLabel fig02-heading" font-size="21" font-weight="700" letter-spacing="2.5px" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.5px !important;text-transform:none !important;font-size:21px !important;font-weight:700 !important">LOOP · THE TIME</text>
+        <rect x="482" y="283" width="189" height="66" rx="13" class="fig02-cycleBox" stroke-width="2.4" fill="#F4FFFC" stroke="#006A59"/>
+        <text x="576.5" y="324" class="fig02-cycleLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Model</text>
+        <rect x="482" y="389" width="189" height="66" rx="13" class="fig02-cycleBox" stroke-width="2.4" fill="#F4FFFC" stroke="#006A59"/>
+        <text x="576.5" y="430" class="fig02-cycleLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Use a tool</text>
+        <rect x="482" y="495" width="189" height="66" rx="13" class="fig02-cycleBox" stroke-width="2.4" fill="#F4FFFC" stroke="#006A59"/>
+        <text x="576.5" y="536" class="fig02-cycleLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Check</text>
+        <path class="fig02-arrow fig02-inner" d="M576.5 352 V383" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#005548"/>
+        <path class="fig02-arrow fig02-inner" transform="translate(576.5 383) rotate(90)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#005548"/>
+        <path class="fig02-arrow fig02-inner" d="M576.5 458 V489" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#005548"/>
+        <path class="fig02-arrow fig02-inner" transform="translate(576.5 489) rotate(90)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#005548"/>
+        <path class="fig02-arrow fig02-inner fig02-retry" d="M674 528 H747 Q763 528 763 512 V464 M763 380 V332 Q763 316 747 316 H677" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8" stroke="#005548"/>
+        <path class="fig02-arrow fig02-inner" transform="translate(677 316) rotate(180)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#005548"/>
+        <text x="763" y="415" class="fig02-LoopLabel fig02-returnLabel" font-size="20" font-weight="600" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Retry if</text>
+        <text x="763" y="442" class="fig02-LoopLabel fig02-returnLabel" font-size="20" font-weight="600" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">allowed</text>
+      </g>
+      <rect x="64" y="386" width="137" height="72" rx="13" class="fig02-stepBox" stroke-width="2.4" fill="#FFFFFF" stroke="#285C99"/>
+      <text x="132.5" y="430" class="fig02-stepLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Triage</text>
+      <rect x="255" y="386" width="154" height="72" rx="13" class="fig02-stepBox" stroke-width="2.4" fill="#FFFFFF" stroke="#285C99"/>
+      <text x="332" y="430" class="fig02-stepLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Reproduce</text>
+      <rect x="911" y="386" width="150" height="72" rx="13" class="fig02-stepBox" stroke-width="2.4" fill="#FFFFFF" stroke="#285C99"/>
+      <text x="986" y="430" class="fig02-stepLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Review</text>
+      <rect x="1115" y="386" width="141" height="72" rx="13" class="fig02-stepBox" stroke-width="2.4" fill="#FFFFFF" stroke="#285C99"/>
+      <text x="1185.5" y="430" class="fig02-stepLabel fig02-mainLabel" font-size="23" font-weight="600" letter-spacing="-.35px" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-.35px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Ship</text>
+      <path class="fig02-arrow fig02-workflow" d="M204 422 H249" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" transform="translate(249 422) rotate(0)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" d="M412 422 H455" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" transform="translate(455 422) rotate(0)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" d="M862 422 H905" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" transform="translate(905 422) rotate(0)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" d="M1064 422 H1109" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+      <path class="fig02-arrow fig02-workflow" transform="translate(1109 422) rotate(0)" d="M-10 -7 L0 0 L-10 7" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke="#1C436F"/>
+    </g>
+    <rect x="375" y="659" width="182" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="466" y="691" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Sensors</text>
+    <rect x="581" y="659" width="160" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="661" y="691" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Traces</text>
+    <rect x="765" y="659" width="180" height="50" rx="25" class="fig02-capabilityBox" stroke-width="1.8" fill="#F8FAFC" stroke="#526780"/>
+    <text x="855" y="691" class="fig02-capabilityLabel fig02-badge" font-size="21" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Sandbox</text>
+  </g>
+</svg>

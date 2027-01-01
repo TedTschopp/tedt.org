@@ -7,366 +7,338 @@ X-WR-CALNAME:DUSD Elementary Lunch Menu
 X-WR-CALDESC:Daily elementary lunch menus published by Duarte Unified Schoo
  l District.
 BEGIN:VEVENT
-UID:dusd-lunch-e8bdeab7eb507c8e@tedt.org
-DTSTAMP:20261201T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Chicken Patty on a Bun
-DESCRIPTION:Lunch: Chicken Patty on a Bun\nDate: 2026-12-01\n\nMenu details
- :\n- Chicken Patty on a Bun\n- Sandwich de Pollo\n- Or\n- Beef Chalupa\n- 
- Chalupa de Carne\n- Oranges/Naranjas\n- Carrots/Zanahorias\n- Black Beans\
- n- 6-8th Option:\n- Crispy Tacos\n\nSource PDF: https://www.schoolnutritio
- nandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Dece
- mber_2026_-_Lunch.pdf
+UID:dusd-lunch-2d34cff4208fa25d@tedt.org
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:No School
+DESCRIPTION:Lunch: No School\nDate: 2027-01-01\n\nMenu details:\n- No Schoo
+ l\n- Winter Break\n- Happy New Year\n\nSource PDF: https://www.schoolnutri
+ tionandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_J
+ anuary_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-f41a048b20654d49@tedt.org
-DTSTAMP:20261202T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Chili Cheese Fries with
-DESCRIPTION:Lunch: Chili Cheese Fries with\nDate: 2026-12-02\n\nMenu detail
- s:\n- Chili Cheese Fries with\n- Dinner Roll\n- Or\n- Mini Twin Dog\n- App
- les/Manzanas\n- Green Salad/Ensalada Verde\n- Peas/Chicharos\n- 6-8th Opti
- on:\n- Cheese Sticks\n\nSource PDF: https://www.schoolnutritionandfitness.
- com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_
- Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-f1b0ed1183e3002c@tedt.org
-DTSTAMP:20261203T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Regular Chicken Nuggets w/Rice
-DESCRIPTION:Lunch: Regular Chicken Nuggets w/Rice\nDate: 2026-12-03\n\nMenu
-  details:\n- Regular Chicken Nuggets w/Rice\n- Or\n- Galaxy Pizza\n- Kiwis
- \n- Corn/Maiz\n- Celery\n- 6-8 option:\n- Baked Potato w/Fixins\n\nSource 
- PDF: https://www.schoolnutritionandfitness.com/schools/dusd_14011002145721
- 58/menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-7d73abc585dfec48@tedt.org
-DTSTAMP:20261204T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Hamburger/Cheeseburger
-DESCRIPTION:Lunch: Hamburger/Cheeseburger\nDate: 2026-12-04\n\nMenu details
- :\n- Hamburger/Cheeseburger\n- Or\n- Bean & Cheese Burrito\n- Oranges/Nara
- njas\n- Cucumber\n- Zuchini\n- 6-8th Option:\n- Big Daddy – Stuffed Sandwi
- ch\n- Hanukkah Begins\n\nSource PDF: https://www.schoolnutritionandfitness
- .com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-
- _Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-cf11a0e793d63d8e@tedt.org
-DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Chili with Cornbread Star
-DESCRIPTION:Lunch: Chili with Cornbread Star\nDate: 2026-12-07\n\nMenu deta
- ils:\n- Chili with Cornbread Star\n- Or\n- Quesadilla\n- Oranges/Naranjas\
- n- Green Salad/Ensalada Verde\n- Peas/Chicharos\n- 6-8th Option:\n- Chicke
- n Wings w/Roll\n\nSource PDF: https://www.schoolnutritionandfitness.com/sc
- hools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lunch.
- pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-2329135d61b2471c@tedt.org
-DTSTAMP:20261208T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Korean Bibimbap Bowl
-DESCRIPTION:Lunch: Korean Bibimbap Bowl\nDate: 2026-12-08\n\nMenu details:\
- n- Korean Bibimbap Bowl\n- Or\n- Coyote Quesadilla\n- Applesauce\n- Black 
- Beans\n- Corn\n- 6-8th Option:\n- Chili Dog\n\nSource PDF: https://www.sch
- oolnutritionandfitness.com/schools/dusd_1401100214572158/menus/Elementary_
- Menu_-_December_2026_-_Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-f35048d0f53c8598@tedt.org
-DTSTAMP:20261209T120000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Turkey & Gravy w/Roll
-DESCRIPTION:Lunch: Turkey & Gravy w/Roll\nDate: 2026-12-09\n\nMenu details:
- \n- Turkey & Gravy w/Roll\n- Or\n- Grilled Cheese\n- Apples/Manzanas\n- Ma
- shed Potatoes\n- Green Beans\n- 6-8th Option:\n- Big Daddy - Stuffed Sandw
- ich\n\nSource PDF: https://www.schoolnutritionandfitness.com/schools/dusd_
- 1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-be3099452ae204a0@tedt.org
-DTSTAMP:20261210T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Mac & Cheese
-DESCRIPTION:Lunch: Mac & Cheese\nDate: 2026-12-10\n\nMenu details:\n- Mac &
-  Cheese\n- Or\n- Taco Nada\n- Kiwis\n- Corn/Maiz\n- Celery\n- 6-8 option:\
- n- Corn Dog\n\nSource PDF: https://www.schoolnutritionandfitness.com/schoo
- ls/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-2dd9c3f01a78b20c@tedt.org
-DTSTAMP:20261211T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Green Chile Cheese Tamales
-DESCRIPTION:Lunch: Green Chile Cheese Tamales\nDate: 2026-12-11\n\nMenu det
- ails:\n- Green Chile Cheese Tamales\n- Or\n- Bean & Cheese Burrito\n- Tang
- erines\n- Refried Beans\n- Carrots\n- 6-8th Option:\n- Hot Dogs\n\nSource 
- PDF: https://www.schoolnutritionandfitness.com/schools/dusd_14011002145721
- 58/menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-833eec217d26a341@tedt.org
-DTSTAMP:20261214T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:dusd-lunch-07ec807756a94c02@tedt.org
+DTSTAMP:20270104T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:Cheesy Nachos
-DESCRIPTION:Lunch: Cheesy Nachos\nDate: 2026-12-14\n\nMenu details:\n- Chee
+DESCRIPTION:Lunch: Cheesy Nachos\nDate: 2027-01-04\n\nMenu details:\n- Chee
  sy Nachos\n- Or\n- Mini Corndogs\n- Apples/Manzanas\n- Green Salad/Ensalad
  a Verde\n- Refried Beans\n- 6-8th Option:\n- Taquitos\n\nSource PDF: https
  ://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158/menus/E
- lementary_Menu_-_December_2026_-_Lunch.pdf
+ lementary_Menu_-_January_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-5f3c424e551e4d54@tedt.org
-DTSTAMP:20261215T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+UID:dusd-lunch-06f2397006320c82@tedt.org
+DTSTAMP:20270105T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:Chicken Patty on a Bun
-DESCRIPTION:Lunch: Chicken Patty on a Bun\nDate: 2026-12-15\n\nMenu details
+DESCRIPTION:Lunch: Chicken Patty on a Bun\nDate: 2027-01-05\n\nMenu details
  :\n- Chicken Patty on a Bun\n- Sandwich de Pollo\n- Or\n- Beef Chalupa\n- 
  Chalupa de Carne\n- Oranges/Naranjas\n- Carrots/Zanahorias\n- Black Beans\
  n- 6-8th Option:\n- Crispy Tacos\n\nSource PDF: https://www.schoolnutritio
- nandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Dece
- mber_2026_-_Lunch.pdf
+ nandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Janu
+ ary_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-d51adf7c2a989b7f@tedt.org
-DTSTAMP:20261216T120000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Chili Cheese Fries with
-DESCRIPTION:Lunch: Chili Cheese Fries with\nDate: 2026-12-16\n\nMenu detail
- s:\n- Chili Cheese Fries with\n- Dinner Roll\n- Or\n- Mini Twin Dog\n- Ass
- orted Juice\n- Cucumber\n- Peas/Chicharos\n- 6-8th Option:\n- Cheese Stick
- s\n\nSource PDF: https://www.schoolnutritionandfitness.com/schools/dusd_14
- 01100214572158/menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+UID:dusd-lunch-e8498cecfb17c8f4@tedt.org
+DTSTAMP:20270106T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Pasta with Meatsauce
+DESCRIPTION:Lunch: Pasta with Meatsauce\nDate: 2027-01-06\n\nMenu details:\
+ n- Pasta with Meatsauce\n- Or\n- Mini Twin Dog\n- Apples/Manzanas\n- Green
+  Salad/Ensalada Verde\n- Peas/Chicharos\n- 6-8th Option:\n- Cheese Sticks\
+ n\nSource PDF: https://www.schoolnutritionandfitness.com/schools/dusd_1401
+ 100214572158/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-54ff4c42930c7117@tedt.org
-DTSTAMP:20261217T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Winter Wonderland
-DESCRIPTION:Lunch: Winter Wonderland\nDate: 2026-12-17\n\nMenu details:\n- 
- Winter Wonderland\n- Chicken Nuggets w/Rice\n- Or\n- Galaxy Pizza\n- Sno J
- oe – Wild Berry Icee\n- Corn/Maiz\n- Celery\n- 6-8 option:\n- Baked Potato
-  w/Fixins\n- * WG Christmas Themed Cookie*\n\nSource PDF: https://www.scho
- olnutritionandfitness.com/schools/dusd_1401100214572158/menus/Elementary_M
- enu_-_December_2026_-_Lunch.pdf
+UID:dusd-lunch-b730297f67e71a37@tedt.org
+DTSTAMP:20270107T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Regular Chicken Nuggets w/Rice
+DESCRIPTION:Lunch: Regular Chicken Nuggets w/Rice\nDate: 2027-01-07\n\nMenu
+  details:\n- Regular Chicken Nuggets w/Rice\n- Or\n- Galaxy Pizza\n- Kiwis
+ \n- Corn/Maiz\n- Celery\n- 6-8 option:\n- Philly Cheese Pinwheel\n\nSource
+  PDF: https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572
+ 158/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-29f2f8034c51e9dd@tedt.org
-DTSTAMP:20261218T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:dusd-lunch-efe2f86d0b1a7733@tedt.org
+DTSTAMP:20270108T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 SUMMARY:Hamburger/Cheeseburger
-DESCRIPTION:Lunch: Hamburger/Cheeseburger\nDate: 2026-12-18\n\nMenu details
+DESCRIPTION:Lunch: Hamburger/Cheeseburger\nDate: 2027-01-08\n\nMenu details
  :\n- Hamburger/Cheeseburger\n- Or\n- Bean & Cheese Burrito\n- Oranges/Nara
  njas\n- Cucumber\n- Zuchini\n- 6-8th Option:\n- Big Daddy – Stuffed Sandwi
  ch\n\nSource PDF: https://www.schoolnutritionandfitness.com/schools/dusd_1
- 401100214572158/menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ 401100214572158/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-39ac76f58b3af615@tedt.org
-DTSTAMP:20261221T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+UID:dusd-lunch-848b97058c2a95de@tedt.org
+DTSTAMP:20270111T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Chicken Leg with Roll
+DESCRIPTION:Lunch: Chicken Leg with Roll\nDate: 2027-01-11\n\nMenu details:
+ \n- Chicken Leg with Roll\n- Or\n- Bosco Sticks\n- Oranges/Naranjas\n- Gre
+ en Salad/Ensalada Verde\n- Peas/Chicharos\n- 6-8th Option:\n- Chix & Veg D
+ umplings\n\nSource PDF: https://www.schoolnutritionandfitness.com/schools/
+ dusd_1401100214572158/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-22e8736a295e40b2@tedt.org
+DTSTAMP:20270112T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Chicken Fajitas w/Tortilla
+DESCRIPTION:Lunch: Chicken Fajitas w/Tortilla\nDate: 2027-01-12\n\nMenu det
+ ails:\n- Chicken Fajitas w/Tortilla\n- Or\n- Coyote Quesadilla\n- Applesau
+ ce\n- Black Beans\n- Corn\n- 6-8th Option:\n- Chili Dog\n\nSource PDF: htt
+ ps://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158/menus
+ /Elementary_Menu_-_January_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-2ecf6ef127638b4a@tedt.org
+DTSTAMP:20270113T120000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lasagna roll-up
+DESCRIPTION:Lunch: Lasagna roll-up\nDate: 2027-01-13\n\nMenu details:\n- La
+ sagna roll-up\n- Or\n- Grilled Cheese\n- Apples/Manzanas\n- Mashed Potatoe
+ s\n- Green Beans\n- 6-8th Option:\n- Corn Dog\n\nSource PDF: https://www.s
+ choolnutritionandfitness.com/schools/dusd_1401100214572158/menus/Elementar
+ y_Menu_-_January_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-de9754b8944c1f8c@tedt.org
+DTSTAMP:20270114T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Mac & Cheese
+DESCRIPTION:Lunch: Mac & Cheese\nDate: 2027-01-14\n\nMenu details:\n- Mac &
+  Cheese\n- Or\n- Taco Nada\n- Kiwis\n- Corn/Maiz\n- Celery\n- 6-8 option:\
+ n- Big Daddy - Stuffed Sandwich\n\nSource PDF: https://www.schoolnutrition
+ andfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Janua
+ ry_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-7381b612ed1d0833@tedt.org
+DTSTAMP:20270115T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Teriyaki Dunkers with Rice
+DESCRIPTION:Lunch: Teriyaki Dunkers with Rice\nDate: 2027-01-15\n\nMenu det
+ ails:\n- Teriyaki Dunkers with Rice\n- Or\n- Bean & Cheese Burrito\n- Tang
+ erines\n- Refried Beans\n- Carrots\n- 6-8th Option:\n- Hot Dogs\n\nSource 
+ PDF: https://www.schoolnutritionandfitness.com/schools/dusd_14011002145721
+ 58/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-faffa958681fdf7d@tedt.org
+DTSTAMP:20270118T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MLK Jr. Birthday!
+DESCRIPTION:Lunch: MLK Jr. Birthday!\nDate: 2027-01-18\n\nMenu details:\n- 
+ MLK Jr. Birthday!\n- No School\n\nSource PDF: https://www.schoolnutritiona
+ ndfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Januar
+ y_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-4e39c38dd3a6af7a@tedt.org
+DTSTAMP:20270119T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Chicken Patty on a Bun
+DESCRIPTION:Lunch: Chicken Patty on a Bun\nDate: 2027-01-19\n\nMenu details
+ :\n- Chicken Patty on a Bun\n- Sandwich de Pollo\n- Or\n- Beef Chalupa\n- 
+ Chalupa de Carne\n- Oranges/Naranjas\n- Carrots/Zanahorias\n- Black Beans\
+ n- 6-8th Option:\n- Crispy Tacos\n\nSource PDF: https://www.schoolnutritio
+ nandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Janu
+ ary_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-02c049d61afbfae9@tedt.org
+DTSTAMP:20270120T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Pasta with Meatsauce
+DESCRIPTION:Lunch: Pasta with Meatsauce\nDate: 2027-01-20\n\nMenu details:\
+ n- Pasta with Meatsauce\n- Or\n- Mini Twin Dog\n- Assorted Juice\n- Cucumb
+ er\n- Peas/Chicharos\n- 6-8th Option:\n- Cheese Sticks\n\nSource PDF: http
+ s://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158/menus/
+ Elementary_Menu_-_January_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-5b67c434ec84f845@tedt.org
+DTSTAMP:20270121T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Star Shaped
+DESCRIPTION:Lunch: Star Shaped\nDate: 2027-01-21\n\nMenu details:\n- Star S
+ haped\n- Chicken Nuggets w/Rice\n- Or\n- Galaxy Pizza\n- Strawberry Lemona
+ de Icee\n- Corn/Maiz\n- Celery\n- 6-8 option:\n- Philly Cheese Pinwheel\n-
+  *Birthday Cookie\n\nSource PDF: https://www.schoolnutritionandfitness.com
+ /schools/dusd_1401100214572158/menus/Elementary_Menu_-_January_2027_-_Lunc
+ h_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-9101d6a9e7d4bf64@tedt.org
+DTSTAMP:20270122T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Hamburger/Cheeseburger
+DESCRIPTION:Lunch: Hamburger/Cheeseburger\nDate: 2027-01-22\n\nMenu details
+ :\n- Hamburger/Cheeseburger\n- Or\n- Bean & Cheese Burrito\n- Oranges/Nara
+ njas\n- Cucumber\n- Zuchini\n- 6-8th Option:\n- Big Daddy – Stuffed Sandwi
+ ch\n\nSource PDF: https://www.schoolnutritionandfitness.com/schools/dusd_1
+ 401100214572158/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dusd-lunch-0be72d0e0bc17e8a@tedt.org
+DTSTAMP:20270125T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-21\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
+DESCRIPTION:Lunch: No School\nDate: 2027-01-25\n\nMenu details:\n- No Schoo
+ l\n- Staff Development Day!\n\nSource PDF: https://www.schoolnutritionandf
+ itness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_January_2
+ 027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-a323b40eeaa9879d@tedt.org
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-22\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
+UID:dusd-lunch-5892a7a87b6eb0cb@tedt.org
+DTSTAMP:20270126T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Chicken Fajitas
+DESCRIPTION:Lunch: Chicken Fajitas\nDate: 2027-01-26\n\nMenu details:\n- Ch
+ icken Fajitas\n- Or\n- Coyote Quesadilla\n- Applesauce\n- Black Beans\n- C
+ orn\n- 6-8th Option:\n- Chili Dog\n\nSource PDF: https://www.schoolnutriti
+ onandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Jan
+ uary_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-3165785cb2ac5604@tedt.org
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-23\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
+UID:dusd-lunch-9e8c0e5371bc245f@tedt.org
+DTSTAMP:20270127T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Lasagna roll-up
+DESCRIPTION:Lunch: Lasagna roll-up\nDate: 2027-01-27\n\nMenu details:\n- La
+ sagna roll-up\n- Or\n- Grilled Cheese\n- Apples/Manzanas\n- Mashed Potatoe
+ s\n- Green Beans\n- 6-8th Option:\n- Big Daddy - Stuffed Sandwich\n\nSourc
+ e PDF: https://www.schoolnutritionandfitness.com/schools/dusd_140110021457
+ 2158/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-788b8d889c96b8d5@tedt.org
-DTSTAMP:20261224T120000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-24\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
+UID:dusd-lunch-2a83b07101d7ea85@tedt.org
+DTSTAMP:20270128T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Mac & Cheese
+DESCRIPTION:Lunch: Mac & Cheese\nDate: 2027-01-28\n\nMenu details:\n- Mac &
+  Cheese\n- Or\n- Taco Nada\n- Kiwis\n- Corn/Maiz\n- Celery\n- 6-8 option:\
+ n- Big Daddy - Stuffed Sandwich\n\nSource PDF: https://www.schoolnutrition
+ andfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_Janua
+ ry_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dusd-lunch-c3552bc7acde4dac@tedt.org
-DTSTAMP:20261225T120000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:No School – Winter Break
-DESCRIPTION:Lunch: No School – Winter Break\nDate: 2026-12-25\n\nMenu detai
- ls:\n- No School – Winter Break\n- Christmas Day\n\nSource PDF: https://ww
- w.schoolnutritionandfitness.com/schools/dusd_1401100214572158/menus/Elemen
- tary_Menu_-_December_2026_-_Lunch.pdf
+UID:dusd-lunch-8aefa23739a18e24@tedt.org
+DTSTAMP:20270129T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Teriyaki Dunkers with Rice
+DESCRIPTION:Lunch: Teriyaki Dunkers with Rice\nDate: 2027-01-29\n\nMenu det
+ ails:\n- Teriyaki Dunkers with Rice\n- Or\n- Bean & Cheese Burrito\n- Tang
+ erines\n- Refried Beans\n- Carrots\n- 6-8th Option:\n- Hot Dogs\n\nSource 
+ PDF: https://www.schoolnutritionandfitness.com/schools/dusd_14011002145721
+ 58/menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-230a208f7f879d50@tedt.org
-DTSTAMP:20261228T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-28\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n- Kwanzaa Begins\n\nSource PDF: https://www.schoolnutri
- tionandfitness.com/schools/dusd_1401100214572158/menus/Elementary_Menu_-_D
- ecember_2026_-_Lunch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-12863ed7ec325920@tedt.org
-DTSTAMP:20261229T120000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-29\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-7dcc842c06c7881d@tedt.org
-DTSTAMP:20261230T120000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-30\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dusd-lunch-f14270162d82380f@tedt.org
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:No School
-DESCRIPTION:Lunch: No School\nDate: 2026-12-31\n\nMenu details:\n- No Schoo
- l\n- Winter Break\n\nSource PDF: https://www.schoolnutritionandfitness.com
- /schools/dusd_1401100214572158/menus/Elementary_Menu_-_December_2026_-_Lun
- ch.pdf
-URL:https://www.schoolnutritionandfitness.com/schools/dusd_1401100214572158
- /menus/Elementary_Menu_-_December_2026_-_Lunch.pdf
+ /menus/Elementary_Menu_-_January_2027_-_Lunch_.pdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
