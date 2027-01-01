@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="958" viewBox="0 0 1600 958" role="img" class="fig04-art" aria-labelledby="fig04-title" aria-describedby="fig04-desc" xml:lang="en" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+  <title id="fig04-title">Rules become infrastructure</title>
+  <desc id="fig04-desc">Move a repeated mistake up one level. A human reviewer can document a rule. A rule in prose can become an automated check. Codebase design can make the mistake impossible. The top levels take more effort to build and cost less to repeat.</desc>
+  <defs>
+    <style type="text/css">
+.fig04-art .fig04-fill-page{fill:#FFFFFF}
+.fig04-art .fig04-fill-frame{fill:#F6F9FD}
+.fig04-art .fig04-stroke-secondary{stroke:#526780}
+.fig04-art .fig04-fill-ink{fill:#112E52}
+.fig04-art .fig04-stroke-green{stroke:#006A59}
+.fig04-art .fig04-fill-green{fill:#006A59}
+.fig04-art .fig04-fill-mint{fill:#CEEFE6}
+.fig04-art .fig04-fill-forest{fill:#003E35}
+.fig04-art .fig04-fill-blue{fill:#EFF5FF}
+.fig04-art .fig04-stroke-edge{stroke:#285C99}
+.fig04-art .fig04-fill-box{fill:#FFFFFF}
+.fig04-art .fig04-fill-sub{fill:#E3EAF2}
+.fig04-art .fig04-fill-label{fill:#234E84}
+@media (prefers-color-scheme: dark) {
+.fig04-art .fig04-fill-page{fill:#0D141F}
+.fig04-art .fig04-fill-frame{fill:#151F2D}
+.fig04-art .fig04-stroke-secondary{stroke:#B6CAE1}
+.fig04-art .fig04-fill-ink{fill:#FFFFFF}
+.fig04-art .fig04-stroke-green{stroke:#65E8CC}
+.fig04-art .fig04-fill-green{fill:#65E8CC}
+.fig04-art .fig04-fill-mint{fill:#114D44}
+.fig04-art .fig04-fill-forest{fill:#F4FFFB}
+.fig04-art .fig04-fill-blue{fill:#112640}
+.fig04-art .fig04-stroke-edge{stroke:#88C2FF}
+.fig04-art .fig04-fill-box{fill:#183A61}
+.fig04-art .fig04-fill-sub{fill:#202F42}
+.fig04-art .fig04-fill-label{fill:#B9D9FF}
+}
+@media print {
+.fig04-art .fig04-fill-page{fill:#FFFFFF}
+.fig04-art .fig04-fill-frame{fill:#F6F9FD}
+.fig04-art .fig04-stroke-secondary{stroke:#526780}
+.fig04-art .fig04-fill-ink{fill:#112E52}
+.fig04-art .fig04-stroke-green{stroke:#006A59}
+.fig04-art .fig04-fill-green{fill:#006A59}
+.fig04-art .fig04-fill-mint{fill:#CEEFE6}
+.fig04-art .fig04-fill-forest{fill:#003E35}
+.fig04-art .fig04-fill-blue{fill:#EFF5FF}
+.fig04-art .fig04-stroke-edge{stroke:#285C99}
+.fig04-art .fig04-fill-box{fill:#FFFFFF}
+.fig04-art .fig04-fill-sub{fill:#E3EAF2}
+.fig04-art .fig04-fill-label{fill:#234E84}
+}
+</style>
+  </defs>
+  <rect x="0" y="0" width="1600" height="958" rx="0" fill="#FFFFFF" stroke="none" class="fig04-fill-page"/>
+  <rect x="14" y="14" width="1572" height="930" rx="26" stroke-width="2.5" fill="#F6F9FD" stroke="#526780" class="fig04-fill-frame fig04-stroke-secondary"/>
+  <text x="800.0" y="77" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="39" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.4px !important;text-transform:none !important;font-size:39px !important;font-weight:700 !important">RULES BECOME INFRASTRUCTURE</text>
+  <text x="800.0" y="129" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="30" font-weight="450" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:450 !important">Move a repeated mistake up one level.</text>
+  <g id="fig04-direction">
+    <path d="M86 817 L86 205" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 12" fill="none" stroke="#006A59" class="fig04-stroke-green"/>
+    <path d="M86 184 L98.65 207 L73.35 207 Z" stroke-linecap="round" stroke-linejoin="round" fill="#006A59" stroke="none" class="fig04-fill-green"/>
+    <text x="129" y="221" fill="#006A59" stroke="none" class="fig04-fill-green" text-anchor="start" font-size="28" font-weight="650" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:650 !important">More effort</text>
+    <text x="129" y="259" fill="#006A59" stroke="none" class="fig04-fill-green" text-anchor="start" font-size="28" font-weight="500" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:500 !important">to build</text>
+    <text x="129" y="755" fill="#006A59" stroke="none" class="fig04-fill-green" text-anchor="start" font-size="28" font-weight="650" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:650 !important">Less effort</text>
+    <text x="129" y="793" fill="#006A59" stroke="none" class="fig04-fill-green" text-anchor="start" font-size="28" font-weight="500" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:500 !important">to build</text>
+  </g>
+  <g id="fig04-levels">
+    <g id="fig04-design">
+      <path d="M334 173 H1224 Q1243 173 1235 190 L1177 314 Q1173 324 1161 324 H397 Q385 324 381 314 L323 190 Q315 173 334 173 Z" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="#CEEFE6" stroke="#006A59" class="fig04-fill-mint fig04-stroke-green"/>
+      <text x="779" y="236" fill="#003E35" stroke="none" class="fig04-fill-forest" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">Codebase design</text>
+      <text x="779" y="285" fill="#003E35" stroke="none" class="fig04-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">The design prevents the mistake.</text>
+    </g>
+    <g id="fig04-checks">
+      <path d="M413 342 H1145 Q1164 342 1156 359 L1098 483 Q1094 493 1082 493 H476 Q464 493 460 483 L402 359 Q394 342 413 342 Z" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="#EFF5FF" stroke="#285C99" class="fig04-fill-blue fig04-stroke-edge"/>
+      <text x="779" y="405" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">Static checks</text>
+      <text x="779" y="454" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Lint · Tests · CI · Types</text>
+    </g>
+    <g id="fig04-prose">
+      <path d="M492 511 H1066 Q1085 511 1077 528 L1019 652 Q1015 662 1003 662 H555 Q543 662 539 652 L481 528 Q473 511 492 511 Z" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF" stroke="#285C99" class="fig04-fill-box fig04-stroke-edge"/>
+      <text x="779" y="574" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">Prose</text>
+      <text x="779" y="623" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">The map · Rules · Skills</text>
+    </g>
+    <g id="fig04-review">
+      <path d="M571 680 H987 Q1006 680 998 697 L940 821 Q936 831 924 831 H634 Q622 831 618 821 L560 697 Q552 680 571 680 Z" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="#E3EAF2" stroke="#526780" class="fig04-fill-sub fig04-stroke-secondary"/>
+      <text x="779" y="743" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">Human review</text>
+      <text x="779" y="792" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">A person makes the call.</text>
+    </g>
+  </g>
+  <g id="fig04-deterministic">
+    <text x="1274" y="218" fill="#006A59" stroke="none" class="fig04-fill-green" text-anchor="start" font-size="32" font-weight="700" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Deterministic</text>
+    <text x="1274" y="263" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="start" font-size="27" font-weight="500" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Low cost on</text>
+    <text x="1274" y="299" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="start" font-size="27" font-weight="500" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">every run</text>
+  </g>
+  <g id="fig04-judgment">
+    <text x="1274" y="712" fill="#234E84" stroke="none" class="fig04-fill-label" text-anchor="start" font-size="32" font-weight="700" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Judgment</text>
+    <text x="1274" y="757" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="start" font-size="27" font-weight="500" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Slow and hard</text>
+    <text x="1274" y="793" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="start" font-size="27" font-weight="500" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">to scale</text>
+  </g>
+  <path d="M60 867 H1540" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#526780" class="fig04-stroke-secondary"/>
+  <text x="800" y="917" fill="#112E52" stroke="none" class="fig04-fill-ink" text-anchor="middle" font-size="31" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:31px !important;font-weight:600 !important">A written rule can become an automated check.</text>
+</svg>

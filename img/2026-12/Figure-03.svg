@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="812" viewBox="0 0 1440 812" role="img" aria-labelledby="fig03-title" class="fig03-art" aria-describedby="fig03-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig03-title">Paired Programmer — Anatomy of a harness</title>
+  <desc id="fig03-desc">The brain decides the next action, the hands execute it, and the session records what happened. Contract, map, tools, context, state, sensors, permissions, and traces connect to the agent through the hands.</desc>
+  <style type="text/css">
+.fig03-art .fig03-HarnessBox{fill:#E3EAF2;stroke:#526780}
+.fig03-art .fig03-HarnessLabel{fill:#12263A}
+.fig03-art .fig03-HarnessLine{stroke:#526780}
+.fig03-art .fig03-CoreBox{fill:#EFF5FF;stroke:#285C99}
+.fig03-art .fig03-CoreLabel{fill:#112E52}
+.fig03-art .fig03-CoreLine{stroke:#285C99}
+.fig03-art .fig03-jobBox{fill:#F8FAFC;stroke:#526780}
+.fig03-art .fig03-jobLabel{fill:#12263A}
+.fig03-art .fig03-jobLine{stroke:#526780}
+.fig03-art .fig03-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig03-art .fig03-stepLabel{fill:#112E52}
+.fig03-art .fig03-stepLine{stroke:#285C99}
+.fig03-art .fig03-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig03-art .fig03-focusLabel{fill:#003E35}
+.fig03-art .fig03-focusLine{stroke:#006A59}
+.fig03-art .fig03-canvas{fill:#F8FAFC}
+.fig03-art .fig03-wire{stroke:#1C436F}
+.fig03-art .fig03-joint{fill:#1C436F}
+.fig03-art .fig03-arrow{stroke:#005548}
+@media (prefers-color-scheme: dark) {
+.fig03-art .fig03-HarnessBox{fill:#141E2B;stroke:#92A8C0}
+.fig03-art .fig03-HarnessLabel{fill:#F1F6FF}
+.fig03-art .fig03-HarnessLine{stroke:#92A8C0}
+.fig03-art .fig03-CoreBox{fill:#102541;stroke:#81B9FC}
+.fig03-art .fig03-CoreLabel{fill:#C7E2FF}
+.fig03-art .fig03-CoreLine{stroke:#81B9FC}
+.fig03-art .fig03-jobBox{fill:#202F42;stroke:#96B0CA}
+.fig03-art .fig03-jobLabel{fill:#F8FBFF}
+.fig03-art .fig03-jobLine{stroke:#96B0CA}
+.fig03-art .fig03-stepBox{fill:#183A61;stroke:#88C2FF}
+.fig03-art .fig03-stepLabel{fill:#FFFFFF}
+.fig03-art .fig03-stepLine{stroke:#88C2FF}
+.fig03-art .fig03-focusBox{fill:#114D44;stroke:#65E8CC}
+.fig03-art .fig03-focusLabel{fill:#F4FFFB}
+.fig03-art .fig03-focusLine{stroke:#65E8CC}
+.fig03-art .fig03-canvas{fill:#0D141F}
+.fig03-art .fig03-wire{stroke:#C3E2FF}
+.fig03-art .fig03-joint{fill:#C3E2FF}
+.fig03-art .fig03-arrow{stroke:#94F4D9}
+}
+@media print {
+.fig03-art .fig03-HarnessBox{fill:#E3EAF2;stroke:#526780}
+.fig03-art .fig03-HarnessLabel{fill:#12263A}
+.fig03-art .fig03-HarnessLine{stroke:#526780}
+.fig03-art .fig03-CoreBox{fill:#EFF5FF;stroke:#285C99}
+.fig03-art .fig03-CoreLabel{fill:#112E52}
+.fig03-art .fig03-CoreLine{stroke:#285C99}
+.fig03-art .fig03-jobBox{fill:#F8FAFC;stroke:#526780}
+.fig03-art .fig03-jobLabel{fill:#12263A}
+.fig03-art .fig03-jobLine{stroke:#526780}
+.fig03-art .fig03-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig03-art .fig03-stepLabel{fill:#112E52}
+.fig03-art .fig03-stepLine{stroke:#285C99}
+.fig03-art .fig03-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig03-art .fig03-focusLabel{fill:#003E35}
+.fig03-art .fig03-focusLine{stroke:#006A59}
+.fig03-art .fig03-canvas{fill:#F8FAFC}
+.fig03-art .fig03-wire{stroke:#1C436F}
+.fig03-art .fig03-joint{fill:#1C436F}
+.fig03-art .fig03-arrow{stroke:#005548}
+}
+</style>
+  <rect width="1440" height="812" class="fig03-canvas" fill="#F8FAFC"/>
+  <rect x="13" y="13" width="1414" height="786" rx="24" stroke-width="2.6" class="fig03-HarnessBox" fill="#E3EAF2" stroke="#526780"/>
+  <text x="720" y="63" class="fig03-HarnessLabel fig03-title" font-size="23" font-weight="700" letter-spacing="2.5px" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.5px !important;text-transform:none !important;font-size:23px !important;font-weight:700 !important">PAIRED PROGRAMMER · ANATOMY OF A HARNESS</text>
+  <rect x="490" y="94" width="460" height="674" rx="20" stroke-width="2.6" class="fig03-CoreBox" fill="#EFF5FF" stroke="#285C99"/>
+  <text x="720" y="135" class="fig03-CoreLabel fig03-section" font-size="21" font-weight="700" letter-spacing="2.5px" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.5px !important;text-transform:none !important;font-size:21px !important;font-weight:700 !important">THE AGENT</text>
+  <line x1="649.6" x2="790.4" y1="142" y2="142" stroke-width="1.8" class="fig03-CoreLine" stroke="#285C99"/>
+  <path d="M406 167 H434 Q447 167 447 180 V682 Q447 695 434 695 H406" class="fig03-wire" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#1C436F"/>
+  <path d="M406 343 H447 M406 519 H447 M447 445 H514" class="fig03-wire" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#1C436F"/>
+  <circle cx="447" cy="445" r="6.5" class="fig03-joint" fill="#1C436F"/>
+  <path d="M1034 167 H1006 Q993 167 993 180 V682 Q993 695 1006 695 H1034" class="fig03-wire" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#1C436F"/>
+  <path d="M1034 343 H993 M1034 519 H993 M993 445 H926" class="fig03-wire" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#1C436F"/>
+  <circle cx="993" cy="445" r="6.5" class="fig03-joint" fill="#1C436F"/>
+  <g id="fig03-card-Contract">
+    <rect x="44" y="94" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="225" y="159" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Contract</text>
+    <line x1="169.5" x2="280.5" y1="166" y2="166" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="225" y="203" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Definition of Done</text>
+  </g>
+  <g id="fig03-card-Map">
+    <rect x="44" y="270" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="225" y="335" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Map</text>
+    <line x1="197.1" x2="252.9" y1="342" y2="342" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="225" y="379" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Where to look</text>
+  </g>
+  <g id="fig03-card-Tools">
+    <rect x="44" y="446" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="225" y="496" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Tools</text>
+    <line x1="190.6" x2="259.4" y1="503" y2="503" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="225" y="540" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Interfaces to read, write,</text>
+    <text x="225" y="569" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">verify, and validate</text>
+  </g>
+  <g id="fig03-card-Context">
+    <rect x="44" y="622" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="225" y="672" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Context</text>
+    <line x1="174.7" x2="275.3" y1="679" y2="679" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="225" y="716" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Information needed to meet</text>
+    <text x="225" y="745" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">the Definition of Done</text>
+  </g>
+  <g id="fig03-card-State">
+    <rect x="1034" y="94" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="1215" y="144" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">State</text>
+    <line x1="1181.7" x2="1248.3" y1="151" y2="151" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="1215" y="188" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">System status stored</text>
+    <text x="1215" y="217" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">outside the conversation</text>
+  </g>
+  <g id="fig03-card-Sensors">
+    <rect x="1034" y="270" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="1215" y="320" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Sensors</text>
+    <line x1="1162.8" x2="1267.2" y1="327" y2="327" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="1215" y="364" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Ways to observe internal</text>
+    <text x="1215" y="393" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">and external systems</text>
+  </g>
+  <g id="fig03-card-Permissions">
+    <rect x="1034" y="446" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="1215" y="511" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Permissions</text>
+    <line x1="1136.7" x2="1293.3" y1="518" y2="518" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="1215" y="555" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Always enforced, never asked</text>
+  </g>
+  <g id="fig03-card-Traces">
+    <rect x="1034" y="622" width="362" height="146" rx="15" stroke-width="2" class="fig03-jobBox" fill="#F8FAFC" stroke="#526780"/>
+    <text x="1215" y="687" class="fig03-jobLabel fig03-head" font-size="26" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Traces</text>
+    <line x1="1171.7" x2="1258.3" y1="694" y2="694" stroke-width="1.8" class="fig03-jobLine" stroke="#526780"/>
+    <text x="1215" y="731" class="fig03-jobLabel fig03-body" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Readable in near real time</text>
+  </g>
+  <g id="fig03-card-Brain">
+    <rect x="514" y="161" width="412" height="148" rx="15" stroke-width="2.6" class="fig03-focusBox" fill="#CEEFE6" stroke="#006A59"/>
+    <text x="720" y="212" class="fig03-focusLabel fig03-mainHead" font-size="28" font-weight="700" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Brain</text>
+    <line x1="684.6" x2="755.4" y1="219" y2="219" stroke-width="1.8" class="fig03-focusLine" stroke="#006A59"/>
+    <text x="720" y="256" class="fig03-focusLabel fig03-mainBody" font-size="22" font-weight="400" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">The model and the loop</text>
+    <text x="720" y="285" class="fig03-focusLabel fig03-mainBody" font-size="22" font-weight="400" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">decide the next action</text>
+  </g>
+  <g id="fig03-card-Hands">
+    <rect x="514" y="371" width="412" height="148" rx="15" stroke-width="2.6" class="fig03-stepBox" fill="#FFFFFF" stroke="#285C99"/>
+    <text x="720" y="422" class="fig03-stepLabel fig03-mainHead" font-size="28" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Hands</text>
+    <line x1="676.0" x2="764.0" y1="429" y2="429" stroke-width="1.8" class="fig03-stepLine" stroke="#285C99"/>
+    <text x="720" y="466" class="fig03-stepLabel fig03-mainBody" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">The sandbox, tools, and</text>
+    <text x="720" y="495" class="fig03-stepLabel fig03-mainBody" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">browsers execute the action</text>
+  </g>
+  <g id="fig03-card-Session">
+    <rect x="514" y="581" width="412" height="148" rx="15" stroke-width="2.6" class="fig03-stepBox" fill="#FFFFFF" stroke="#285C99"/>
+    <text x="720" y="632" class="fig03-stepLabel fig03-mainHead" font-size="28" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Session</text>
+    <line x1="665.7" x2="774.3" y1="639" y2="639" stroke-width="1.8" class="fig03-stepLine" stroke="#285C99"/>
+    <text x="720" y="676" class="fig03-stepLabel fig03-mainBody" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">An append-only event log</text>
+    <text x="720" y="705" class="fig03-stepLabel fig03-mainBody" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">records what happened</text>
+  </g>
+  <path d="M720 314 V365 M711 353 L720 365 L729 353" class="fig03-arrow" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#005548"/>
+  <path d="M720 524 V575 M711 563 L720 575 L729 563" class="fig03-arrow" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#005548"/>
+</svg>

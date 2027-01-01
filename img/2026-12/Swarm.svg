@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="809" viewBox="0 0 1500 809" role="img" class="swarm-art" aria-labelledby="swarm-title" aria-describedby="swarm-desc" xml:lang="en" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+  <title id="swarm-title">Swarm — One planner and twelve workers</title>
+  <desc id="swarm-desc">The planner writes specifications and delegates implementation to twelve workers. Workers 1 through 6 are in the first row and workers 7 through 12 in the second. All assignments come from the same planner. Each worker starts with its own context.</desc>
+  <defs>
+    <style type="text/css">
+.swarm-art .swarm-fill-page{fill:#FFFFFF}
+.swarm-art .swarm-fill-frame{fill:#F6F9FD}
+.swarm-art .swarm-stroke-secondary{stroke:#526780}
+.swarm-art .swarm-fill-ink{fill:#112E52}
+.swarm-art .swarm-fill-mint{fill:#CEEFE6}
+.swarm-art .swarm-stroke-green{stroke:#006A59}
+.swarm-art .swarm-fill-forest{fill:#003E35}
+.swarm-art .swarm-stroke-wire{stroke:#365D87}
+.swarm-art .swarm-fill-wire{fill:#365D87}
+.swarm-art .swarm-fill-secondary{fill:#526780}
+.swarm-art .swarm-fill-box{fill:#FFFFFF}
+.swarm-art .swarm-stroke-edge{stroke:#285C99}
+.swarm-art .swarm-fill-sub{fill:#E3EAF2}
+@media (prefers-color-scheme: dark) {
+.swarm-art .swarm-fill-page{fill:#0D141F}
+.swarm-art .swarm-fill-frame{fill:#151F2D}
+.swarm-art .swarm-stroke-secondary{stroke:#B6CAE1}
+.swarm-art .swarm-fill-ink{fill:#FFFFFF}
+.swarm-art .swarm-fill-mint{fill:#114D44}
+.swarm-art .swarm-stroke-green{stroke:#65E8CC}
+.swarm-art .swarm-fill-forest{fill:#F4FFFB}
+.swarm-art .swarm-stroke-wire{stroke:#C3E2FF}
+.swarm-art .swarm-fill-wire{fill:#C3E2FF}
+.swarm-art .swarm-fill-secondary{fill:#B6CAE1}
+.swarm-art .swarm-fill-box{fill:#183A61}
+.swarm-art .swarm-stroke-edge{stroke:#88C2FF}
+.swarm-art .swarm-fill-sub{fill:#202F42}
+}
+@media print {
+.swarm-art .swarm-fill-page{fill:#FFFFFF}
+.swarm-art .swarm-fill-frame{fill:#F6F9FD}
+.swarm-art .swarm-stroke-secondary{stroke:#526780}
+.swarm-art .swarm-fill-ink{fill:#112E52}
+.swarm-art .swarm-fill-mint{fill:#CEEFE6}
+.swarm-art .swarm-stroke-green{stroke:#006A59}
+.swarm-art .swarm-fill-forest{fill:#003E35}
+.swarm-art .swarm-stroke-wire{stroke:#365D87}
+.swarm-art .swarm-fill-wire{fill:#365D87}
+.swarm-art .swarm-fill-secondary{fill:#526780}
+.swarm-art .swarm-fill-box{fill:#FFFFFF}
+.swarm-art .swarm-stroke-edge{stroke:#285C99}
+.swarm-art .swarm-fill-sub{fill:#E3EAF2}
+}
+</style>
+  </defs>
+  <rect x="0" y="0" width="1500" height="809" rx="0" fill="#FFFFFF" stroke="none" class="swarm-fill-page"/>
+  <rect x="14" y="14" width="1472" height="781" rx="26" stroke-width="2.5" fill="#F6F9FD" stroke="#526780" class="swarm-fill-frame swarm-stroke-secondary"/>
+  <text x="750.0" y="77" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="39" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.4px !important;text-transform:none !important;font-size:39px !important;font-weight:700 !important">ONE PLANNER, TWELVE WORKERS</text>
+  <g id="swarm-planner">
+    <rect x="398" y="127" width="704" height="146" rx="17" stroke-width="3.3" fill="#CEEFE6" stroke="#006A59" class="swarm-fill-mint swarm-stroke-green"/>
+    <text x="750.0" y="191" fill="#003E35" stroke="none" class="swarm-fill-forest" text-anchor="middle" font-size="37" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">Planner</text>
+    <text x="750.0" y="236" fill="#003E35" stroke="none" class="swarm-fill-forest" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Writes the specifications and assigns the work</text>
+    <path d="M750 275 V344 M140 344 H1360" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M750 344 V543 M140 543 H1360" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 10" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <circle cx="750" cy="344" r="7" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <circle cx="750" cy="543" r="7" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+  </g>
+  <g id="swarm-assignment-01">
+    <path d="M140 344 L140 374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M140 389 L130.65 372 L149.35 372 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <rect x="47" y="394" width="186" height="98" rx="16" stroke-width="3" fill="#FFFFFF" stroke="#285C99" class="swarm-fill-box swarm-stroke-edge"/>
+    <text x="140" y="454" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W1</text>
+  </g>
+  <g id="swarm-assignment-02">
+    <path d="M384 344 L384 374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M384 389 L374.65 372 L393.35 372 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <rect x="291" y="394" width="186" height="98" rx="16" stroke-width="3" fill="#FFFFFF" stroke="#285C99" class="swarm-fill-box swarm-stroke-edge"/>
+    <text x="384" y="454" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W2</text>
+  </g>
+  <g id="swarm-assignment-03">
+    <path d="M628 344 L628 374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M628 389 L618.65 372 L637.35 372 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <rect x="535" y="394" width="186" height="98" rx="16" stroke-width="3" fill="#FFFFFF" stroke="#285C99" class="swarm-fill-box swarm-stroke-edge"/>
+    <text x="628" y="454" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W3</text>
+  </g>
+  <g id="swarm-assignment-04">
+    <path d="M872 344 L872 374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M872 389 L862.65 372 L881.35 372 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <rect x="779" y="394" width="186" height="98" rx="16" stroke-width="3" fill="#FFFFFF" stroke="#285C99" class="swarm-fill-box swarm-stroke-edge"/>
+    <text x="872" y="454" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W4</text>
+  </g>
+  <g id="swarm-assignment-05">
+    <path d="M1116 344 L1116 374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M1116 389 L1106.65 372 L1125.35 372 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <rect x="1023" y="394" width="186" height="98" rx="16" stroke-width="3" fill="#FFFFFF" stroke="#285C99" class="swarm-fill-box swarm-stroke-edge"/>
+    <text x="1116" y="454" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W5</text>
+  </g>
+  <g id="swarm-assignment-06">
+    <path d="M1360 344 L1360 374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="swarm-stroke-wire"/>
+    <path d="M1360 389 L1350.65 372 L1369.35 372 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="swarm-fill-wire"/>
+    <rect x="1267" y="394" width="186" height="98" rx="16" stroke-width="3" fill="#FFFFFF" stroke="#285C99" class="swarm-fill-box swarm-stroke-edge"/>
+    <text x="1360" y="454" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W6</text>
+  </g>
+  <g id="swarm-assignment-07">
+    <path d="M140 543 L140 573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <path d="M140 588 L130.65 571 L149.35 571 Z" stroke-linecap="round" stroke-linejoin="round" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+    <rect x="47" y="593" width="186" height="98" rx="16" stroke-width="3" stroke-dasharray="10 8" fill="#E3EAF2" stroke="#526780" class="swarm-fill-sub swarm-stroke-secondary"/>
+    <text x="140" y="653" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W7</text>
+  </g>
+  <g id="swarm-assignment-08">
+    <path d="M384 543 L384 573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <path d="M384 588 L374.65 571 L393.35 571 Z" stroke-linecap="round" stroke-linejoin="round" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+    <rect x="291" y="593" width="186" height="98" rx="16" stroke-width="3" stroke-dasharray="10 8" fill="#E3EAF2" stroke="#526780" class="swarm-fill-sub swarm-stroke-secondary"/>
+    <text x="384" y="653" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W8</text>
+  </g>
+  <g id="swarm-assignment-09">
+    <path d="M628 543 L628 573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <path d="M628 588 L618.65 571 L637.35 571 Z" stroke-linecap="round" stroke-linejoin="round" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+    <rect x="535" y="593" width="186" height="98" rx="16" stroke-width="3" stroke-dasharray="10 8" fill="#E3EAF2" stroke="#526780" class="swarm-fill-sub swarm-stroke-secondary"/>
+    <text x="628" y="653" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W9</text>
+  </g>
+  <g id="swarm-assignment-10">
+    <path d="M872 543 L872 573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <path d="M872 588 L862.65 571 L881.35 571 Z" stroke-linecap="round" stroke-linejoin="round" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+    <rect x="779" y="593" width="186" height="98" rx="16" stroke-width="3" stroke-dasharray="10 8" fill="#E3EAF2" stroke="#526780" class="swarm-fill-sub swarm-stroke-secondary"/>
+    <text x="872" y="653" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W10</text>
+  </g>
+  <g id="swarm-assignment-11">
+    <path d="M1116 543 L1116 573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <path d="M1116 588 L1106.65 571 L1125.35 571 Z" stroke-linecap="round" stroke-linejoin="round" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+    <rect x="1023" y="593" width="186" height="98" rx="16" stroke-width="3" stroke-dasharray="10 8" fill="#E3EAF2" stroke="#526780" class="swarm-fill-sub swarm-stroke-secondary"/>
+    <text x="1116" y="653" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W11</text>
+  </g>
+  <g id="swarm-assignment-12">
+    <path d="M1360 543 L1360 573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8" fill="none" stroke="#526780" class="swarm-stroke-secondary"/>
+    <path d="M1360 588 L1350.65 571 L1369.35 571 Z" stroke-linecap="round" stroke-linejoin="round" fill="#526780" stroke="none" class="swarm-fill-secondary"/>
+    <rect x="1267" y="593" width="186" height="98" rx="16" stroke-width="3" stroke-dasharray="10 8" fill="#E3EAF2" stroke="#526780" class="swarm-fill-sub swarm-stroke-secondary"/>
+    <text x="1360" y="653" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">W12</text>
+  </g>
+  <text x="750" y="757" fill="#112E52" stroke="none" class="swarm-fill-ink" text-anchor="middle" font-size="30" font-weight="550" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:550 !important">Each worker implements one specification in its own context.</text>
+</svg>

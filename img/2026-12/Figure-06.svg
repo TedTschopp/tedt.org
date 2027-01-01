@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="838" viewBox="0 0 1600 838" role="img" aria-labelledby="fig06-title" class="fig06-art" aria-describedby="fig06-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig06-title">Three honest exits</title>
+  <desc id="fig06-desc">A trigger starts the agent. The model acts with tools and gathers evidence. A stop rule in code ends the loop on success, an exhausted budget, or two rounds without progress. Otherwise it sends the exact failure back to Act. State records attempts, decisions, and rejected ideas. The model’s claim alone cannot end the loop.</desc>
+  <style type="text/css">
+.fig06-art .fig06-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig06-art .fig06-frameText{fill:#12263A}
+.fig06-art .fig06-stepBox{fill:#EFF5FF;stroke:#285C99}
+.fig06-art .fig06-stepText{fill:#112E52}
+.fig06-art .fig06-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig06-art .fig06-focusText{fill:#003E35}
+.fig06-art .fig06-exitBox{fill:#FFFFFF;stroke:#526780}
+.fig06-art .fig06-exitText{fill:#12263A}
+.fig06-art .fig06-noteBox{fill:#E3EAF2;stroke:#526780}
+.fig06-art .fig06-noteText{fill:#12263A}
+.fig06-art .fig06-canvas{fill:#F8FAFC}
+.fig06-art .fig06-wire{stroke:#365C80}
+.fig06-art .fig06-tip{fill:#365C80}
+.fig06-art .fig06-retry{stroke:#006A59}
+.fig06-art .fig06-retryText{fill:#006A59}
+@media (prefers-color-scheme: dark) {
+.fig06-art .fig06-frameBox{fill:#141E2B;stroke:#92A8C0}
+.fig06-art .fig06-frameText{fill:#F1F6FF}
+.fig06-art .fig06-stepBox{fill:#183A61;stroke:#88C2FF}
+.fig06-art .fig06-stepText{fill:#FFFFFF}
+.fig06-art .fig06-focusBox{fill:#114D44;stroke:#65E8CC}
+.fig06-art .fig06-focusText{fill:#F4FFFB}
+.fig06-art .fig06-exitBox{fill:#202F42;stroke:#96B0CA}
+.fig06-art .fig06-exitText{fill:#F8FBFF}
+.fig06-art .fig06-noteBox{fill:#141E2B;stroke:#96B0CA}
+.fig06-art .fig06-noteText{fill:#F1F6FF}
+.fig06-art .fig06-canvas{fill:#0D141F}
+.fig06-art .fig06-wire{stroke:#C3E2FF}
+.fig06-art .fig06-tip{fill:#C3E2FF}
+.fig06-art .fig06-retry{stroke:#7DE6C9}
+.fig06-art .fig06-retryText{fill:#7DE6C9}
+}
+@media print {
+.fig06-art .fig06-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig06-art .fig06-frameText{fill:#12263A}
+.fig06-art .fig06-stepBox{fill:#EFF5FF;stroke:#285C99}
+.fig06-art .fig06-stepText{fill:#112E52}
+.fig06-art .fig06-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig06-art .fig06-focusText{fill:#003E35}
+.fig06-art .fig06-exitBox{fill:#FFFFFF;stroke:#526780}
+.fig06-art .fig06-exitText{fill:#12263A}
+.fig06-art .fig06-noteBox{fill:#E3EAF2;stroke:#526780}
+.fig06-art .fig06-noteText{fill:#12263A}
+.fig06-art .fig06-canvas{fill:#F8FAFC}
+.fig06-art .fig06-wire{stroke:#365C80}
+.fig06-art .fig06-tip{fill:#365C80}
+.fig06-art .fig06-retry{stroke:#006A59}
+.fig06-art .fig06-retryText{fill:#006A59}
+}
+</style>
+  <rect class="fig06-canvas" width="1600" height="838" fill="#F8FAFC"/>
+  <rect class="fig06-frameBox" x="13" y="13" width="1574" height="812" rx="24" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+  <text class="fig06-frameText" x="800" y="67" font-size="32" font-weight="700" letter-spacing="2.8" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.8px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">THREE HONEST EXITS</text>
+  <text class="fig06-frameText" x="800" y="106" font-size="23" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:400 !important">A loop is only as good as its stop rule.</text>
+  <g id="fig06-Trigger">
+    <rect class="fig06-stepBox" x="52" y="282" width="232" height="116" rx="18" stroke-width="2.3" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig06-stepText" x="168" y="334" font-size="27" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">Trigger</text>
+    <text class="fig06-stepText" x="168" y="368" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">Event · timer · ask</text>
+  </g>
+  <g id="fig06-Act">
+    <rect class="fig06-stepBox" x="347" y="282" width="216" height="116" rx="18" stroke-width="2.3" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig06-stepText" x="455" y="334" font-size="27" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">Act</text>
+    <text class="fig06-stepText" x="455" y="368" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">Model + tools</text>
+  </g>
+  <g id="fig06-Evidence">
+    <rect class="fig06-stepBox" x="626" y="282" width="224" height="116" rx="18" stroke-width="2.3" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig06-stepText" x="738" y="334" font-size="27" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">Evidence</text>
+    <text class="fig06-stepText" x="738" y="368" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">Tests · a score</text>
+  </g>
+  <g id="fig06-Rule">
+    <rect class="fig06-focusBox" x="913" y="264" width="246" height="152" rx="18" stroke-width="3.2" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig06-focusText" x="1036" y="334" font-size="31" font-weight="700" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:31px !important;font-weight:700 !important">Stop rule</text>
+    <text class="fig06-focusText" x="1036" y="368" font-size="22" font-weight="400" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">Decided in code</text>
+  </g>
+  <g id="fig06-Success">
+    <rect class="fig06-exitBox" x="1256" y="137" width="292" height="110" rx="18" stroke-width="2.3" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig06-exitText" x="1402" y="186" font-size="27" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">Success</text>
+    <text class="fig06-exitText" x="1402" y="220" font-size="20" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">The evidence says done</text>
+  </g>
+  <g id="fig06-Budget">
+    <rect class="fig06-exitBox" x="1256" y="285" width="292" height="110" rx="18" stroke-width="2.3" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig06-exitText" x="1402" y="334" font-size="27" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">Budget</text>
+    <text class="fig06-exitText" x="1402" y="368" font-size="20" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">Turns · tokens · dollars</text>
+  </g>
+  <g id="fig06-Stall">
+    <rect class="fig06-exitBox" x="1256" y="433" width="292" height="110" rx="18" stroke-width="2.3" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig06-exitText" x="1402" y="482" font-size="27" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">Stall</text>
+    <text class="fig06-exitText" x="1402" y="516" font-size="20" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">No progress in 2 rounds</text>
+  </g>
+  <g id="fig06-State">
+    <rect class="fig06-noteBox" x="347" y="603" width="503" height="118" rx="10" stroke-width="2.3" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig06-noteText" x="598.5" y="656" font-size="27" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">State</text>
+    <text class="fig06-noteText" x="598.5" y="690" font-size="20" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">Attempts, decisions, and rejected ideas</text>
+  </g>
+  <g id="fig06-Claim">
+    <rect class="fig06-noteBox" x="1256" y="593" width="292" height="138" rx="18" stroke-width="2.3" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig06-noteText" x="1402" y="639" font-size="27" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">“I’m done”</text>
+    <text class="fig06-noteText" x="1402" y="671" font-size="20" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">The model says so</text>
+    <text class="fig06-noteText" x="1402" y="705" font-size="16" font-weight="700" letter-spacing="2.2" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.2px !important;text-transform:none !important;font-size:16px !important;font-weight:700 !important">NOT AN EXIT</text>
+  </g>
+  <path class="fig06-wire" d="M 287 340 H 331" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <path class="fig06-tip" d="M 343 340 l -16 -8.5 v 17 Z" fill="#365C80"/>
+  <path class="fig06-wire" d="M 566 340 H 610" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <path class="fig06-tip" d="M 622 340 l -16 -8.5 v 17 Z" fill="#365C80"/>
+  <path class="fig06-wire" d="M 853 340 H 897" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <path class="fig06-tip" d="M 909 340 l -16 -8.5 v 17 Z" fill="#365C80"/>
+  <path class="fig06-wire" d="M 1162 340 H 1205 M 1205 192 V 488" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <rect class="fig06-tip" x="1199" y="334" width="12" height="12" rx="2" fill="#365C80"/>
+  <path class="fig06-wire" d="M 1205 192 H 1240" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <path class="fig06-tip" d="M 1252 192 l -16 -8.5 v 17 Z" fill="#365C80"/>
+  <path class="fig06-wire" d="M 1205 340 H 1240" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <path class="fig06-tip" d="M 1252 340 l -16 -8.5 v 17 Z" fill="#365C80"/>
+  <path class="fig06-wire" d="M 1205 488 H 1240" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke="#365C80"/>
+  <path class="fig06-tip" d="M 1252 488 l -16 -8.5 v 17 Z" fill="#365C80"/>
+  <text class="fig06-retryText" x="745.5" y="535" font-size="21" font-weight="600" letter-spacing="0" fill="#006A59" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:600 !important">Not yet · Feed back the exact failure</text>
+  <path class="fig06-retry" d="M 1036 419 V 528 H 946.4750061035156" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 10" stroke="#006A59"/>
+  <path class="fig06-retry" d="M 544.5249938964844 528 H 455 V 413" fill="none" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 10" stroke="#006A59"/>
+  <path class="fig06-retryText" d="M 455 402 l -9 16 h 18 Z" fill="#006A59"/>
+  <text class="fig06-frameText" x="800" y="787" font-size="24" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:400 !important">
+    <tspan font-weight="700" style="font-weight:700 !important">“I’m done” is not an exit.</tspan> Success, budget or stall.</text>
+</svg>

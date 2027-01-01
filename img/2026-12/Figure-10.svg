@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1728" height="1128" viewBox="0 0 1728 1128" role="img" aria-labelledby="fig10-title" xml:lang="en" class="fig10-art" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet" aria-describedby="fig10-desc">
+  <title id="fig10-title">Which layer should you add next?</title>
+  <desc id="fig10-desc">Start at question 1. Follow the first matching answer to the right and stop. Otherwise continue down. A No at question 7 ends the checklist. 1. Can the agent check its work with something it doesn’t control? No — Harness + Loop. Add sensors and an L1 verification loop. 2. Does it finish tasks that fit in one session? No — Harness. Improve the map, tools, and context. 3. Does it lose the thread on long tasks? Yes — Harness + Loop. Store state outside the chat and add an L3 session loop. 4. Does quality require judgment a script can’t provide? Yes — Loop. Use an L2 judge with hard thresholds. 5. Does the task have distinct steps? Yes — Graph. Connect the steps with typed edges and gates. 6. Is running independent subtasks in parallel worth 4–15× the tokens? Yes — Graph. Use fan-out or an orchestrator with workers. 7. Does it fail the same way across runs? Yes — Loop + Harness. Use an L5 loop to improve the harness.</desc>
+  <defs>
+    <style type="text/css">
+.fig10-art .fig10-a{fill:#F6F9FD}
+.fig10-art .fig10-aText{fill:#162D48}
+.fig10-art .fig10-bg{fill:#FFFFFF}
+.fig10-art .fig10-bullet{fill:#285C99}
+.fig10-art .fig10-digit{fill:#FFFFFF}
+.fig10-art .fig10-first{fill:#CEEFE6}
+.fig10-art .fig10-firstText{fill:#003E35}
+.fig10-art .fig10-go{fill:#006553}
+.fig10-art .fig10-layer{fill:#234E84}
+.fig10-art .fig10-next{fill:#365D87}
+.fig10-art .fig10-q{fill:#EFF5FF}
+.fig10-art .fig10-qText{fill:#112E52}
+.fig10-art .fig10-s-aStroke{stroke:#607B98}
+.fig10-art .fig10-s-firstStroke{stroke:#006A59}
+.fig10-art .fig10-s-go{stroke:#006553}
+.fig10-art .fig10-s-next{stroke:#365D87}
+.fig10-art .fig10-s-qStroke{stroke:#285C99}
+.fig10-art .fig10-start{fill:#006A59}
+@media (prefers-color-scheme: dark) {
+.fig10-art .fig10-a{fill:#202F42}
+.fig10-art .fig10-aText{fill:#F8FBFF}
+.fig10-art .fig10-bg{fill:#0D141F}
+.fig10-art .fig10-bullet{fill:#B1D8FF}
+.fig10-art .fig10-digit{fill:#102541}
+.fig10-art .fig10-first{fill:#114D44}
+.fig10-art .fig10-firstText{fill:#F4FFFB}
+.fig10-art .fig10-go{fill:#7DE6C9}
+.fig10-art .fig10-layer{fill:#AED6FF}
+.fig10-art .fig10-next{fill:#B2D2F7}
+.fig10-art .fig10-q{fill:#183A61}
+.fig10-art .fig10-qText{fill:#FFFFFF}
+.fig10-art .fig10-s-aStroke{stroke:#B6CAE1}
+.fig10-art .fig10-s-firstStroke{stroke:#65E8CC}
+.fig10-art .fig10-s-go{stroke:#7DE6C9}
+.fig10-art .fig10-s-next{stroke:#B2D2F7}
+.fig10-art .fig10-s-qStroke{stroke:#88C2FF}
+.fig10-art .fig10-start{fill:#81EBD1}
+}
+@media print {
+.fig10-art .fig10-a{fill:#F6F9FD}
+.fig10-art .fig10-aText{fill:#162D48}
+.fig10-art .fig10-bg{fill:#FFFFFF}
+.fig10-art .fig10-bullet{fill:#285C99}
+.fig10-art .fig10-digit{fill:#FFFFFF}
+.fig10-art .fig10-first{fill:#CEEFE6}
+.fig10-art .fig10-firstText{fill:#003E35}
+.fig10-art .fig10-go{fill:#006553}
+.fig10-art .fig10-layer{fill:#234E84}
+.fig10-art .fig10-next{fill:#365D87}
+.fig10-art .fig10-q{fill:#EFF5FF}
+.fig10-art .fig10-qText{fill:#112E52}
+.fig10-art .fig10-s-aStroke{stroke:#607B98}
+.fig10-art .fig10-s-firstStroke{stroke:#006A59}
+.fig10-art .fig10-s-go{stroke:#006553}
+.fig10-art .fig10-s-next{stroke:#365D87}
+.fig10-art .fig10-s-qStroke{stroke:#285C99}
+.fig10-art .fig10-start{fill:#006A59}
+}
+</style>
+  </defs>
+  <rect class="fig10-bg" width="1728" height="1128" fill="#FFFFFF"/>
+  <g id="fig10-row-1">
+    <g id="fig10-Q1">
+      <rect x="18" y="24" width="828" height="108" rx="16" class="fig10-first fig10-s-firstStroke" stroke-width="2.7" fill="#CEEFE6" stroke="#006A59"/>
+      <circle cx="65" cy="78" r="24" class="fig10-start" fill="#006A59" stroke="none"/>
+      <text class="fig10-digit" x="65" y="87" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">1</text>
+      <text class="fig10-firstText" x="111" y="70" font-size="27" font-weight="600" text-anchor="start" fill="#003E35" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Can the agent check its work</text>
+      <text class="fig10-firstText" x="111" y="104" font-size="27" font-weight="600" text-anchor="start" fill="#003E35" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">with something it doesn’t control?</text>
+    </g>
+    <g id="fig10-match-1">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 92 L 960 92" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 92) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="77" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">No</text>
+    </g>
+    <g id="fig10-A1">
+      <rect x="978" y="24" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="69" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Harness + Loop</text>
+      <text class="fig10-aText" x="1005" y="105" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Add sensors and an L1 verification loop.</text>
+    </g>
+    <g id="fig10-continue-1">
+      <path class="fig10-s-next" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 65 134 L 65 169" stroke="#365D87"/>
+      <path class="fig10-next" transform="translate(65 181) rotate(90)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#365D87" stroke="none"/>
+      <text class="fig10-next" x="90" y="167" font-size="23" font-weight="600" text-anchor="start" fill="#365D87" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Yes</text>
+    </g>
+  </g>
+  <g id="fig10-row-2">
+    <g id="fig10-Q2">
+      <rect x="18" y="186" width="828" height="108" rx="16" class="fig10-q fig10-s-qStroke" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99"/>
+      <circle cx="65" cy="240" r="24" class="fig10-bullet" fill="#285C99" stroke="none"/>
+      <text class="fig10-digit" x="65" y="249" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">2</text>
+      <text class="fig10-qText" x="111" y="249" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Does it finish tasks that fit in one session?</text>
+    </g>
+    <g id="fig10-match-2">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 254 L 960 254" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 254) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="239" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">No</text>
+    </g>
+    <g id="fig10-A2">
+      <rect x="978" y="186" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="231" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Harness</text>
+      <text class="fig10-aText" x="1005" y="267" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Improve the map, tools, and context.</text>
+    </g>
+    <g id="fig10-continue-2">
+      <path class="fig10-s-next" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 65 296 L 65 331" stroke="#365D87"/>
+      <path class="fig10-next" transform="translate(65 343) rotate(90)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#365D87" stroke="none"/>
+      <text class="fig10-next" x="90" y="329" font-size="23" font-weight="600" text-anchor="start" fill="#365D87" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Yes</text>
+    </g>
+  </g>
+  <g id="fig10-row-3">
+    <g id="fig10-Q3">
+      <rect x="18" y="348" width="828" height="108" rx="16" class="fig10-q fig10-s-qStroke" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99"/>
+      <circle cx="65" cy="402" r="24" class="fig10-bullet" fill="#285C99" stroke="none"/>
+      <text class="fig10-digit" x="65" y="411" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">3</text>
+      <text class="fig10-qText" x="111" y="411" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Does it lose the thread on long tasks?</text>
+    </g>
+    <g id="fig10-match-3">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 416 L 960 416" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 416) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="401" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Yes</text>
+    </g>
+    <g id="fig10-A3">
+      <rect x="978" y="348" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="393" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Harness + Loop</text>
+      <text class="fig10-aText" x="1005" y="429" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Store state outside the chat and add an L3 session loop.</text>
+    </g>
+    <g id="fig10-continue-3">
+      <path class="fig10-s-next" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 65 458 L 65 493" stroke="#365D87"/>
+      <path class="fig10-next" transform="translate(65 505) rotate(90)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#365D87" stroke="none"/>
+      <text class="fig10-next" x="90" y="491" font-size="23" font-weight="600" text-anchor="start" fill="#365D87" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">No</text>
+    </g>
+  </g>
+  <g id="fig10-row-4">
+    <g id="fig10-Q4">
+      <rect x="18" y="510" width="828" height="108" rx="16" class="fig10-q fig10-s-qStroke" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99"/>
+      <circle cx="65" cy="564" r="24" class="fig10-bullet" fill="#285C99" stroke="none"/>
+      <text class="fig10-digit" x="65" y="573" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">4</text>
+      <text class="fig10-qText" x="111" y="573" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Does quality require judgment a script can’t provide?</text>
+    </g>
+    <g id="fig10-match-4">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 578 L 960 578" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 578) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="563" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Yes</text>
+    </g>
+    <g id="fig10-A4">
+      <rect x="978" y="510" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="555" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Loop</text>
+      <text class="fig10-aText" x="1005" y="591" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Use an L2 judge with hard thresholds.</text>
+    </g>
+    <g id="fig10-continue-4">
+      <path class="fig10-s-next" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 65 620 L 65 655" stroke="#365D87"/>
+      <path class="fig10-next" transform="translate(65 667) rotate(90)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#365D87" stroke="none"/>
+      <text class="fig10-next" x="90" y="653" font-size="23" font-weight="600" text-anchor="start" fill="#365D87" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">No</text>
+    </g>
+  </g>
+  <g id="fig10-row-5">
+    <g id="fig10-Q5">
+      <rect x="18" y="672" width="828" height="108" rx="16" class="fig10-q fig10-s-qStroke" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99"/>
+      <circle cx="65" cy="726" r="24" class="fig10-bullet" fill="#285C99" stroke="none"/>
+      <text class="fig10-digit" x="65" y="735" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">5</text>
+      <text class="fig10-qText" x="111" y="735" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Does the task have distinct steps?</text>
+    </g>
+    <g id="fig10-match-5">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 740 L 960 740" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 740) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="725" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Yes</text>
+    </g>
+    <g id="fig10-A5">
+      <rect x="978" y="672" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="717" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Graph</text>
+      <text class="fig10-aText" x="1005" y="753" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Connect the steps with typed edges and gates.</text>
+    </g>
+    <g id="fig10-continue-5">
+      <path class="fig10-s-next" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 65 782 L 65 817" stroke="#365D87"/>
+      <path class="fig10-next" transform="translate(65 829) rotate(90)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#365D87" stroke="none"/>
+      <text class="fig10-next" x="90" y="815" font-size="23" font-weight="600" text-anchor="start" fill="#365D87" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">No</text>
+    </g>
+  </g>
+  <g id="fig10-row-6">
+    <g id="fig10-Q6">
+      <rect x="18" y="834" width="828" height="108" rx="16" class="fig10-q fig10-s-qStroke" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99"/>
+      <circle cx="65" cy="888" r="24" class="fig10-bullet" fill="#285C99" stroke="none"/>
+      <text class="fig10-digit" x="65" y="897" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">6</text>
+      <text class="fig10-qText" x="111" y="880" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Is running independent subtasks</text>
+      <text class="fig10-qText" x="111" y="914" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">in parallel worth 4–15× the tokens?</text>
+    </g>
+    <g id="fig10-match-6">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 902 L 960 902" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 902) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="887" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Yes</text>
+    </g>
+    <g id="fig10-A6">
+      <rect x="978" y="834" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="879" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Graph</text>
+      <text class="fig10-aText" x="1005" y="915" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Use fan-out or an orchestrator with workers.</text>
+    </g>
+    <g id="fig10-continue-6">
+      <path class="fig10-s-next" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 65 944 L 65 979" stroke="#365D87"/>
+      <path class="fig10-next" transform="translate(65 991) rotate(90)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#365D87" stroke="none"/>
+      <text class="fig10-next" x="90" y="977" font-size="23" font-weight="600" text-anchor="start" fill="#365D87" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">No</text>
+    </g>
+  </g>
+  <g id="fig10-row-7">
+    <g id="fig10-Q7">
+      <rect x="18" y="996" width="828" height="108" rx="16" class="fig10-q fig10-s-qStroke" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99"/>
+      <circle cx="65" cy="1050" r="24" class="fig10-bullet" fill="#285C99" stroke="none"/>
+      <text class="fig10-digit" x="65" y="1059" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:700 !important">7</text>
+      <text class="fig10-qText" x="111" y="1059" font-size="27" font-weight="600" text-anchor="start" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Does it fail the same way across runs?</text>
+    </g>
+    <g id="fig10-match-7">
+      <path class="fig10-s-go" fill="none" stroke-width="3.5" stroke-linecap="round" d="M 849 1064 L 960 1064" stroke="#006553"/>
+      <path class="fig10-go" transform="translate(972 1064) rotate(0)" d="M 0 0 L -16 -8 L -16 8 Z" fill="#006553" stroke="none"/>
+      <text class="fig10-go" x="912" y="1049" font-size="24" font-weight="700" text-anchor="middle" fill="#006553" stroke="none" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Yes</text>
+    </g>
+    <g id="fig10-A7">
+      <rect x="978" y="996" width="732" height="108" rx="16" class="fig10-a fig10-s-aStroke" stroke-width="2.7" stroke-dasharray="10 7" fill="#F6F9FD" stroke="#607B98"/>
+      <text class="fig10-layer" x="1005" y="1041" font-size="24" font-weight="700" text-anchor="start" fill="#234E84" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:700 !important">Loop + Harness</text>
+      <text class="fig10-aText" x="1005" y="1077" font-size="25" font-weight="400" text-anchor="start" fill="#162D48" stroke="none" style="text-anchor:start !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Use an L5 loop to improve the harness.</text>
+    </g>
+  </g>
+</svg>

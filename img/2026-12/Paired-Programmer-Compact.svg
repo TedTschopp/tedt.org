@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="660" viewBox="0 0 1584 660" role="img" aria-labelledby="ppquick-title" class="ppquick-art" aria-describedby="ppquick-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="ppquick-title">Paired Programmer — Compact support workflow</title>
+  <desc id="ppquick-desc">A support email starts triage and reproduction. Failed checks or review feedback send the change back to Fix. A person decides whether to merge after CI. After deployment and verification, send one reply.</desc>
+  <style type="text/css">
+.ppquick-art .ppquick-bg{fill:#FFFFFF}
+.ppquick-art .ppquick-s-bg{stroke:#FFFFFF}
+.ppquick-art .ppquick-panel{fill:#EFF5FF}
+.ppquick-art .ppquick-s-panel{stroke:#EFF5FF}
+.ppquick-art .ppquick-outline{fill:#7098C6}
+.ppquick-art .ppquick-s-outline{stroke:#7098C6}
+.ppquick-art .ppquick-headline{fill:#173E6C}
+.ppquick-art .ppquick-s-headline{stroke:#173E6C}
+.ppquick-art .ppquick-ink{fill:#325679}
+.ppquick-art .ppquick-s-ink{stroke:#325679}
+.ppquick-art .ppquick-loop{fill:#006959}
+.ppquick-art .ppquick-s-loop{stroke:#006959}
+.ppquick-art .ppquick-connector{fill:#416D9B}
+.ppquick-art .ppquick-s-connector{stroke:#416D9B}
+.ppquick-art .ppquick-Email{fill:#FFFFFF}
+.ppquick-art .ppquick-s-Email{stroke:#FFFFFF}
+.ppquick-art .ppquick-EmailEdge{fill:#285C99}
+.ppquick-art .ppquick-s-EmailEdge{stroke:#285C99}
+.ppquick-art .ppquick-EmailText{fill:#112E52}
+.ppquick-art .ppquick-s-EmailText{stroke:#112E52}
+.ppquick-art .ppquick-Verify{fill:#CEEFE6}
+.ppquick-art .ppquick-s-Verify{stroke:#CEEFE6}
+.ppquick-art .ppquick-VerifyEdge{fill:#006A59}
+.ppquick-art .ppquick-s-VerifyEdge{stroke:#006A59}
+.ppquick-art .ppquick-VerifyText{fill:#003E35}
+.ppquick-art .ppquick-s-VerifyText{stroke:#003E35}
+.ppquick-art .ppquick-Human{fill:#E3EAF2}
+.ppquick-art .ppquick-s-Human{stroke:#E3EAF2}
+.ppquick-art .ppquick-HumanEdge{fill:#536C88}
+.ppquick-art .ppquick-s-HumanEdge{stroke:#536C88}
+.ppquick-art .ppquick-HumanText{fill:#12263A}
+.ppquick-art .ppquick-s-HumanText{stroke:#12263A}
+@media (prefers-color-scheme: dark) {
+.ppquick-art .ppquick-bg{fill:#0D141F}
+.ppquick-art .ppquick-s-bg{stroke:#0D141F}
+.ppquick-art .ppquick-panel{fill:#102541}
+.ppquick-art .ppquick-s-panel{stroke:#102541}
+.ppquick-art .ppquick-outline{fill:#81B9FC}
+.ppquick-art .ppquick-s-outline{stroke:#81B9FC}
+.ppquick-art .ppquick-headline{fill:#E0EEFF}
+.ppquick-art .ppquick-s-headline{stroke:#E0EEFF}
+.ppquick-art .ppquick-ink{fill:#C3E2FF}
+.ppquick-art .ppquick-s-ink{stroke:#C3E2FF}
+.ppquick-art .ppquick-loop{fill:#7DE6C9}
+.ppquick-art .ppquick-s-loop{stroke:#7DE6C9}
+.ppquick-art .ppquick-connector{fill:#A9CDF3}
+.ppquick-art .ppquick-s-connector{stroke:#A9CDF3}
+.ppquick-art .ppquick-Email{fill:#183A61}
+.ppquick-art .ppquick-s-Email{stroke:#183A61}
+.ppquick-art .ppquick-EmailEdge{fill:#88C2FF}
+.ppquick-art .ppquick-s-EmailEdge{stroke:#88C2FF}
+.ppquick-art .ppquick-EmailText{fill:#FFFFFF}
+.ppquick-art .ppquick-s-EmailText{stroke:#FFFFFF}
+.ppquick-art .ppquick-Verify{fill:#114D44}
+.ppquick-art .ppquick-s-Verify{stroke:#114D44}
+.ppquick-art .ppquick-VerifyEdge{fill:#65E8CC}
+.ppquick-art .ppquick-s-VerifyEdge{stroke:#65E8CC}
+.ppquick-art .ppquick-VerifyText{fill:#F4FFFB}
+.ppquick-art .ppquick-s-VerifyText{stroke:#F4FFFB}
+.ppquick-art .ppquick-Human{fill:#202F42}
+.ppquick-art .ppquick-s-Human{stroke:#202F42}
+.ppquick-art .ppquick-HumanEdge{fill:#B6CAE1}
+.ppquick-art .ppquick-s-HumanEdge{stroke:#B6CAE1}
+.ppquick-art .ppquick-HumanText{fill:#FFFFFF}
+.ppquick-art .ppquick-s-HumanText{stroke:#FFFFFF}
+}
+@media print {
+.ppquick-art .ppquick-bg{fill:#FFFFFF}
+.ppquick-art .ppquick-s-bg{stroke:#FFFFFF}
+.ppquick-art .ppquick-panel{fill:#EFF5FF}
+.ppquick-art .ppquick-s-panel{stroke:#EFF5FF}
+.ppquick-art .ppquick-outline{fill:#7098C6}
+.ppquick-art .ppquick-s-outline{stroke:#7098C6}
+.ppquick-art .ppquick-headline{fill:#173E6C}
+.ppquick-art .ppquick-s-headline{stroke:#173E6C}
+.ppquick-art .ppquick-ink{fill:#325679}
+.ppquick-art .ppquick-s-ink{stroke:#325679}
+.ppquick-art .ppquick-loop{fill:#006959}
+.ppquick-art .ppquick-s-loop{stroke:#006959}
+.ppquick-art .ppquick-connector{fill:#416D9B}
+.ppquick-art .ppquick-s-connector{stroke:#416D9B}
+.ppquick-art .ppquick-Email{fill:#FFFFFF}
+.ppquick-art .ppquick-s-Email{stroke:#FFFFFF}
+.ppquick-art .ppquick-EmailEdge{fill:#285C99}
+.ppquick-art .ppquick-s-EmailEdge{stroke:#285C99}
+.ppquick-art .ppquick-EmailText{fill:#112E52}
+.ppquick-art .ppquick-s-EmailText{stroke:#112E52}
+.ppquick-art .ppquick-Verify{fill:#CEEFE6}
+.ppquick-art .ppquick-s-Verify{stroke:#CEEFE6}
+.ppquick-art .ppquick-VerifyEdge{fill:#006A59}
+.ppquick-art .ppquick-s-VerifyEdge{stroke:#006A59}
+.ppquick-art .ppquick-VerifyText{fill:#003E35}
+.ppquick-art .ppquick-s-VerifyText{stroke:#003E35}
+.ppquick-art .ppquick-Human{fill:#E3EAF2}
+.ppquick-art .ppquick-s-Human{stroke:#E3EAF2}
+.ppquick-art .ppquick-HumanEdge{fill:#536C88}
+.ppquick-art .ppquick-s-HumanEdge{stroke:#536C88}
+.ppquick-art .ppquick-HumanText{fill:#12263A}
+.ppquick-art .ppquick-s-HumanText{stroke:#12263A}
+}
+</style>
+  <rect class="ppquick-bg" width="1584" height="660" fill="#FFFFFF"/>
+  <g id="ppquick-phase-Intake">
+    <rect class="ppquick-panel ppquick-s-outline" x="20" y="18" width="364" height="624" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="ppquick-headline" x="202" y="78" font-size="33" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:33px !important;font-weight:700 !important">Intake</text>
+  </g>
+  <g id="ppquick-phase-Build">
+    <rect class="ppquick-panel ppquick-s-outline" x="460" y="18" width="664" height="624" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="ppquick-headline" x="792" y="78" font-size="33" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:33px !important;font-weight:700 !important">Build</text>
+  </g>
+  <g id="ppquick-phase-Delivery">
+    <rect class="ppquick-panel ppquick-s-outline" x="1200" y="18" width="364" height="624" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="ppquick-headline" x="1382" y="78" font-size="33" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:33px !important;font-weight:700 !important">Delivery</text>
+  </g>
+  <g id="ppquick-edge-Email-Triage">
+    <path class="ppquick-wire ppquick-s-ink" d="M 202 205 V 294" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="ppquick-ink" transform="translate(202 308) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="ppquick-edge-Triage-Reproduce">
+    <path class="ppquick-wire ppquick-s-ink" d="M 202 405 V 437 M 202 478 V 494" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <text class="ppquick-ink" x="202" y="466" font-size="24" font-weight="500" fill="#325679" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">Contract</text>
+    <path class="ppquick-ink" transform="translate(202 508) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="ppquick-edge-Fix-Verify">
+    <path class="ppquick-wire ppquick-s-ink" d="M 792 205 V 294" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="ppquick-ink" transform="translate(792 308) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="ppquick-edge-Verify-Review">
+    <path class="ppquick-wire ppquick-s-ink" d="M 792 405 V 494" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="ppquick-ink" transform="translate(792 508) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="ppquick-edge-Verify-Fix">
+    <path class="ppquick-wire ppquick-s-loop" d="M 655 358 H 577 Q 561 358 561 342 V 283" stroke-width="3" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="ppquick-wire ppquick-s-loop" d="M 561 233 V 174 Q 561 158 577 158 H 639" stroke-width="3" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="ppquick-loop" transform="translate(652 158) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#006959"/>
+    <text class="ppquick-loop" x="561" y="266" font-size="24" font-weight="600" fill="#006959" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">L1 · max 5</text>
+  </g>
+  <g id="ppquick-edge-Review-Fix">
+    <path class="ppquick-wire ppquick-s-loop" d="M 929 558 H 1007 Q 1023 558 1023 542 V 383" stroke-width="3" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="ppquick-wire ppquick-s-loop" d="M 1023 333 V 174 Q 1023 158 1007 158 H 945" stroke-width="3" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="ppquick-loop" transform="translate(932 158) rotate(180)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#006959"/>
+    <text class="ppquick-loop" x="1023" y="366" font-size="24" font-weight="600" fill="#006959" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">L2 · max 2</text>
+  </g>
+  <g id="ppquick-edge-PR-Human">
+    <path class="ppquick-wire ppquick-s-ink" d="M 1382 205 V 294" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="ppquick-ink" transform="translate(1382 308) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="ppquick-edge-Human-Reply">
+    <path class="ppquick-wire ppquick-s-ink" d="M 1382 405 V 437 M 1382 478 V 494" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <text class="ppquick-ink" x="1382" y="466" font-size="24" font-weight="500" fill="#325679" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">After release checks</text>
+    <path class="ppquick-ink" transform="translate(1382 508) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="ppquick-edge-Intake-Build">
+    <path class="ppquick-wire ppquick-s-connector" d="M 386 358 H 441" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#416D9B"/>
+    <path class="ppquick-connector" transform="translate(455 358) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#416D9B"/>
+  </g>
+  <g id="ppquick-edge-Build-Delivery">
+    <path class="ppquick-wire ppquick-s-connector" d="M 1126 358 H 1181" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#416D9B"/>
+    <path class="ppquick-connector" transform="translate(1195 358) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#416D9B"/>
+  </g>
+  <g id="ppquick-node-Email">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="67" y="113" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="202" y="168" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Support email</text>
+  </g>
+  <g id="ppquick-node-Triage">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="67" y="313" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="202" y="368" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Triage</text>
+  </g>
+  <g id="ppquick-node-Reproduce">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="67" y="513" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="202" y="568" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Reproduce</text>
+  </g>
+  <g id="ppquick-node-Fix">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="657" y="113" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="792" y="168" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Fix</text>
+  </g>
+  <g id="ppquick-node-Verify">
+    <rect class="ppquick-Verify ppquick-s-VerifyEdge" x="657" y="313" width="270" height="90" rx="13" stroke-width="3.5" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="ppquick-VerifyText" x="792" y="368" font-size="28" font-weight="600" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Verify</text>
+  </g>
+  <g id="ppquick-node-Review">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="657" y="513" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="792" y="568" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Review</text>
+  </g>
+  <g id="ppquick-node-PR">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="1247" y="113" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="1382" y="168" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">PR + CI</text>
+  </g>
+  <g id="ppquick-node-Human">
+    <rect class="ppquick-Human ppquick-s-HumanEdge" x="1247" y="313" width="270" height="90" rx="13" stroke-width="2.5" stroke-dasharray="11 8" fill="#E3EAF2" stroke="#536C88"/>
+    <text class="ppquick-HumanText" x="1382" y="368" font-size="28" font-weight="600" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Human decision</text>
+  </g>
+  <g id="ppquick-node-Reply">
+    <rect class="ppquick-Email ppquick-s-EmailEdge" x="1247" y="513" width="270" height="90" rx="13" stroke-width="2.5" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="ppquick-EmailText" x="1382" y="568" font-size="28" font-weight="600" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Reply once</text>
+  </g>
+</svg>

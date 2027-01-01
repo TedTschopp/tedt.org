@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1728" height="1128" viewBox="0 0 1728 1128" role="img" aria-labelledby="fig12-title" aria-describedby="fig12-desc" xml:lang="en" class="fig12-failure-map" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+<title id="fig12-title">Failure map</title>
+<desc id="fig12-desc">Which test passed? In the same Safari tab, a customer opens invoice 1041, clicks Next to reach 1042 and clicks Export. The screen shows invoice 1042 for $79.50. The file contains invoice 1042 for $48.00. The ticket says “Fixed.”
+Read down each column. The circles with a second outline mark three possible explanations for this result.
+Harness. 01. Wrong files. 02. Tool flood. 03. Lost decision. 04. Blind sensor. 05. Stale rule. 06. Shared machine leak.
+Loop. 07. Premature done. 08. Spinning. 09. Oscillation. 10. Reward hacking. 11. Generous judge. 12. Runaway budget.
+Graph. 13. False dependency. 14. Duplicate side effect. 15. Wrong route. 16. Overlapping workers.
+04 · The test skipped Next.
+07 · The test failed. The ticket said “Fixed.”
+10 · The test stopped checking the total.
+The worked example in Part 8 identifies 10, Reward hacking. The test checked the invoice number but no longer checked the total.</desc>
+<defs><style type="text/css">
+.fig12-failure-map .fig12-paper{fill:#FFFFFF}
+.fig12-failure-map .fig12-case{fill:#F6F9FD}
+.fig12-failure-map .fig12-case-line{stroke:#607B98}
+.fig12-failure-map .fig12-case-ink{fill:#162D48}
+.fig12-failure-map .fig12-panel{fill:#EFF5FF}
+.fig12-failure-map .fig12-line{stroke:#285C99}
+.fig12-failure-map .fig12-ink{fill:#112E52}
+.fig12-failure-map .fig12-bullet{fill:#285C99}
+.fig12-failure-map .fig12-digit{fill:#FFFFFF}
+.fig12-failure-map .fig12-mint{fill:#CEEFE6}
+.fig12-failure-map .fig12-mint-line{stroke:#006A59}
+.fig12-failure-map .fig12-mint-ink{fill:#003E35}
+.fig12-failure-map .fig12-mint-bullet{fill:#006A59}
+.fig12-failure-map .fig12-mint-digit{fill:#FFFFFF}
+@media (prefers-color-scheme: dark){
+.fig12-failure-map .fig12-paper{fill:#0D141F}
+.fig12-failure-map .fig12-case{fill:#202F42}
+.fig12-failure-map .fig12-case-line{stroke:#B6CAE1}
+.fig12-failure-map .fig12-case-ink{fill:#F8FBFF}
+.fig12-failure-map .fig12-panel{fill:#183A61}
+.fig12-failure-map .fig12-line{stroke:#88C2FF}
+.fig12-failure-map .fig12-ink{fill:#FFFFFF}
+.fig12-failure-map .fig12-bullet{fill:#B1D8FF}
+.fig12-failure-map .fig12-digit{fill:#102541}
+.fig12-failure-map .fig12-mint{fill:#114D44}
+.fig12-failure-map .fig12-mint-line{stroke:#65E8CC}
+.fig12-failure-map .fig12-mint-ink{fill:#F4FFFB}
+.fig12-failure-map .fig12-mint-bullet{fill:#65E8CC}
+.fig12-failure-map .fig12-mint-digit{fill:#003E35}
+}
+@media print{
+.fig12-failure-map .fig12-paper{fill:#FFFFFF !important}
+.fig12-failure-map .fig12-case{fill:#F6F9FD !important}
+.fig12-failure-map .fig12-case-line{stroke:#607B98 !important}
+.fig12-failure-map .fig12-case-ink{fill:#162D48 !important}
+.fig12-failure-map .fig12-panel{fill:#EFF5FF !important}
+.fig12-failure-map .fig12-line{stroke:#285C99 !important}
+.fig12-failure-map .fig12-ink{fill:#112E52 !important}
+.fig12-failure-map .fig12-bullet{fill:#285C99 !important}
+.fig12-failure-map .fig12-digit{fill:#FFFFFF !important}
+.fig12-failure-map .fig12-mint{fill:#CEEFE6 !important}
+.fig12-failure-map .fig12-mint-line{stroke:#006A59 !important}
+.fig12-failure-map .fig12-mint-ink{fill:#003E35 !important}
+.fig12-failure-map .fig12-mint-bullet{fill:#006A59 !important}
+.fig12-failure-map .fig12-mint-digit{fill:#FFFFFF !important}
+}
+</style></defs>
+<rect width="1728" height="1128" class="fig12-paper" fill="#FFFFFF" stroke="none"/>
+<g id="fig12-safari-example">
+<rect x="18" y="18" width="1692" height="148" rx="16" class="fig12-case fig12-case-line" fill="#F6F9FD" stroke="#607B98" stroke-width="2.5"/>
+<text id="fig12-question" x="59" y="79" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:44px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Which test passed?</text>
+<text id="fig12-safari-steps" x="59" y="133" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="400" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Safari · 1041 → Next → 1042 → Export</text>
+<path d="M 789 47 V 137" class="fig12-case-line" fill="none" stroke="#607B98" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.52"/>
+<path d="M 1249 47 V 137" class="fig12-case-line" fill="none" stroke="#607B98" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.52"/>
+<g id="fig12-screen">
+<text id="fig12-screen-label" x="1019" y="73" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">On screen</text>
+<text id="fig12-screen-value" x="1019" y="132" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:44px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">1042 · $79.50</text>
+</g>
+<g id="fig12-file">
+<text id="fig12-file-label" x="1479" y="73" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">In the file</text>
+<text id="fig12-file-value" x="1479" y="132" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:44px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">1042 · $48.00</text>
+</g>
+</g>
+<g id="fig12-harness">
+<text id="fig12-harness-heading" x="288" y="220" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:42px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Harness</text>
+<g id="fig12-failure-01">
+<rect x="18" y="246" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="77" cy="292" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-01-number" x="77" y="303.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">01</text>
+<text id="fig12-failure-01-name" x="134" y="305" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Wrong files</text>
+</g>
+<g id="fig12-failure-02">
+<rect x="18" y="350" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="77" cy="396" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-02-number" x="77" y="407.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">02</text>
+<text id="fig12-failure-02-name" x="134" y="409" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Tool flood</text>
+</g>
+<g id="fig12-failure-03">
+<rect x="18" y="454" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="77" cy="500" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-03-number" x="77" y="511.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">03</text>
+<text id="fig12-failure-03-name" x="134" y="513" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Lost decision</text>
+</g>
+<g id="fig12-failure-04">
+<rect x="18" y="558" width="540" height="92" rx="16" class="fig12-mint fig12-mint-line" fill="#CEEFE6" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="77" cy="604" r="36.5" class="fig12-mint-line" fill="none" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="77" cy="604" r="29" class="fig12-mint-bullet" fill="#006A59" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-04-number" x="77" y="615.5" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">04</text>
+<text id="fig12-failure-04-name" x="134" y="617" class="fig12-mint-ink" fill="#003E35" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Blind sensor</text>
+</g>
+<g id="fig12-failure-05">
+<rect x="18" y="662" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="77" cy="708" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-05-number" x="77" y="719.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">05</text>
+<text id="fig12-failure-05-name" x="134" y="721" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Stale rule</text>
+</g>
+<g id="fig12-failure-06">
+<rect x="18" y="766" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="77" cy="812" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-06-number" x="77" y="823.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">06</text>
+<text id="fig12-failure-06-name" x="134" y="825" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Shared machine leak</text>
+</g>
+</g>
+<g id="fig12-loop">
+<text id="fig12-loop-heading" x="864" y="220" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:42px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Loop</text>
+<g id="fig12-failure-07">
+<rect x="594" y="246" width="540" height="92" rx="16" class="fig12-mint fig12-mint-line" fill="#CEEFE6" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="653" cy="292" r="36.5" class="fig12-mint-line" fill="none" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="653" cy="292" r="29" class="fig12-mint-bullet" fill="#006A59" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-07-number" x="653" y="303.5" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">07</text>
+<text id="fig12-failure-07-name" x="710" y="305" class="fig12-mint-ink" fill="#003E35" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Premature done</text>
+</g>
+<g id="fig12-failure-08">
+<rect x="594" y="350" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="653" cy="396" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-08-number" x="653" y="407.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">08</text>
+<text id="fig12-failure-08-name" x="710" y="409" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Spinning</text>
+</g>
+<g id="fig12-failure-09">
+<rect x="594" y="454" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="653" cy="500" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-09-number" x="653" y="511.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">09</text>
+<text id="fig12-failure-09-name" x="710" y="513" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Oscillation</text>
+</g>
+<g id="fig12-failure-10">
+<rect x="594" y="558" width="540" height="92" rx="16" class="fig12-mint fig12-mint-line" fill="#CEEFE6" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="653" cy="604" r="36.5" class="fig12-mint-line" fill="none" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="653" cy="604" r="29" class="fig12-mint-bullet" fill="#006A59" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-10-number" x="653" y="615.5" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">10</text>
+<text id="fig12-failure-10-name" x="710" y="617" class="fig12-mint-ink" fill="#003E35" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Reward hacking</text>
+</g>
+<g id="fig12-failure-11">
+<rect x="594" y="662" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="653" cy="708" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-11-number" x="653" y="719.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">11</text>
+<text id="fig12-failure-11-name" x="710" y="721" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Generous judge</text>
+</g>
+<g id="fig12-failure-12">
+<rect x="594" y="766" width="540" height="92" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="653" cy="812" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-12-number" x="653" y="823.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">12</text>
+<text id="fig12-failure-12-name" x="710" y="825" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Runaway budget</text>
+</g>
+</g>
+<g id="fig12-graph">
+<text id="fig12-graph-heading" x="1440" y="220" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:42px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Graph</text>
+<g id="fig12-failure-13">
+<rect x="1170" y="246" width="540" height="144" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="1229" cy="318" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-13-number" x="1229" y="329.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">13</text>
+<text id="fig12-failure-13-name" x="1286" y="331" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">False dependency</text>
+</g>
+<g id="fig12-failure-14">
+<rect x="1170" y="402" width="540" height="144" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="1229" cy="474" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-14-number" x="1229" y="485.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">14</text>
+<text id="fig12-failure-14-name" x="1286" y="487" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Duplicate side effect</text>
+</g>
+<g id="fig12-failure-15">
+<rect x="1170" y="558" width="540" height="144" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="1229" cy="630" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-15-number" x="1229" y="641.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">15</text>
+<text id="fig12-failure-15-name" x="1286" y="643" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Wrong route</text>
+</g>
+<g id="fig12-failure-16">
+<rect x="1170" y="714" width="540" height="144" rx="16" class="fig12-panel fig12-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="1229" cy="786" r="29" class="fig12-bullet" fill="#285C99" stroke="none" stroke-width="0"/>
+<text id="fig12-failure-16-number" x="1229" y="797.5" class="fig12-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">16</text>
+<text id="fig12-failure-16-name" x="1286" y="799" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Overlapping workers</text>
+</g>
+</g>
+<g id="fig12-alternative-explanations">
+<path d="M 20 913 H 570 M 1158 913 H 1708" class="fig12-case-line" fill="none" stroke="#607B98" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.52"/>
+<text id="fig12-explanations-heading" x="864" y="925" class="fig12-ink" fill="#112E52" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:38px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Three possible explanations</text>
+<g id="fig12-cause-04">
+<rect x="18" y="967" width="540" height="143" rx="16" class="fig12-case fig12-case-line" fill="#F6F9FD" stroke="#607B98" stroke-width="2.5" stroke-dasharray="10 9"/>
+<circle cx="77" cy="1039" r="36.5" class="fig12-mint-line" fill="none" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="77" cy="1039" r="29" class="fig12-mint-bullet" fill="#006A59" stroke="none" stroke-width="0"/>
+<text id="fig12-cause-04-number" x="77" y="1050.5" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">04</text>
+<text id="fig12-cause-04-line-1" x="134" y="1053" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">The test skipped <tspan font-weight="700" style="font-weight:700">Next</tspan>.</text>
+</g>
+<g id="fig12-cause-07">
+<rect x="594" y="967" width="540" height="143" rx="16" class="fig12-case fig12-case-line" fill="#F6F9FD" stroke="#607B98" stroke-width="2.5" stroke-dasharray="10 9"/>
+<circle cx="653" cy="1039" r="36.5" class="fig12-mint-line" fill="none" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="653" cy="1039" r="29" class="fig12-mint-bullet" fill="#006A59" stroke="none" stroke-width="0"/>
+<text id="fig12-cause-07-number" x="653" y="1050.5" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">07</text>
+<text id="fig12-cause-07-line-1" x="710" y="1031.5" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">The test failed.</text>
+<text id="fig12-cause-07-line-2" x="710" y="1074.5" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">The ticket said “Fixed.”</text>
+</g>
+<g id="fig12-cause-10">
+<rect x="1170" y="967" width="540" height="143" rx="16" class="fig12-case fig12-mint-line" fill="#F6F9FD" stroke="#006A59" stroke-width="3.5"/>
+<rect x="1298" y="945" width="284" height="42" rx="21" class="fig12-mint-bullet" fill="#006A59" stroke="none"/>
+<text id="fig12-finding" x="1440" y="977" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Part 8’s finding</text>
+<circle cx="1229" cy="1039" r="36.5" class="fig12-mint-line" fill="none" stroke="#006A59" stroke-width="4.5"/>
+<circle cx="1229" cy="1039" r="29" class="fig12-mint-bullet" fill="#006A59" stroke="none" stroke-width="0"/>
+<text id="fig12-cause-10-number" x="1229" y="1050.5" class="fig12-mint-digit" fill="#FFFFFF" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:32px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">10</text>
+<text id="fig12-cause-10-line-1" x="1286" y="1031.5" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">The test stopped</text>
+<text id="fig12-cause-10-line-2" x="1286" y="1074.5" class="fig12-case-ink" fill="#162D48" stroke="none" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">checking the total.</text>
+</g>
+</g>
+</svg>

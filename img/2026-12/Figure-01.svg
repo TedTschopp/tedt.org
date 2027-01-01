@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="848" viewBox="0 0 1660 848" role="img" class="fig01-art" aria-labelledby="fig01-title" aria-describedby="fig01-desc" xml:lang="en" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+  <title id="fig01-title">Field guide — Harness, Loop and Graph</title>
+  <desc id="fig01-desc">The harness provides tools, permissions, context, state, hooks, sensors and traces. Inside the harness, the graph orders triage, reproduction, the loop, review and shipping. The loop acts and checks until the checks pass or progress stalls. This example shows attempt three of five.</desc>
+  <defs>
+    <style type="text/css">
+.fig01-art .fig01-fill-page{fill:#FFFFFF}
+.fig01-art .fig01-fill-ink{fill:#112E52}
+.fig01-art .fig01-fill-label{fill:#234E84}
+.fig01-art .fig01-fill-frame{fill:#F6F9FD}
+.fig01-art .fig01-stroke-secondary{stroke:#526780}
+.fig01-art .fig01-fill-box{fill:#FFFFFF}
+.fig01-art .fig01-fill-blue{fill:#EFF5FF}
+.fig01-art .fig01-stroke-edge{stroke:#285C99}
+.fig01-art .fig01-stroke-wire{stroke:#365D87}
+.fig01-art .fig01-fill-wire{fill:#365D87}
+.fig01-art .fig01-fill-mint{fill:#CEEFE6}
+.fig01-art .fig01-stroke-green{stroke:#006A59}
+.fig01-art .fig01-fill-forest{fill:#003E35}
+.fig01-art .fig01-fill-green{fill:#006A59}
+.fig01-art .fig01-fill-soft{fill:#F4FFFC}
+@media (prefers-color-scheme: dark) {
+.fig01-art .fig01-fill-page{fill:#0D141F}
+.fig01-art .fig01-fill-ink{fill:#FFFFFF}
+.fig01-art .fig01-fill-label{fill:#B9D9FF}
+.fig01-art .fig01-fill-frame{fill:#151F2D}
+.fig01-art .fig01-stroke-secondary{stroke:#B6CAE1}
+.fig01-art .fig01-fill-box{fill:#183A61}
+.fig01-art .fig01-fill-blue{fill:#112640}
+.fig01-art .fig01-stroke-edge{stroke:#88C2FF}
+.fig01-art .fig01-stroke-wire{stroke:#C3E2FF}
+.fig01-art .fig01-fill-wire{fill:#C3E2FF}
+.fig01-art .fig01-fill-mint{fill:#114D44}
+.fig01-art .fig01-stroke-green{stroke:#65E8CC}
+.fig01-art .fig01-fill-forest{fill:#F4FFFB}
+.fig01-art .fig01-fill-green{fill:#65E8CC}
+.fig01-art .fig01-fill-soft{fill:#103832}
+}
+@media print {
+.fig01-art .fig01-fill-page{fill:#FFFFFF}
+.fig01-art .fig01-fill-ink{fill:#112E52}
+.fig01-art .fig01-fill-label{fill:#234E84}
+.fig01-art .fig01-fill-frame{fill:#F6F9FD}
+.fig01-art .fig01-stroke-secondary{stroke:#526780}
+.fig01-art .fig01-fill-box{fill:#FFFFFF}
+.fig01-art .fig01-fill-blue{fill:#EFF5FF}
+.fig01-art .fig01-stroke-edge{stroke:#285C99}
+.fig01-art .fig01-stroke-wire{stroke:#365D87}
+.fig01-art .fig01-fill-wire{fill:#365D87}
+.fig01-art .fig01-fill-mint{fill:#CEEFE6}
+.fig01-art .fig01-stroke-green{stroke:#006A59}
+.fig01-art .fig01-fill-forest{fill:#003E35}
+.fig01-art .fig01-fill-green{fill:#006A59}
+.fig01-art .fig01-fill-soft{fill:#F4FFFC}
+}
+</style>
+  </defs>
+  <rect x="0" y="0" width="1660" height="848" rx="0" fill="#FFFFFF" stroke="none" class="fig01-fill-page"/>
+  <g id="fig01-heading">
+    <text x="830" y="84" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="70" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:-1.6px !important;text-transform:none !important;font-size:70px !important;font-weight:700 !important">Harness, Loop and Graph</text>
+    <text x="830" y="143" fill="#234E84" stroke="none" class="fig01-fill-label" text-anchor="middle" font-size="34" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:34px !important;font-weight:500 !important">The three layers every AI agent runs on</text>
+  </g>
+  <g id="fig01-harness">
+    <rect x="20" y="190" width="1620" height="636" rx="28" stroke-width="3" fill="#F6F9FD" stroke="#526780" class="fig01-fill-frame fig01-stroke-secondary"/>
+    <text x="830" y="248" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.2px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">HARNESS · THE SPACE</text>
+    <rect x="103.5" y="282" width="163" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="185.0" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Tools</text>
+    <rect x="291.5" y="282" width="262" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="422.5" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Permissions</text>
+    <rect x="578.5" y="282" width="193" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="675.0" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Context</text>
+    <rect x="796.5" y="282" width="158" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="875.5" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">State</text>
+    <rect x="979.5" y="282" width="160" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="1059.5" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Hooks</text>
+    <rect x="1164.5" y="282" width="202" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="1265.5" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Sensors</text>
+    <rect x="1391.5" y="282" width="165" height="70" rx="35" stroke-width="2.5" fill="#FFFFFF" stroke="#526780" class="fig01-fill-box fig01-stroke-secondary"/>
+    <text x="1474.0" y="327" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Traces</text>
+    <g id="fig01-graph">
+      <rect x="53" y="392" width="1554" height="400" rx="23" stroke-width="3" fill="#EFF5FF" stroke="#285C99" class="fig01-fill-blue fig01-stroke-edge"/>
+      <text x="830" y="451" fill="#234E84" stroke="none" class="fig01-fill-label" text-anchor="middle" font-size="31" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.1px !important;text-transform:none !important;font-size:31px !important;font-weight:700 !important">GRAPH · THE STRUCTURE</text>
+      <path d="M319 589 L357 589" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="fig01-stroke-wire"/>
+      <path d="M372 589 L355 598.35 L355 579.65 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="fig01-fill-wire"/>
+      <path d="M600 589 L633 589" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="fig01-stroke-wire"/>
+      <path d="M648 589 L631 598.35 L631 579.65 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="fig01-fill-wire"/>
+      <path d="M1011 589 L1044 589" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="fig01-stroke-wire"/>
+      <path d="M1059 589 L1042 598.35 L1042 579.65 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="fig01-fill-wire"/>
+      <path d="M1287 589 L1325 589" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="fig01-stroke-wire"/>
+      <path d="M1340 589 L1323 598.35 L1323 579.65 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="fig01-fill-wire"/>
+      <g id="fig01-triage">
+        <rect x="91" y="513" width="225" height="152" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="fig01-fill-box fig01-stroke-edge"/>
+        <text x="203.5" y="562" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="34" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:34px !important;font-weight:700 !important">Triage</text>
+        <text x="203.5" y="608" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Write the</text>
+        <text x="203.5" y="641" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">contract</text>
+      </g>
+      <g id="fig01-reproduce">
+        <rect x="376" y="513" width="221" height="152" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="fig01-fill-box fig01-stroke-edge"/>
+        <text x="486.5" y="562" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="33" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:33px !important;font-weight:700 !important">Reproduce</text>
+        <text x="486.5" y="607" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Get a</text>
+        <text x="486.5" y="641" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">failing test</text>
+      </g>
+      <g id="fig01-loop">
+        <rect x="652" y="484" width="356" height="210" rx="21" stroke-width="3.5" fill="#CEEFE6" stroke="#006A59" class="fig01-fill-mint fig01-stroke-green"/>
+        <text x="830" y="538" fill="#003E35" stroke="none" class="fig01-fill-forest" text-anchor="middle" font-size="36" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:36px !important;font-weight:700 !important">Loop · The time</text>
+        <text x="830" y="584" fill="#003E35" stroke="none" class="fig01-fill-forest" text-anchor="middle" font-size="28" font-weight="550" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:550 !important">Act · Check · Repeat</text>
+        <rect x="700" y="611" width="45" height="13" rx="6" stroke-width="2.4" fill="#006A59" stroke="#006A59" class="fig01-fill-green fig01-stroke-green"/>
+        <rect x="754" y="611" width="45" height="13" rx="6" stroke-width="2.4" fill="#006A59" stroke="#006A59" class="fig01-fill-green fig01-stroke-green"/>
+        <rect x="808" y="611" width="45" height="13" rx="6" stroke-width="2.4" fill="#006A59" stroke="#006A59" class="fig01-fill-green fig01-stroke-green"/>
+        <rect x="862" y="611" width="45" height="13" rx="6" stroke-width="2.4" fill="#F4FFFC" stroke="#006A59" class="fig01-fill-soft fig01-stroke-green"/>
+        <rect x="916" y="611" width="45" height="13" rx="6" stroke-width="2.4" fill="#F4FFFC" stroke="#006A59" class="fig01-fill-soft fig01-stroke-green"/>
+        <text x="830" y="666" fill="#003E35" stroke="none" class="fig01-fill-forest" text-anchor="middle" font-size="26" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">Attempt 3 of 5</text>
+        <path d="M976 697 V742 H963" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8" fill="none" stroke="#006A59" class="fig01-stroke-green"/>
+        <path d="M697 742 L684 742 L684 710" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8" fill="none" stroke="#006A59" class="fig01-stroke-green"/>
+        <path d="M684 697 L692.25 712 L675.75 712 Z" stroke-linecap="round" stroke-linejoin="round" fill="#006A59" stroke="none" class="fig01-fill-green"/>
+        <text x="830" y="751" fill="#006A59" stroke="none" class="fig01-fill-green" text-anchor="middle" font-size="24" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Until green or stalled</text>
+      </g>
+      <g id="fig01-review">
+        <rect x="1063" y="513" width="221" height="152" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="fig01-fill-box fig01-stroke-edge"/>
+        <text x="1173.5" y="562" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="34" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:34px !important;font-weight:700 !important">Review</text>
+        <text x="1173.5" y="608" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Ask one</text>
+        <text x="1173.5" y="641" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">question</text>
+      </g>
+      <g id="fig01-ship">
+        <rect x="1344" y="513" width="225" height="152" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="fig01-fill-box fig01-stroke-edge"/>
+        <text x="1456.5" y="562" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="34" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:34px !important;font-weight:700 !important">Ship</text>
+        <text x="1456.5" y="608" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">Get human</text>
+        <text x="1456.5" y="641" fill="#112E52" stroke="none" class="fig01-fill-ink" text-anchor="middle" font-size="27" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:500 !important">approval</text>
+      </g>
+    </g>
+  </g>
+</svg>

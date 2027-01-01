@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1442" viewBox="0 0 1200 1442" role="img" aria-labelledby="fig05-title" class="fig05-art" aria-describedby="fig05-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig05-title">The loop ladder — L0 to L5</title>
+  <desc id="fig05-desc">Read upward from L0 at the bottom to L5 at the top. Each rung shows the loop, what it adds, its steps, and its time scale. Each level wraps the one below. Climb only when it is solid. L0 Agent loop (seconds). The tool returns its result to the model. Model → Tool → Result → Model. L1 Verify (minutes). A check the model can’t edit. Act → Check → Fix. L2 Evaluator (minutes to hours). A separate judge. Builder → Separate judge → Fix. L3 Session (hours to days). A fresh start, same goal. Fresh session → Same goal → Resume. L4 Triggered (days to weeks). An event or a timer starts a run. Timer or event → Run → Report. L5 Improvement (weeks to months). A change to the harness itself. Runs → Traces → Change the harness.</desc>
+  <style type="text/css">
+.fig05-art .fig05-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig05-art .fig05-frameText{fill:#12263A}
+.fig05-art .fig05-baseBox{fill:#E3EAF2;stroke:#526780}
+.fig05-art .fig05-baseText{fill:#12263A}
+.fig05-art .fig05-groundBox{fill:#F8FAFC;stroke:#526780}
+.fig05-art .fig05-groundText{fill:#12263A}
+.fig05-art .fig05-groundStepBox{fill:#F8FAFC;stroke:#526780}
+.fig05-art .fig05-groundStepText{fill:#12263A}
+.fig05-art .fig05-rungBox{fill:#EFF5FF;stroke:#285C99}
+.fig05-art .fig05-rungText{fill:#112E52}
+.fig05-art .fig05-badgeBox{fill:#FFFFFF;stroke:#285C99}
+.fig05-art .fig05-badgeText{fill:#112E52}
+.fig05-art .fig05-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig05-art .fig05-stepText{fill:#112E52}
+.fig05-art .fig05-timeBox{fill:#FFFFFF;stroke:#526780}
+.fig05-art .fig05-timeText{fill:#12263A}
+.fig05-art .fig05-topBox{fill:#CEEFE6;stroke:#006A59}
+.fig05-art .fig05-topText{fill:#003E35}
+.fig05-art .fig05-peakBox{fill:#F4FFFC;stroke:#006A59}
+.fig05-art .fig05-peakText{fill:#003E35}
+.fig05-art .fig05-peakStepBox{fill:#F4FFFC;stroke:#006A59}
+.fig05-art .fig05-peakStepText{fill:#003E35}
+.fig05-art .fig05-canvas{fill:#F8FAFC}
+.fig05-art .fig05-rail{stroke:#6686A6}
+.fig05-art .fig05-point{fill:#6686A6}
+.fig05-art .fig05-wire{stroke:#365C80}
+.fig05-art .fig05-tip{fill:#365C80}
+@media (prefers-color-scheme: dark) {
+.fig05-art .fig05-frameBox{fill:#141E2B;stroke:#92A8C0}
+.fig05-art .fig05-frameText{fill:#F1F6FF}
+.fig05-art .fig05-baseBox{fill:#202F42;stroke:#96B0CA}
+.fig05-art .fig05-baseText{fill:#F8FBFF}
+.fig05-art .fig05-groundBox{fill:#2C415A;stroke:#A9BFD8}
+.fig05-art .fig05-groundText{fill:#FFFFFF}
+.fig05-art .fig05-groundStepBox{fill:#2C415A;stroke:#A9BFD8}
+.fig05-art .fig05-groundStepText{fill:#FFFFFF}
+.fig05-art .fig05-rungBox{fill:#102541;stroke:#81B9FC}
+.fig05-art .fig05-rungText{fill:#C7E2FF}
+.fig05-art .fig05-badgeBox{fill:#183A61;stroke:#88C2FF}
+.fig05-art .fig05-badgeText{fill:#FFFFFF}
+.fig05-art .fig05-stepBox{fill:#183A61;stroke:#88C2FF}
+.fig05-art .fig05-stepText{fill:#FFFFFF}
+.fig05-art .fig05-timeBox{fill:#202F42;stroke:#96B0CA}
+.fig05-art .fig05-timeText{fill:#F8FBFF}
+.fig05-art .fig05-topBox{fill:#0C332F;stroke:#54D8BA}
+.fig05-art .fig05-topText{fill:#AFFFEA}
+.fig05-art .fig05-peakBox{fill:#114D44;stroke:#65E8CC}
+.fig05-art .fig05-peakText{fill:#F4FFFB}
+.fig05-art .fig05-peakStepBox{fill:#114D44;stroke:#65E8CC}
+.fig05-art .fig05-peakStepText{fill:#F4FFFB}
+.fig05-art .fig05-canvas{fill:#0D141F}
+.fig05-art .fig05-rail{stroke:#96B0CA}
+.fig05-art .fig05-point{fill:#96B0CA}
+.fig05-art .fig05-wire{stroke:#C3E2FF}
+.fig05-art .fig05-tip{fill:#C3E2FF}
+}
+@media print {
+.fig05-art .fig05-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig05-art .fig05-frameText{fill:#12263A}
+.fig05-art .fig05-baseBox{fill:#E3EAF2;stroke:#526780}
+.fig05-art .fig05-baseText{fill:#12263A}
+.fig05-art .fig05-groundBox{fill:#F8FAFC;stroke:#526780}
+.fig05-art .fig05-groundText{fill:#12263A}
+.fig05-art .fig05-groundStepBox{fill:#F8FAFC;stroke:#526780}
+.fig05-art .fig05-groundStepText{fill:#12263A}
+.fig05-art .fig05-rungBox{fill:#EFF5FF;stroke:#285C99}
+.fig05-art .fig05-rungText{fill:#112E52}
+.fig05-art .fig05-badgeBox{fill:#FFFFFF;stroke:#285C99}
+.fig05-art .fig05-badgeText{fill:#112E52}
+.fig05-art .fig05-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig05-art .fig05-stepText{fill:#112E52}
+.fig05-art .fig05-timeBox{fill:#FFFFFF;stroke:#526780}
+.fig05-art .fig05-timeText{fill:#12263A}
+.fig05-art .fig05-topBox{fill:#CEEFE6;stroke:#006A59}
+.fig05-art .fig05-topText{fill:#003E35}
+.fig05-art .fig05-peakBox{fill:#F4FFFC;stroke:#006A59}
+.fig05-art .fig05-peakText{fill:#003E35}
+.fig05-art .fig05-peakStepBox{fill:#F4FFFC;stroke:#006A59}
+.fig05-art .fig05-peakStepText{fill:#003E35}
+.fig05-art .fig05-canvas{fill:#F8FAFC}
+.fig05-art .fig05-rail{stroke:#6686A6}
+.fig05-art .fig05-point{fill:#6686A6}
+.fig05-art .fig05-wire{stroke:#365C80}
+.fig05-art .fig05-tip{fill:#365C80}
+}
+</style>
+  <rect class="fig05-canvas" width="1200" height="1442" fill="#F8FAFC"/>
+  <rect class="fig05-frameBox" x="12" y="12" width="1176" height="1418" rx="24" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+  <text class="fig05-frameText" x="600" y="68" font-size="32" font-weight="700" letter-spacing="2.9" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.9px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">THE LOOP LADDER</text>
+  <text class="fig05-frameText" x="600" y="106" font-size="22" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">Each level wraps the one below. Climb only when it is solid.</text>
+  <path class="fig05-rail" d="M 113 345 V 311" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 113 295 l -12 20 h 24 Z" fill="#6686A6"/>
+  <path class="fig05-rail" d="M 1023 345 V 311" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 1023 295 l -12 20 h 24 Z" fill="#6686A6"/>
+  <g id="fig05-row-L5">
+    <rect class="fig05-topBox" x="40" y="140" width="1120" height="152" rx="16" stroke-width="2.5" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig05-topText" x="600" y="179" font-size="22" font-weight="400" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+      <tspan font-weight="700" font-size="26" style="font-size:26px !important;font-weight:700 !important">Improvement</tspan>
+      <tspan> · A change to the harness itself</tspan>
+    </text>
+    <rect class="fig05-peakBox" x="65" y="204" width="96" height="64" rx="13" stroke-width="2" fill="#F4FFFC" stroke="#006A59"/>
+    <text class="fig05-peakText" x="113" y="246" font-size="30" font-weight="700" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L5</text>
+    <rect class="fig05-timeBox" x="911" y="208.5" width="224" height="55" rx="28" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig05-timeText" x="1023" y="243" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Weeks to months</text>
+    <rect class="fig05-peakStepBox" x="200" y="209" width="180" height="54" rx="10" stroke-width="1.6" fill="#F4FFFC" stroke="#006A59"/>
+    <text class="fig05-peakStepText" x="290" y="243" font-size="20" font-weight="600" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Runs</text>
+    <path class="fig05-wire" d="M 385 236 H 413" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 423 236 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-peakStepBox" x="428" y="209" width="184" height="54" rx="10" stroke-width="1.6" fill="#F4FFFC" stroke="#006A59"/>
+    <text class="fig05-peakStepText" x="520" y="243" font-size="20" font-weight="600" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Traces</text>
+    <path class="fig05-wire" d="M 617 236 H 643" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 653 236 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-peakStepBox" x="658" y="209" width="224" height="54" rx="10" stroke-width="1.6" fill="#F4FFFC" stroke="#006A59"/>
+    <text class="fig05-peakStepText" x="770" y="243" font-size="20" font-weight="600" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Change the harness</text>
+  </g>
+  <path class="fig05-rail" d="M 113 550 V 516" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 113 500 l -12 20 h 24 Z" fill="#6686A6"/>
+  <path class="fig05-rail" d="M 1023 550 V 516" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 1023 500 l -12 20 h 24 Z" fill="#6686A6"/>
+  <g id="fig05-row-L4">
+    <rect class="fig05-rungBox" x="40" y="345" width="1120" height="152" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig05-rungText" x="600" y="384" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+      <tspan font-weight="700" font-size="26" style="font-size:26px !important;font-weight:700 !important">Triggered</tspan>
+      <tspan> · An event or a timer starts a run</tspan>
+    </text>
+    <rect class="fig05-badgeBox" x="65" y="409" width="96" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-badgeText" x="113" y="451" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L4</text>
+    <rect class="fig05-timeBox" x="911" y="413.5" width="224" height="55" rx="28" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig05-timeText" x="1023" y="448" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Days to weeks</text>
+    <rect class="fig05-stepBox" x="200" y="414" width="180" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="290" y="448" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Timer or event</text>
+    <path class="fig05-wire" d="M 385 441 H 413" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 423 441 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="428" y="414" width="184" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="520" y="448" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Run</text>
+    <path class="fig05-wire" d="M 617 441 H 643" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 653 441 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="658" y="414" width="224" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="770" y="448" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Report</text>
+  </g>
+  <path class="fig05-rail" d="M 113 755 V 721" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 113 705 l -12 20 h 24 Z" fill="#6686A6"/>
+  <path class="fig05-rail" d="M 1023 755 V 721" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 1023 705 l -12 20 h 24 Z" fill="#6686A6"/>
+  <g id="fig05-row-L3">
+    <rect class="fig05-rungBox" x="40" y="550" width="1120" height="152" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig05-rungText" x="600" y="589" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+      <tspan font-weight="700" font-size="26" style="font-size:26px !important;font-weight:700 !important">Session</tspan>
+      <tspan> · A fresh start, same goal</tspan>
+    </text>
+    <rect class="fig05-badgeBox" x="65" y="614" width="96" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-badgeText" x="113" y="656" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L3</text>
+    <rect class="fig05-timeBox" x="911" y="618.5" width="224" height="55" rx="28" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig05-timeText" x="1023" y="653" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Hours to days</text>
+    <rect class="fig05-stepBox" x="200" y="619" width="180" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="290" y="653" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Fresh session</text>
+    <path class="fig05-wire" d="M 385 646 H 413" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 423 646 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="428" y="619" width="184" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="520" y="653" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Same goal</text>
+    <path class="fig05-wire" d="M 617 646 H 643" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 653 646 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="658" y="619" width="224" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="770" y="653" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Resume</text>
+  </g>
+  <path class="fig05-rail" d="M 113 960 V 926" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 113 910 l -12 20 h 24 Z" fill="#6686A6"/>
+  <path class="fig05-rail" d="M 1023 960 V 926" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 1023 910 l -12 20 h 24 Z" fill="#6686A6"/>
+  <g id="fig05-row-L2">
+    <rect class="fig05-rungBox" x="40" y="755" width="1120" height="152" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig05-rungText" x="600" y="794" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+      <tspan font-weight="700" font-size="26" style="font-size:26px !important;font-weight:700 !important">Evaluator</tspan>
+      <tspan> · A separate judge</tspan>
+    </text>
+    <rect class="fig05-badgeBox" x="65" y="819" width="96" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-badgeText" x="113" y="861" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L2</text>
+    <rect class="fig05-timeBox" x="911" y="823.5" width="224" height="55" rx="28" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig05-timeText" x="1023" y="858" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Minutes to hours</text>
+    <rect class="fig05-stepBox" x="200" y="824" width="180" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="290" y="858" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Builder</text>
+    <path class="fig05-wire" d="M 385 851 H 413" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 423 851 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="428" y="824" width="184" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="520" y="858" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Separate judge</text>
+    <path class="fig05-wire" d="M 617 851 H 643" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 653 851 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="658" y="824" width="224" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="770" y="858" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Fix</text>
+  </g>
+  <path class="fig05-rail" d="M 113 1165 V 1131" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 113 1115 l -12 20 h 24 Z" fill="#6686A6"/>
+  <path class="fig05-rail" d="M 1023 1165 V 1131" fill="none" stroke-width="7" stroke="#6686A6"/>
+  <path class="fig05-point" d="M 1023 1115 l -12 20 h 24 Z" fill="#6686A6"/>
+  <g id="fig05-row-L1">
+    <rect class="fig05-rungBox" x="40" y="960" width="1120" height="152" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+    <text class="fig05-rungText" x="600" y="999" font-size="22" font-weight="400" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+      <tspan font-weight="700" font-size="26" style="font-size:26px !important;font-weight:700 !important">Verify</tspan>
+      <tspan> · A check the model can’t edit</tspan>
+    </text>
+    <rect class="fig05-badgeBox" x="65" y="1024" width="96" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-badgeText" x="113" y="1066" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L1</text>
+    <rect class="fig05-timeBox" x="911" y="1028.5" width="224" height="55" rx="28" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig05-timeText" x="1023" y="1063" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Minutes</text>
+    <rect class="fig05-stepBox" x="200" y="1029" width="180" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="290" y="1063" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Act</text>
+    <path class="fig05-wire" d="M 385 1056 H 413" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 423 1056 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="428" y="1029" width="184" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="520" y="1063" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Check</text>
+    <path class="fig05-wire" d="M 617 1056 H 643" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 653 1056 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-stepBox" x="658" y="1029" width="224" height="54" rx="10" stroke-width="1.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig05-stepText" x="770" y="1063" font-size="20" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Fix</text>
+  </g>
+  <g id="fig05-row-L0">
+    <rect class="fig05-baseBox" x="40" y="1165" width="1120" height="193" rx="16" stroke-width="2" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig05-baseText" x="600" y="1204" font-size="22" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+      <tspan font-weight="700" font-size="26" style="font-size:26px !important;font-weight:700 !important">Agent loop</tspan>
+      <tspan> · The tool returns its result to the model</tspan>
+    </text>
+    <rect class="fig05-groundBox" x="65" y="1229" width="96" height="64" rx="13" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+    <text class="fig05-groundText" x="113" y="1271" font-size="30" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L0</text>
+    <rect class="fig05-timeBox" x="911" y="1233.5" width="224" height="55" rx="28" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+    <text class="fig05-timeText" x="1023" y="1268" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Seconds</text>
+    <rect class="fig05-groundStepBox" x="200" y="1234" width="180" height="54" rx="10" stroke-width="1.6" fill="#F8FAFC" stroke="#526780"/>
+    <text class="fig05-groundStepText" x="290" y="1268" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Model</text>
+    <path class="fig05-wire" d="M 385 1261 H 413" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 423 1261 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-groundStepBox" x="428" y="1234" width="184" height="54" rx="10" stroke-width="1.6" fill="#F8FAFC" stroke="#526780"/>
+    <text class="fig05-groundStepText" x="520" y="1268" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Tool</text>
+    <path class="fig05-wire" d="M 617 1261 H 643" fill="none" stroke-width="2.8" stroke-linecap="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 653 1261 l -12 -7 v 14 Z" fill="#365C80"/>
+    <rect class="fig05-groundStepBox" x="658" y="1234" width="224" height="54" rx="10" stroke-width="1.6" fill="#F8FAFC" stroke="#526780"/>
+    <text class="fig05-groundStepText" x="770" y="1268" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Result</text>
+    <path class="fig05-wire" d="M 770 1291 v 20 q 0 9 -9 9 H 299 q -9 0 -9 -9 V 1302" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig05-tip" d="M 290 1291 l -7 12 h 14 Z" fill="#365C80"/>
+  </g>
+  <text class="fig05-frameText" x="600" y="1403" font-size="22" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">
+    <tspan font-weight="700" style="font-weight:700 !important">L0 comes free.</tspan> Everything above it is yours to build.</text>
+</svg>

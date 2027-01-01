@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="892" viewBox="0 0 2100 892" role="img" aria-labelledby="fig09-title" xml:lang="en" class="fig09-art" aria-describedby="fig09-desc" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig09-title">Paired Programmer — Report download</title>
+  <desc id="fig09-desc">Turn the support email into a contract, reproduce the failed download, fix it, run all four checks, and review the change against the customer’s report. After integration and a human merge decision, wait for the release. Download the report in Safari on the deployed version before sending one reply.</desc>
+  <style type="text/css">
+.fig09-art .fig09-sub{fill:#2E4F73}
+.fig09-art .fig09-s-sub{stroke:#2E4F73}
+.fig09-art .fig09-dim{fill:#004D40}
+.fig09-art .fig09-s-dim{stroke:#004D40}
+.fig09-art .fig09-decision{fill:#273F59}
+.fig09-art .fig09-s-decision{stroke:#273F59}
+.fig09-art .fig09-bg{fill:#FFFFFF}
+.fig09-art .fig09-s-bg{stroke:#FFFFFF}
+.fig09-art .fig09-panel{fill:#EFF5FF}
+.fig09-art .fig09-s-panel{stroke:#EFF5FF}
+.fig09-art .fig09-outline{fill:#7098C6}
+.fig09-art .fig09-s-outline{stroke:#7098C6}
+.fig09-art .fig09-headline{fill:#173E6C}
+.fig09-art .fig09-s-headline{stroke:#173E6C}
+.fig09-art .fig09-ink{fill:#325679}
+.fig09-art .fig09-s-ink{stroke:#325679}
+.fig09-art .fig09-loop{fill:#006959}
+.fig09-art .fig09-s-loop{stroke:#006959}
+.fig09-art .fig09-connector{fill:#355E89}
+.fig09-art .fig09-s-connector{stroke:#355E89}
+.fig09-art .fig09-Email{fill:#FFFFFF}
+.fig09-art .fig09-s-Email{stroke:#FFFFFF}
+.fig09-art .fig09-EmailEdge{fill:#285C99}
+.fig09-art .fig09-s-EmailEdge{stroke:#285C99}
+.fig09-art .fig09-EmailText{fill:#112E52}
+.fig09-art .fig09-s-EmailText{stroke:#112E52}
+.fig09-art .fig09-Verify{fill:#CEEFE6}
+.fig09-art .fig09-s-Verify{stroke:#CEEFE6}
+.fig09-art .fig09-VerifyEdge{fill:#006A59}
+.fig09-art .fig09-s-VerifyEdge{stroke:#006A59}
+.fig09-art .fig09-VerifyText{fill:#003E35}
+.fig09-art .fig09-s-VerifyText{stroke:#003E35}
+.fig09-art .fig09-Human{fill:#E3EAF2}
+.fig09-art .fig09-s-Human{stroke:#E3EAF2}
+.fig09-art .fig09-HumanEdge{fill:#536C88}
+.fig09-art .fig09-s-HumanEdge{stroke:#536C88}
+.fig09-art .fig09-HumanText{fill:#12263A}
+.fig09-art .fig09-s-HumanText{stroke:#12263A}
+@media (prefers-color-scheme: dark) {
+.fig09-art .fig09-sub{fill:#D9EBFF}
+.fig09-art .fig09-s-sub{stroke:#D9EBFF}
+.fig09-art .fig09-dim{fill:#E4FDF6}
+.fig09-art .fig09-s-dim{stroke:#E4FDF6}
+.fig09-art .fig09-decision{fill:#E2EDFC}
+.fig09-art .fig09-s-decision{stroke:#E2EDFC}
+.fig09-art .fig09-bg{fill:#0D141F}
+.fig09-art .fig09-s-bg{stroke:#0D141F}
+.fig09-art .fig09-panel{fill:#102541}
+.fig09-art .fig09-s-panel{stroke:#102541}
+.fig09-art .fig09-outline{fill:#81B9FC}
+.fig09-art .fig09-s-outline{stroke:#81B9FC}
+.fig09-art .fig09-headline{fill:#E0EEFF}
+.fig09-art .fig09-s-headline{stroke:#E0EEFF}
+.fig09-art .fig09-ink{fill:#C3E2FF}
+.fig09-art .fig09-s-ink{stroke:#C3E2FF}
+.fig09-art .fig09-loop{fill:#7DE6C9}
+.fig09-art .fig09-s-loop{stroke:#7DE6C9}
+.fig09-art .fig09-connector{fill:#A9CDF3}
+.fig09-art .fig09-s-connector{stroke:#A9CDF3}
+.fig09-art .fig09-Email{fill:#183A61}
+.fig09-art .fig09-s-Email{stroke:#183A61}
+.fig09-art .fig09-EmailEdge{fill:#88C2FF}
+.fig09-art .fig09-s-EmailEdge{stroke:#88C2FF}
+.fig09-art .fig09-EmailText{fill:#FFFFFF}
+.fig09-art .fig09-s-EmailText{stroke:#FFFFFF}
+.fig09-art .fig09-Verify{fill:#114D44}
+.fig09-art .fig09-s-Verify{stroke:#114D44}
+.fig09-art .fig09-VerifyEdge{fill:#65E8CC}
+.fig09-art .fig09-s-VerifyEdge{stroke:#65E8CC}
+.fig09-art .fig09-VerifyText{fill:#F4FFFB}
+.fig09-art .fig09-s-VerifyText{stroke:#F4FFFB}
+.fig09-art .fig09-Human{fill:#202F42}
+.fig09-art .fig09-s-Human{stroke:#202F42}
+.fig09-art .fig09-HumanEdge{fill:#B6CAE1}
+.fig09-art .fig09-s-HumanEdge{stroke:#B6CAE1}
+.fig09-art .fig09-HumanText{fill:#FFFFFF}
+.fig09-art .fig09-s-HumanText{stroke:#FFFFFF}
+}
+@media print {
+.fig09-art .fig09-sub{fill:#2E4F73}
+.fig09-art .fig09-s-sub{stroke:#2E4F73}
+.fig09-art .fig09-dim{fill:#004D40}
+.fig09-art .fig09-s-dim{stroke:#004D40}
+.fig09-art .fig09-decision{fill:#273F59}
+.fig09-art .fig09-s-decision{stroke:#273F59}
+.fig09-art .fig09-bg{fill:#FFFFFF}
+.fig09-art .fig09-s-bg{stroke:#FFFFFF}
+.fig09-art .fig09-panel{fill:#EFF5FF}
+.fig09-art .fig09-s-panel{stroke:#EFF5FF}
+.fig09-art .fig09-outline{fill:#7098C6}
+.fig09-art .fig09-s-outline{stroke:#7098C6}
+.fig09-art .fig09-headline{fill:#173E6C}
+.fig09-art .fig09-s-headline{stroke:#173E6C}
+.fig09-art .fig09-ink{fill:#325679}
+.fig09-art .fig09-s-ink{stroke:#325679}
+.fig09-art .fig09-loop{fill:#006959}
+.fig09-art .fig09-s-loop{stroke:#006959}
+.fig09-art .fig09-connector{fill:#355E89}
+.fig09-art .fig09-s-connector{stroke:#355E89}
+.fig09-art .fig09-Email{fill:#FFFFFF}
+.fig09-art .fig09-s-Email{stroke:#FFFFFF}
+.fig09-art .fig09-EmailEdge{fill:#285C99}
+.fig09-art .fig09-s-EmailEdge{stroke:#285C99}
+.fig09-art .fig09-EmailText{fill:#112E52}
+.fig09-art .fig09-s-EmailText{stroke:#112E52}
+.fig09-art .fig09-Verify{fill:#CEEFE6}
+.fig09-art .fig09-s-Verify{stroke:#CEEFE6}
+.fig09-art .fig09-VerifyEdge{fill:#006A59}
+.fig09-art .fig09-s-VerifyEdge{stroke:#006A59}
+.fig09-art .fig09-VerifyText{fill:#003E35}
+.fig09-art .fig09-s-VerifyText{stroke:#003E35}
+.fig09-art .fig09-Human{fill:#E3EAF2}
+.fig09-art .fig09-s-Human{stroke:#E3EAF2}
+.fig09-art .fig09-HumanEdge{fill:#536C88}
+.fig09-art .fig09-s-HumanEdge{stroke:#536C88}
+.fig09-art .fig09-HumanText{fill:#12263A}
+.fig09-art .fig09-s-HumanText{stroke:#12263A}
+}
+</style>
+  <rect class="fig09-bg" width="2100" height="892" fill="#FFFFFF"/>
+  <g id="fig09-phase-Intake">
+    <rect class="fig09-panel fig09-s-outline" x="18" y="18" width="398" height="856" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="fig09-headline" x="217" y="79" font-size="37" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">Intake</text>
+  </g>
+  <g id="fig09-phase-Build">
+    <rect class="fig09-panel fig09-s-outline" x="476" y="18" width="608" height="856" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="fig09-headline" x="780" y="79" font-size="37" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">Build</text>
+  </g>
+  <g id="fig09-phase-Merge">
+    <rect class="fig09-panel fig09-s-outline" x="1144" y="18" width="398" height="856" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="fig09-headline" x="1343" y="79" font-size="37" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">Merge</text>
+  </g>
+  <g id="fig09-phase-Delivery">
+    <rect class="fig09-panel fig09-s-outline" x="1684" y="18" width="398" height="856" rx="20" stroke-width="2.4" fill="#EFF5FF" stroke="#7098C6"/>
+    <text class="fig09-headline" x="1883" y="79" font-size="37" font-weight="700" fill="#173E6C" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">Delivery</text>
+  </g>
+  <g id="fig09-edge-Triage-Reproduce">
+    <path class="fig09-wire fig09-s-ink" d="M 217 403 V 532" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="fig09-ink" transform="translate(217 546) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="fig09-edge-Fix-VerifyChange">
+    <path class="fig09-wire fig09-s-ink" d="M 780 318 V 364" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="fig09-ink" transform="translate(780 378) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="fig09-edge-VerifyChange-Review">
+    <path class="fig09-wire fig09-s-ink" d="M 780 587 V 633" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="fig09-ink" transform="translate(780 647) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="fig09-edge-VerifyChange-Fix">
+    <path class="fig09-wire fig09-s-loop" d="M 602.5 484 H 557 Q 542 484 542 469 V 371.5" stroke-width="3.4" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="fig09-wire fig09-s-loop" d="M 542 327.5 V 230 Q 542 215 557 215 H 586" stroke-width="3.4" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="fig09-loop" transform="translate(599 215) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#006959"/>
+    <text class="fig09-loop" x="542" y="357.5" font-size="24" font-weight="600" fill="#006959" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">L1 · max 5</text>
+  </g>
+  <g id="fig09-edge-Review-Fix">
+    <path class="fig09-wire fig09-s-loop" d="M 957.5 753 H 1003 Q 1018 753 1018 738 V 640.5" stroke-width="3.4" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="fig09-wire fig09-s-loop" d="M 1018 596.5 V 230 Q 1018 215 1003 215 H 974" stroke-width="3.4" stroke-dasharray="9 8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#006959"/>
+    <path class="fig09-loop" transform="translate(961 215) rotate(180)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#006959"/>
+    <text class="fig09-loop" x="1018" y="626.5" font-size="24" font-weight="600" fill="#006959" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">L2 · max 2</text>
+  </g>
+  <g id="fig09-edge-Integrate-Approve">
+    <path class="fig09-wire fig09-s-ink" d="M 1343 403 V 532" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="fig09-ink" transform="translate(1343 546) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="fig09-edge-Deploy-VerifySafari">
+    <path class="fig09-wire fig09-s-ink" d="M 1883 318 V 364" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="fig09-ink" transform="translate(1883 378) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="fig09-edge-VerifySafari-Reply">
+    <path class="fig09-wire fig09-s-ink" d="M 1883 587 V 633" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#325679"/>
+    <path class="fig09-ink" transform="translate(1883 647) rotate(90)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#325679"/>
+  </g>
+  <g id="fig09-edge-Intake-Build">
+    <path class="fig09-wire fig09-s-connector" d="M 418 446 H 457" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#355E89"/>
+    <path class="fig09-connector" transform="translate(471 446) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#355E89"/>
+  </g>
+  <g id="fig09-edge-Build-Merge">
+    <path class="fig09-wire fig09-s-connector" d="M 1086 446 H 1125" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#355E89"/>
+    <path class="fig09-connector" transform="translate(1139 446) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#355E89"/>
+  </g>
+  <g id="fig09-edge-Merge-Delivery">
+    <path class="fig09-wire fig09-s-connector" d="M 1544 446 H 1665" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#355E89"/>
+    <path class="fig09-connector" transform="translate(1679 446) rotate(0)" d="M 0 0 L -17 -8.5 L -17 8.5 Z" fill="#355E89"/>
+    <text class="fig09-connector" x="1611.5" y="426" font-size="24" font-weight="600" fill="#355E89" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">If merged</text>
+  </g>
+  <g id="fig09-node-Triage">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="41" y="163" width="352" height="238" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="217" y="253" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Triage</text>
+    <text class="fig09-sub" x="217" y="300" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Turn the support email</text>
+    <text class="fig09-sub" x="217" y="333" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">into a contract.</text>
+  </g>
+  <g id="fig09-node-Reproduce">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="41" y="551" width="352" height="238" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="217" y="624.5" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Reproduce</text>
+    <text class="fig09-sub" x="217" y="671.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Watch the original</text>
+    <text class="fig09-sub" x="217" y="704.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">version fail to</text>
+    <text class="fig09-sub" x="217" y="737.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">download the report.</text>
+  </g>
+  <g id="fig09-node-Fix">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="604" y="114" width="352" height="202" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="780" y="202.5" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Fix</text>
+    <text class="fig09-sub" x="780" y="249.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Change the code.</text>
+  </g>
+  <g id="fig09-node-VerifyChange">
+    <rect class="fig09-Verify fig09-s-VerifyEdge" x="604" y="383" width="352" height="202" rx="15" stroke-width="3.4" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig09-VerifyText" x="780" y="438.5" font-size="35" font-weight="700" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Verify</text>
+    <text class="fig09-dim" x="780" y="485.5" font-size="27.5" font-weight="400" fill="#004D40" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Run all four checks</text>
+    <text class="fig09-dim" x="780" y="518.5" font-size="27.5" font-weight="400" fill="#004D40" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">against the</text>
+    <text class="fig09-dim" x="780" y="551.5" font-size="27.5" font-weight="400" fill="#004D40" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">proposed change.</text>
+  </g>
+  <g id="fig09-node-Review">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="604" y="652" width="352" height="202" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="780" y="724" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Review</text>
+    <text class="fig09-sub" x="780" y="771" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Compare the fix with</text>
+    <text class="fig09-sub" x="780" y="804" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">the customer’s report.</text>
+  </g>
+  <g id="fig09-node-Integrate">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="1167" y="163" width="352" height="238" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="1343" y="236.5" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Integrate</text>
+    <text class="fig09-sub" x="1343" y="283.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Open a pull request</text>
+    <text class="fig09-sub" x="1343" y="316.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">and run continuous</text>
+    <text class="fig09-sub" x="1343" y="349.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">integration checks.</text>
+  </g>
+  <g id="fig09-node-Approve">
+    <rect class="fig09-Human fig09-s-HumanEdge" x="1167" y="551" width="352" height="238" rx="15" stroke-width="2.6" stroke-dasharray="11 8" fill="#E3EAF2" stroke="#536C88"/>
+    <text class="fig09-HumanText" x="1343" y="624.5" font-size="35" font-weight="700" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Approve</text>
+    <text class="fig09-decision" x="1343" y="671.5" font-size="27.5" font-weight="400" fill="#273F59" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">A person decides</text>
+    <text class="fig09-decision" x="1343" y="704.5" font-size="27.5" font-weight="400" fill="#273F59" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">whether to merge</text>
+    <text class="fig09-decision" x="1343" y="737.5" font-size="27.5" font-weight="400" fill="#273F59" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">the change.</text>
+  </g>
+  <g id="fig09-node-Deploy">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="1707" y="114" width="352" height="202" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="1883" y="186" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Deploy</text>
+    <text class="fig09-sub" x="1883" y="233" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Wait for the release</text>
+    <text class="fig09-sub" x="1883" y="266" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">that includes the fix.</text>
+  </g>
+  <g id="fig09-node-VerifySafari">
+    <rect class="fig09-Verify fig09-s-VerifyEdge" x="1707" y="383" width="352" height="202" rx="15" stroke-width="3.4" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig09-VerifyText" x="1883" y="438.5" font-size="35" font-weight="700" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Verify</text>
+    <text class="fig09-dim" x="1883" y="485.5" font-size="27.5" font-weight="400" fill="#004D40" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Download the report</text>
+    <text class="fig09-dim" x="1883" y="518.5" font-size="27.5" font-weight="400" fill="#004D40" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">in Safari on the</text>
+    <text class="fig09-dim" x="1883" y="551.5" font-size="27.5" font-weight="400" fill="#004D40" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">deployed version.</text>
+  </g>
+  <g id="fig09-node-Reply">
+    <rect class="fig09-Email fig09-s-EmailEdge" x="1707" y="652" width="352" height="202" rx="15" stroke-width="2.6" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig09-EmailText" x="1883" y="707.5" font-size="35" font-weight="700" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:35px !important;font-weight:700 !important">Reply</text>
+    <text class="fig09-sub" x="1883" y="754.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Tell the customer</text>
+    <text class="fig09-sub" x="1883" y="787.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">what changed.</text>
+    <text class="fig09-sub" x="1883" y="820.5" font-size="27.5" font-weight="400" fill="#2E4F73" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27.5px !important;font-weight:400 !important">Send the reply once.</text>
+  </g>
+</svg>

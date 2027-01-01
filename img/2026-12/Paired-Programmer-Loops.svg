@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1210" viewBox="0 0 1760 1210" role="img" class="pploops-art" aria-labelledby="pploops-title" aria-describedby="pploops-desc" xml:lang="en" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+  <title id="pploops-title">Paired Programmer — Four loops in operation</title>
+  <desc id="pploops-desc">An email wakes the agent. Triage defines done, reproduction captures a failing test, and the model builds a fix. Failed verification or a blocking review returns the work to Fix. Escalate a stall, five failed attempts or two blocked reviews to a person. After human approval and release, check the deployed report in Safari and reply once. Every week, replay failures against a proposed harness change and ask a human to approve it.</desc>
+  <defs>
+    <style type="text/css">
+.pploops-art .pploops-fill-page{fill:#FFFFFF}
+.pploops-art .pploops-fill-frame{fill:#F6F9FD}
+.pploops-art .pploops-stroke-secondary{stroke:#526780}
+.pploops-art .pploops-fill-ink{fill:#112E52}
+.pploops-art .pploops-fill-blue{fill:#EFF5FF}
+.pploops-art .pploops-stroke-edge{stroke:#285C99}
+.pploops-art .pploops-fill-label{fill:#234E84}
+.pploops-art .pploops-fill-mint{fill:#CEEFE6}
+.pploops-art .pploops-stroke-green{stroke:#006A59}
+.pploops-art .pploops-fill-forest{fill:#003E35}
+.pploops-art .pploops-fill-box{fill:#FFFFFF}
+.pploops-art .pploops-stroke-wire{stroke:#365D87}
+.pploops-art .pploops-fill-wire{fill:#365D87}
+.pploops-art .pploops-fill-green{fill:#006A59}
+.pploops-art .pploops-fill-warm{fill:#FFF4DE}
+.pploops-art .pploops-stroke-amber{stroke:#90520A}
+.pploops-art .pploops-fill-amber{fill:#90520A}
+@media (prefers-color-scheme: dark) {
+.pploops-art .pploops-fill-page{fill:#0D141F}
+.pploops-art .pploops-fill-frame{fill:#151F2D}
+.pploops-art .pploops-stroke-secondary{stroke:#B6CAE1}
+.pploops-art .pploops-fill-ink{fill:#FFFFFF}
+.pploops-art .pploops-fill-blue{fill:#112640}
+.pploops-art .pploops-stroke-edge{stroke:#88C2FF}
+.pploops-art .pploops-fill-label{fill:#B9D9FF}
+.pploops-art .pploops-fill-mint{fill:#114D44}
+.pploops-art .pploops-stroke-green{stroke:#65E8CC}
+.pploops-art .pploops-fill-forest{fill:#F4FFFB}
+.pploops-art .pploops-fill-box{fill:#183A61}
+.pploops-art .pploops-stroke-wire{stroke:#C3E2FF}
+.pploops-art .pploops-fill-wire{fill:#C3E2FF}
+.pploops-art .pploops-fill-green{fill:#65E8CC}
+.pploops-art .pploops-fill-warm{fill:#422D16}
+.pploops-art .pploops-stroke-amber{stroke:#FFD98F}
+.pploops-art .pploops-fill-amber{fill:#FFD98F}
+}
+@media print {
+.pploops-art .pploops-fill-page{fill:#FFFFFF}
+.pploops-art .pploops-fill-frame{fill:#F6F9FD}
+.pploops-art .pploops-stroke-secondary{stroke:#526780}
+.pploops-art .pploops-fill-ink{fill:#112E52}
+.pploops-art .pploops-fill-blue{fill:#EFF5FF}
+.pploops-art .pploops-stroke-edge{stroke:#285C99}
+.pploops-art .pploops-fill-label{fill:#234E84}
+.pploops-art .pploops-fill-mint{fill:#CEEFE6}
+.pploops-art .pploops-stroke-green{stroke:#006A59}
+.pploops-art .pploops-fill-forest{fill:#003E35}
+.pploops-art .pploops-fill-box{fill:#FFFFFF}
+.pploops-art .pploops-stroke-wire{stroke:#365D87}
+.pploops-art .pploops-fill-wire{fill:#365D87}
+.pploops-art .pploops-fill-green{fill:#006A59}
+.pploops-art .pploops-fill-warm{fill:#FFF4DE}
+.pploops-art .pploops-stroke-amber{stroke:#90520A}
+.pploops-art .pploops-fill-amber{fill:#90520A}
+}
+</style>
+  </defs>
+  <rect x="0" y="0" width="1760" height="1210" rx="0" fill="#FFFFFF" stroke="none" class="pploops-fill-page"/>
+  <rect x="14" y="14" width="1732" height="1182" rx="26" stroke-width="2.5" fill="#F6F9FD" stroke="#526780" class="pploops-fill-frame pploops-stroke-secondary"/>
+  <text x="880.0" y="77" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="39" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.4px !important;text-transform:none !important;font-size:39px !important;font-weight:700 !important">PAIRED PROGRAMMER · FOUR LOOPS</text>
+  <g id="pploops-harness">
+    <rect x="102" y="116" width="1606" height="92" rx="16" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99" class="pploops-fill-blue pploops-stroke-edge"/>
+    <text x="905" y="173" fill="#234E84" stroke="none" class="pploops-fill-label" text-anchor="middle" font-size="30" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:600 !important">Harness    ·    Tools    ·    Permissions    ·    Context    ·    State    ·    Traces    ·    Sandbox</text>
+  </g>
+  <g id="pploops-work">
+    <rect x="102" y="260" width="344" height="150" rx="17" stroke-width="3.3" fill="#CEEFE6" stroke="#006A59" class="pploops-fill-mint pploops-stroke-green"/>
+    <text x="274.0" y="309" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Wake · L4</text>
+    <text x="274.0" y="353" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">A new support email</text>
+    <text x="274.0" y="385" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">starts a run.</text>
+    <rect x="522" y="260" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="694.0" y="309" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Triage</text>
+    <text x="694.0" y="353" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Define done in</text>
+    <text x="694.0" y="385" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">the contract.</text>
+    <rect x="942" y="260" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="1114.0" y="309" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Reproduce</text>
+    <text x="1114.0" y="353" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Capture the failure</text>
+    <text x="1114.0" y="385" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">in a test.</text>
+    <rect x="1362" y="260" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="1534.0" y="309" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Fix</text>
+    <text x="1534.0" y="353" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Use the model and</text>
+    <text x="1534.0" y="385" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">tools to edit code.</text>
+    <path d="M450 335 L505 335" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M518 335 L503 343.25 L503 326.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <path d="M870 335 L925 335" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M938 335 L923 343.25 L923 326.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <path d="M1290 335 L1345 335" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M1358 335 L1343 343.25 L1343 326.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+  </g>
+  <g id="pploops-verify">
+    <path d="M1472 413 L1472 549" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M1472 565 L1462.1 547 L1481.9 547 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <rect x="1362" y="570" width="344" height="150" rx="17" stroke-width="3.3" fill="#CEEFE6" stroke="#006A59" class="pploops-fill-mint pploops-stroke-green"/>
+    <text x="1534.0" y="619" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Verify · L1</text>
+    <text x="1534.0" y="663" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Run the checks on</text>
+    <text x="1534.0" y="695" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">the proposed fix.</text>
+    <path d="M1620 567 V515" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" fill="none" stroke="#006A59" class="pploops-stroke-green"/>
+    <text x="1620" y="497" fill="#006A59" stroke="none" class="pploops-fill-green" text-anchor="middle" font-size="25" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">Failure</text>
+    <path d="M1620 463 L1620 428" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" fill="none" stroke="#006A59" class="pploops-stroke-green"/>
+    <path d="M1620 414 L1628.8 430 L1611.2 430 Z" stroke-linecap="round" stroke-linejoin="round" fill="#006A59" stroke="none" class="pploops-fill-green"/>
+  </g>
+  <g id="pploops-review">
+    <path d="M1358 645 L1303 645" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M1290 645 L1305 636.75 L1305 653.25 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <rect x="942" y="570" width="344" height="150" rx="17" stroke-width="3.3" fill="#CEEFE6" stroke="#006A59" class="pploops-fill-mint pploops-stroke-green"/>
+    <text x="1114.0" y="619" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Review · L2</text>
+    <text x="1114.0" y="663" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Compare the fix</text>
+    <text x="1114.0" y="695" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">with the contract.</text>
+    <path d="M1114 566 L1114 491 L1393 491 L1393 428" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" fill="none" stroke="#006A59" class="pploops-stroke-green"/>
+    <path d="M1393 414 L1401.8 430 L1384.2 430 Z" stroke-linecap="round" stroke-linejoin="round" fill="#006A59" stroke="none" class="pploops-fill-green"/>
+    <text x="1254" y="469" fill="#006A59" stroke="none" class="pploops-fill-green" text-anchor="middle" font-size="25" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">Blocking feedback</text>
+  </g>
+  <g id="pploops-delivery">
+    <path d="M938 645 L883 645" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M870 645 L885 636.75 L885 653.25 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <rect x="522" y="570" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="694.0" y="619" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Merge</text>
+    <text x="694.0" y="663" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Run CI and ask a</text>
+    <text x="694.0" y="695" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">person to approve.</text>
+    <path d="M518 645 L463 645" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M450 645 L465 636.75 L465 653.25 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <rect x="102" y="570" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="274.0" y="619" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Reply once</text>
+    <text x="274.0" y="663" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Check the live report</text>
+    <text x="274.0" y="695" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">in Safari first.</text>
+  </g>
+  <g id="pploops-limits">
+    <rect x="102" y="770" width="1604" height="102" rx="16" stroke-width="2.5" fill="#FFF4DE" stroke="#90520A" class="pploops-fill-warm pploops-stroke-amber"/>
+    <text x="904" y="831" fill="#90520A" stroke="none" class="pploops-fill-amber" text-anchor="middle" font-size="29" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Escalate to a person if the run stalls, five attempts fail or two reviews block the fix.</text>
+  </g>
+  <g id="pploops-improve">
+    <text x="904" y="946" fill="#234E84" stroke="none" class="pploops-fill-label" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.2px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">WEEKLY HARNESS REVIEW</text>
+    <rect x="102" y="991" width="344" height="150" rx="17" stroke-width="3.3" fill="#CEEFE6" stroke="#006A59" class="pploops-fill-mint pploops-stroke-green"/>
+    <text x="274.0" y="1040" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Improve · L5</text>
+    <text x="274.0" y="1084" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Look for recurring</text>
+    <text x="274.0" y="1116" fill="#003E35" stroke="none" class="pploops-fill-forest" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">failures in traces.</text>
+    <rect x="522" y="991" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="694.0" y="1040" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Propose</text>
+    <text x="694.0" y="1084" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Suggest a change</text>
+    <text x="694.0" y="1116" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">to the harness.</text>
+    <rect x="942" y="991" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="1114.0" y="1040" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Replay</text>
+    <text x="1114.0" y="1084" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">Run past failures</text>
+    <text x="1114.0" y="1116" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">against the change.</text>
+    <rect x="1362" y="991" width="344" height="150" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="pploops-fill-box pploops-stroke-edge"/>
+    <text x="1534.0" y="1040" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="32" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:32px !important;font-weight:700 !important">Approve</text>
+    <text x="1534.0" y="1084" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">A person decides</text>
+    <text x="1534.0" y="1116" fill="#112E52" stroke="none" class="pploops-fill-ink" text-anchor="middle" font-size="26" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:500 !important">what to merge.</text>
+    <path d="M450 1066 L505 1066" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M518 1066 L503 1074.25 L503 1057.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <path d="M870 1066 L925 1066" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M938 1066 L923 1074.25 L923 1057.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <path d="M1290 1066 L1345 1066" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="pploops-stroke-wire"/>
+    <path d="M1358 1066 L1343 1074.25 L1343 1057.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="pploops-fill-wire"/>
+    <path d="M1534 1144 L1534 1170 L58 1170 L58 162 L84 162" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9" fill="none" stroke="#006A59" class="pploops-stroke-green"/>
+    <path d="M98 162 L82 170.8 L82 153.2 Z" stroke-linecap="round" stroke-linejoin="round" fill="#006A59" stroke="none" class="pploops-fill-green"/>
+  </g>
+</svg>

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1030" viewBox="0 0 1640 1030" role="img" class="ppoverview-art" aria-labelledby="ppoverview-title" aria-describedby="ppoverview-desc" xml:lang="en" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+  <title id="ppoverview-title">Paired Programmer — Harness, graph and loops</title>
+  <desc id="ppoverview-desc">Contract, sensors and tools support a graph from triage through reproduction, four loops, human review and shipping. The model calls a tool and checks the result. Verification, review, wake and improvement govern the work. Build the harness in five stages, starting with the contract and map.</desc>
+  <defs>
+    <style type="text/css">
+.ppoverview-art .ppoverview-fill-page{fill:#FFFFFF}
+.ppoverview-art .ppoverview-fill-frame{fill:#F6F9FD}
+.ppoverview-art .ppoverview-stroke-secondary{stroke:#526780}
+.ppoverview-art .ppoverview-fill-ink{fill:#112E52}
+.ppoverview-art .ppoverview-fill-sub{fill:#E3EAF2}
+.ppoverview-art .ppoverview-fill-blue{fill:#EFF5FF}
+.ppoverview-art .ppoverview-stroke-edge{stroke:#285C99}
+.ppoverview-art .ppoverview-fill-label{fill:#234E84}
+.ppoverview-art .ppoverview-fill-box{fill:#FFFFFF}
+.ppoverview-art .ppoverview-stroke-wire{stroke:#365D87}
+.ppoverview-art .ppoverview-fill-wire{fill:#365D87}
+.ppoverview-art .ppoverview-fill-mint{fill:#CEEFE6}
+.ppoverview-art .ppoverview-stroke-green{stroke:#006A59}
+.ppoverview-art .ppoverview-fill-forest{fill:#003E35}
+.ppoverview-art .ppoverview-fill-green{fill:#006A59}
+.ppoverview-art .ppoverview-fill-edge{fill:#285C99}
+.ppoverview-art .ppoverview-fill-counter{fill:#FFFFFF}
+@media (prefers-color-scheme: dark) {
+.ppoverview-art .ppoverview-fill-page{fill:#0D141F}
+.ppoverview-art .ppoverview-fill-frame{fill:#151F2D}
+.ppoverview-art .ppoverview-stroke-secondary{stroke:#B6CAE1}
+.ppoverview-art .ppoverview-fill-ink{fill:#FFFFFF}
+.ppoverview-art .ppoverview-fill-sub{fill:#202F42}
+.ppoverview-art .ppoverview-fill-blue{fill:#112640}
+.ppoverview-art .ppoverview-stroke-edge{stroke:#88C2FF}
+.ppoverview-art .ppoverview-fill-label{fill:#B9D9FF}
+.ppoverview-art .ppoverview-fill-box{fill:#183A61}
+.ppoverview-art .ppoverview-stroke-wire{stroke:#C3E2FF}
+.ppoverview-art .ppoverview-fill-wire{fill:#C3E2FF}
+.ppoverview-art .ppoverview-fill-mint{fill:#114D44}
+.ppoverview-art .ppoverview-stroke-green{stroke:#65E8CC}
+.ppoverview-art .ppoverview-fill-forest{fill:#F4FFFB}
+.ppoverview-art .ppoverview-fill-green{fill:#65E8CC}
+.ppoverview-art .ppoverview-fill-edge{fill:#88C2FF}
+.ppoverview-art .ppoverview-fill-counter{fill:#0D141F}
+}
+@media print {
+.ppoverview-art .ppoverview-fill-page{fill:#FFFFFF}
+.ppoverview-art .ppoverview-fill-frame{fill:#F6F9FD}
+.ppoverview-art .ppoverview-stroke-secondary{stroke:#526780}
+.ppoverview-art .ppoverview-fill-ink{fill:#112E52}
+.ppoverview-art .ppoverview-fill-sub{fill:#E3EAF2}
+.ppoverview-art .ppoverview-fill-blue{fill:#EFF5FF}
+.ppoverview-art .ppoverview-stroke-edge{stroke:#285C99}
+.ppoverview-art .ppoverview-fill-label{fill:#234E84}
+.ppoverview-art .ppoverview-fill-box{fill:#FFFFFF}
+.ppoverview-art .ppoverview-stroke-wire{stroke:#365D87}
+.ppoverview-art .ppoverview-fill-wire{fill:#365D87}
+.ppoverview-art .ppoverview-fill-mint{fill:#CEEFE6}
+.ppoverview-art .ppoverview-stroke-green{stroke:#006A59}
+.ppoverview-art .ppoverview-fill-forest{fill:#003E35}
+.ppoverview-art .ppoverview-fill-green{fill:#006A59}
+.ppoverview-art .ppoverview-fill-edge{fill:#285C99}
+.ppoverview-art .ppoverview-fill-counter{fill:#FFFFFF}
+}
+</style>
+  </defs>
+  <rect x="0" y="0" width="1640" height="1030" rx="0" fill="#FFFFFF" stroke="none" class="ppoverview-fill-page"/>
+  <rect x="14" y="14" width="1612" height="1002" rx="26" stroke-width="2.5" fill="#F6F9FD" stroke="#526780" class="ppoverview-fill-frame ppoverview-stroke-secondary"/>
+  <text x="820" y="77" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="42" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.8px !important;text-transform:none !important;font-size:42px !important;font-weight:700 !important">PAIRED PROGRAMMER</text>
+  <g id="ppoverview-harness">
+    <rect x="44" y="112" width="1552" height="554" rx="22" stroke-width="2.7" fill="#E3EAF2" stroke="#526780" class="ppoverview-fill-sub ppoverview-stroke-secondary"/>
+    <text x="820" y="163" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:1.9px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">HARNESS · THE SPACE</text>
+    <g id="ppoverview-contract">
+      <rect x="78" y="193" width="460" height="111" rx="17" stroke-width="2.7" fill="#F6F9FD" stroke="#526780" class="ppoverview-fill-frame ppoverview-stroke-secondary"/>
+      <text x="308.0" y="238" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="30" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">Contract</text>
+      <text x="308.0" y="281" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="25" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:500 !important">Define done</text>
+    </g>
+    <g id="ppoverview-sensors">
+      <rect x="590" y="193" width="460" height="111" rx="17" stroke-width="2.7" fill="#F6F9FD" stroke="#526780" class="ppoverview-fill-frame ppoverview-stroke-secondary"/>
+      <text x="820.0" y="238" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="30" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">Sensors</text>
+      <text x="820.0" y="281" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="25" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:500 !important">Browser · Tests · CI</text>
+    </g>
+    <g id="ppoverview-tools">
+      <rect x="1102" y="193" width="460" height="111" rx="17" stroke-width="2.7" fill="#F6F9FD" stroke="#526780" class="ppoverview-fill-frame ppoverview-stroke-secondary"/>
+      <text x="1332.0" y="238" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="30" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">Tools</text>
+      <text x="1332.0" y="281" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="25" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:500 !important">Claude Code · Codex · Grok Bot</text>
+    </g>
+    <g id="ppoverview-graph">
+      <rect x="78" y="336" width="1484" height="300" rx="19" stroke-width="2.6" fill="#EFF5FF" stroke="#285C99" class="ppoverview-fill-blue ppoverview-stroke-edge"/>
+      <text x="820" y="382" fill="#234E84" stroke="none" class="ppoverview-fill-label" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:1.9px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">GRAPH · THE STRUCTURE</text>
+      <rect x="106" y="454" width="180" height="100" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="ppoverview-fill-box ppoverview-stroke-edge"/>
+      <text x="196.0" y="514" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Triage</text>
+      <path d="M289 504 L330 504" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="ppoverview-stroke-wire"/>
+      <path d="M343 504 L328 512.25 L328 495.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="ppoverview-fill-wire"/>
+      <rect x="347" y="454" width="201" height="100" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="ppoverview-fill-box ppoverview-stroke-edge"/>
+      <text x="447.5" y="514" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Reproduce</text>
+      <path d="M551 504 L592 504" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="ppoverview-stroke-wire"/>
+      <path d="M605 504 L590 512.25 L590 495.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="ppoverview-fill-wire"/>
+      <g id="ppoverview-loops">
+        <rect x="609" y="405" width="422" height="160" rx="18" stroke-width="3.3" fill="#CEEFE6" stroke="#006A59" class="ppoverview-fill-mint ppoverview-stroke-green"/>
+        <text x="820" y="451" fill="#003E35" stroke="none" class="ppoverview-fill-forest" text-anchor="middle" font-size="34" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:34px !important;font-weight:700 !important">Loops · The time</text>
+        <text x="820" y="495" fill="#003E35" stroke="none" class="ppoverview-fill-forest" text-anchor="middle" font-size="29" font-weight="500" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:500 !important">Model · Tool · Check</text>
+        <text x="820" y="536" fill="#003E35" stroke="none" class="ppoverview-fill-forest" text-anchor="middle" font-size="25" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">Verify · Review · Wake · Improve</text>
+        <path d="M1009 568 V601 H977" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" fill="none" stroke="#006A59" class="ppoverview-stroke-green"/>
+        <path d="M663 601 L631 601 L631 580" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" fill="none" stroke="#006A59" class="ppoverview-stroke-green"/>
+        <path d="M631 568 L638.7 582 L623.3 582 Z" stroke-linecap="round" stroke-linejoin="round" fill="#006A59" stroke="none" class="ppoverview-fill-green"/>
+        <text x="820" y="609" fill="#006A59" stroke="none" class="ppoverview-fill-green" text-anchor="middle" font-size="23" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:600 !important">Verify until green or stalled</text>
+      </g>
+      <path d="M1034 504 L1075 504" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="ppoverview-stroke-wire"/>
+      <path d="M1088 504 L1073 512.25 L1073 495.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="ppoverview-fill-wire"/>
+      <rect x="1092" y="454" width="224" height="100" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="ppoverview-fill-box ppoverview-stroke-edge"/>
+      <text x="1204.0" y="514" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Human review</text>
+      <path d="M1319 504 L1360 504" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#365D87" class="ppoverview-stroke-wire"/>
+      <path d="M1373 504 L1358 512.25 L1358 495.75 Z" stroke-linecap="round" stroke-linejoin="round" fill="#365D87" stroke="none" class="ppoverview-fill-wire"/>
+      <rect x="1377" y="454" width="157" height="100" rx="17" stroke-width="2.7" fill="#FFFFFF" stroke="#285C99" class="ppoverview-fill-box ppoverview-stroke-edge"/>
+      <text x="1455.5" y="514" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">Ship</text>
+    </g>
+  </g>
+  <g id="ppoverview-build">
+    <text x="820" y="729" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="29" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2px !important;text-transform:none !important;font-size:29px !important;font-weight:700 !important">BUILD · FIVE STAGES</text>
+    <g id="ppoverview-stage-1">
+      <rect x="48" y="767" width="284" height="202" rx="18" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99" class="ppoverview-fill-blue ppoverview-stroke-edge"/>
+      <circle cx="190" cy="815" r="28" fill="#285C99" stroke="none" class="ppoverview-fill-edge"/>
+      <text x="190" y="824" fill="#FFFFFF" stroke="none" class="ppoverview-fill-counter" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">1</text>
+      <text x="190" y="893" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Contract</text>
+      <text x="190" y="930" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">and map</text>
+    </g>
+    <g id="ppoverview-stage-2">
+      <rect x="363" y="767" width="284" height="202" rx="18" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99" class="ppoverview-fill-blue ppoverview-stroke-edge"/>
+      <circle cx="505" cy="815" r="28" fill="#285C99" stroke="none" class="ppoverview-fill-edge"/>
+      <text x="505" y="824" fill="#FFFFFF" stroke="none" class="ppoverview-fill-counter" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">2</text>
+      <text x="505" y="893" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Sensors and</text>
+      <text x="505" y="930" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">verification</text>
+    </g>
+    <g id="ppoverview-stage-3">
+      <rect x="678" y="767" width="284" height="202" rx="18" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99" class="ppoverview-fill-blue ppoverview-stroke-edge"/>
+      <circle cx="820" cy="815" r="28" fill="#285C99" stroke="none" class="ppoverview-fill-edge"/>
+      <text x="820" y="824" fill="#FFFFFF" stroke="none" class="ppoverview-fill-counter" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">3</text>
+      <text x="820" y="893" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Permissions,</text>
+      <text x="820" y="930" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">state and traces</text>
+    </g>
+    <g id="ppoverview-stage-4">
+      <rect x="993" y="767" width="284" height="202" rx="18" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99" class="ppoverview-fill-blue ppoverview-stroke-edge"/>
+      <circle cx="1135" cy="815" r="28" fill="#285C99" stroke="none" class="ppoverview-fill-edge"/>
+      <text x="1135" y="824" fill="#FFFFFF" stroke="none" class="ppoverview-fill-counter" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">4</text>
+      <text x="1135" y="893" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Graph and</text>
+      <text x="1135" y="930" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">approval</text>
+    </g>
+    <g id="ppoverview-stage-5">
+      <rect x="1308" y="767" width="284" height="202" rx="18" stroke-width="2.7" fill="#EFF5FF" stroke="#285C99" class="ppoverview-fill-blue ppoverview-stroke-edge"/>
+      <circle cx="1450" cy="815" r="28" fill="#285C99" stroke="none" class="ppoverview-fill-edge"/>
+      <text x="1450" y="824" fill="#FFFFFF" stroke="none" class="ppoverview-fill-counter" text-anchor="middle" font-size="28" font-weight="700" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:700 !important">5</text>
+      <text x="1450" y="893" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">Triggers and</text>
+      <text x="1450" y="930" fill="#112E52" stroke="none" class="ppoverview-fill-ink" text-anchor="middle" font-size="28" font-weight="600" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:28px !important;font-weight:600 !important">improvement</text>
+    </g>
+  </g>
+</svg>

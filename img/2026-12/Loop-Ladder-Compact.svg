@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="972" height="1194" viewBox="0 0 972 1194" role="img" aria-labelledby="ladder-title" class="ladder-art" aria-describedby="ladder-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="ladder-title">The loop ladder — L0 to L5</title>
+  <desc id="ladder-desc">Read upward from L0 at the bottom to L5 at the top. Each rung shows the loop, what it adds, and its time scale. Each level wraps the one below. Climb only when it is solid. L0 Agent loop (seconds). Model → tool → result → model. L1 Verify (minutes). A check the model can’t edit. L2 Evaluator (minutes to hours). A separate judge. L3 Session (hours to days). A fresh start, same goal. L4 Triggered (days to weeks). An event or a timer starts a run. L5 Improvement (weeks to months). A change to the harness itself.</desc>
+  <style type="text/css">
+.ladder-art .ladder-frameBox{fill:#F8FAFC;stroke:#526780}
+.ladder-art .ladder-frameText{fill:#12263A}
+.ladder-art .ladder-baseBox{fill:#E3EAF2;stroke:#526780}
+.ladder-art .ladder-baseText{fill:#12263A}
+.ladder-art .ladder-baseLevelBox{fill:#F8FAFC;stroke:#526780}
+.ladder-art .ladder-baseLevelText{fill:#12263A}
+.ladder-art .ladder-rungBox{fill:#EFF5FF;stroke:#285C99}
+.ladder-art .ladder-rungText{fill:#112E52}
+.ladder-art .ladder-levelBox{fill:#FFFFFF;stroke:#285C99}
+.ladder-art .ladder-levelText{fill:#112E52}
+.ladder-art .ladder-timeBox{fill:#FFFFFF;stroke:#526780}
+.ladder-art .ladder-timeText{fill:#12263A}
+.ladder-art .ladder-topBox{fill:#CEEFE6;stroke:#006A59}
+.ladder-art .ladder-topText{fill:#003E35}
+.ladder-art .ladder-topLevelBox{fill:#F4FFFC;stroke:#006A59}
+.ladder-art .ladder-topLevelText{fill:#003E35}
+.ladder-art .ladder-canvas{fill:#F8FAFC}
+.ladder-art .ladder-rail{stroke:#6686A6}
+.ladder-art .ladder-point{fill:#6686A6}
+@media (prefers-color-scheme: dark) {
+.ladder-art .ladder-frameBox{fill:#141E2B;stroke:#92A8C0}
+.ladder-art .ladder-frameText{fill:#F1F6FF}
+.ladder-art .ladder-baseBox{fill:#202F42;stroke:#96B0CA}
+.ladder-art .ladder-baseText{fill:#F8FBFF}
+.ladder-art .ladder-baseLevelBox{fill:#2C415A;stroke:#A9BFD8}
+.ladder-art .ladder-baseLevelText{fill:#FFFFFF}
+.ladder-art .ladder-rungBox{fill:#102541;stroke:#81B9FC}
+.ladder-art .ladder-rungText{fill:#C7E2FF}
+.ladder-art .ladder-levelBox{fill:#183A61;stroke:#88C2FF}
+.ladder-art .ladder-levelText{fill:#FFFFFF}
+.ladder-art .ladder-timeBox{fill:#202F42;stroke:#96B0CA}
+.ladder-art .ladder-timeText{fill:#F8FBFF}
+.ladder-art .ladder-topBox{fill:#0C332F;stroke:#54D8BA}
+.ladder-art .ladder-topText{fill:#AFFFEA}
+.ladder-art .ladder-topLevelBox{fill:#114D44;stroke:#65E8CC}
+.ladder-art .ladder-topLevelText{fill:#F4FFFB}
+.ladder-art .ladder-canvas{fill:#0D141F}
+.ladder-art .ladder-rail{stroke:#96B0CA}
+.ladder-art .ladder-point{fill:#96B0CA}
+}
+@media print {
+.ladder-art .ladder-frameBox{fill:#F8FAFC;stroke:#526780}
+.ladder-art .ladder-frameText{fill:#12263A}
+.ladder-art .ladder-baseBox{fill:#E3EAF2;stroke:#526780}
+.ladder-art .ladder-baseText{fill:#12263A}
+.ladder-art .ladder-baseLevelBox{fill:#F8FAFC;stroke:#526780}
+.ladder-art .ladder-baseLevelText{fill:#12263A}
+.ladder-art .ladder-rungBox{fill:#EFF5FF;stroke:#285C99}
+.ladder-art .ladder-rungText{fill:#112E52}
+.ladder-art .ladder-levelBox{fill:#FFFFFF;stroke:#285C99}
+.ladder-art .ladder-levelText{fill:#112E52}
+.ladder-art .ladder-timeBox{fill:#FFFFFF;stroke:#526780}
+.ladder-art .ladder-timeText{fill:#12263A}
+.ladder-art .ladder-topBox{fill:#CEEFE6;stroke:#006A59}
+.ladder-art .ladder-topText{fill:#003E35}
+.ladder-art .ladder-topLevelBox{fill:#F4FFFC;stroke:#006A59}
+.ladder-art .ladder-topLevelText{fill:#003E35}
+.ladder-art .ladder-canvas{fill:#F8FAFC}
+.ladder-art .ladder-rail{stroke:#6686A6}
+.ladder-art .ladder-point{fill:#6686A6}
+}
+</style>
+  <rect class="ladder-canvas" width="972" height="1194" fill="#F8FAFC"/>
+  <rect class="ladder-frameBox" x="12" y="12" width="948" height="1170" rx="24" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+  <text class="ladder-frameText" x="486" y="63" font-size="30" font-weight="700" letter-spacing="2.9" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.9px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">THE LOOP LADDER</text>
+  <text class="ladder-frameText" x="486" y="101" font-size="21" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">Each level wraps the one below. Climb only when it is solid.</text>
+  <g transform="translate(32 124)">
+    <path class="ladder-rail" d="M 96 918 V 146" stroke-width="8" fill="none" stroke="#6686A6"/>
+    <path class="ladder-point" d="M 96 131 l 13 21 h -26 Z" fill="#6686A6"/>
+    <path class="ladder-rail" d="M 755 918 V 146" stroke-width="8" fill="none" stroke="#6686A6"/>
+    <path class="ladder-point" d="M 755 131 l 13 21 h -26 Z" fill="#6686A6"/>
+    <g id="ladder-rung-5">
+      <rect class="ladder-topBox" x="8" y="8" width="892" height="120" rx="16" stroke-width="2.5" fill="#CEEFE6" stroke="#006A59"/>
+      <rect class="ladder-topLevelBox" x="43" y="36" width="106" height="64" rx="13" stroke-width="2" fill="#F4FFFC" stroke="#006A59"/>
+      <text class="ladder-topLevelText" x="96" y="78" font-size="30" font-weight="700" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L5</text>
+      <text class="ladder-topText" x="397" y="60" font-size="26" font-weight="700" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Improvement</text>
+      <text class="ladder-topText" x="397" y="93" font-size="20" font-weight="400" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">A change to the harness itself</text>
+      <rect class="ladder-timeBox" x="645" y="42" width="220" height="52" rx="26" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+      <text class="ladder-timeText" x="755" y="75" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Weeks to months</text>
+    </g>
+    <g id="ladder-rung-4">
+      <rect class="ladder-rungBox" x="8" y="178" width="892" height="120" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+      <rect class="ladder-levelBox" x="43" y="206" width="106" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+      <text class="ladder-levelText" x="96" y="248" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L4</text>
+      <text class="ladder-rungText" x="397" y="230" font-size="26" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Triggered</text>
+      <text class="ladder-rungText" x="397" y="263" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">An event or a timer starts a run</text>
+      <rect class="ladder-timeBox" x="645" y="212" width="220" height="52" rx="26" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+      <text class="ladder-timeText" x="755" y="245" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Days to weeks</text>
+    </g>
+    <g id="ladder-rung-3">
+      <rect class="ladder-rungBox" x="8" y="348" width="892" height="120" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+      <rect class="ladder-levelBox" x="43" y="376" width="106" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+      <text class="ladder-levelText" x="96" y="418" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L3</text>
+      <text class="ladder-rungText" x="397" y="400" font-size="26" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Session</text>
+      <text class="ladder-rungText" x="397" y="433" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">A fresh start, same goal</text>
+      <rect class="ladder-timeBox" x="645" y="382" width="220" height="52" rx="26" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+      <text class="ladder-timeText" x="755" y="415" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Hours to days</text>
+    </g>
+    <g id="ladder-rung-2">
+      <rect class="ladder-rungBox" x="8" y="518" width="892" height="120" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+      <rect class="ladder-levelBox" x="43" y="546" width="106" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+      <text class="ladder-levelText" x="96" y="588" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L2</text>
+      <text class="ladder-rungText" x="397" y="570" font-size="26" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Evaluator</text>
+      <text class="ladder-rungText" x="397" y="603" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">A separate judge</text>
+      <rect class="ladder-timeBox" x="645" y="552" width="220" height="52" rx="26" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+      <text class="ladder-timeText" x="755" y="585" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Minutes to hours</text>
+    </g>
+    <g id="ladder-rung-1">
+      <rect class="ladder-rungBox" x="8" y="688" width="892" height="120" rx="16" stroke-width="2" fill="#EFF5FF" stroke="#285C99"/>
+      <rect class="ladder-levelBox" x="43" y="716" width="106" height="64" rx="13" stroke-width="2" fill="#FFFFFF" stroke="#285C99"/>
+      <text class="ladder-levelText" x="96" y="758" font-size="30" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L1</text>
+      <text class="ladder-rungText" x="397" y="740" font-size="26" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Verify</text>
+      <text class="ladder-rungText" x="397" y="773" font-size="20" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">A check the model can’t edit</text>
+      <rect class="ladder-timeBox" x="645" y="722" width="220" height="52" rx="26" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+      <text class="ladder-timeText" x="755" y="755" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Minutes</text>
+    </g>
+    <g id="ladder-rung-0">
+      <rect class="ladder-baseBox" x="8" y="858" width="892" height="120" rx="16" stroke-width="2" fill="#E3EAF2" stroke="#526780"/>
+      <rect class="ladder-baseLevelBox" x="43" y="886" width="106" height="64" rx="13" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+      <text class="ladder-baseLevelText" x="96" y="928" font-size="30" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:30px !important;font-weight:700 !important">L0</text>
+      <text class="ladder-baseText" x="397" y="910" font-size="26" font-weight="700" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:700 !important">Agent loop</text>
+      <text class="ladder-baseText" x="397" y="943" font-size="20" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:400 !important">Model → tool → result → model</text>
+      <rect class="ladder-timeBox" x="645" y="892" width="220" height="52" rx="26" stroke-width="1.7" fill="#FFFFFF" stroke="#526780"/>
+      <text class="ladder-timeText" x="755" y="925" font-size="20" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:20px !important;font-weight:600 !important">Seconds</text>
+    </g>
+  </g>
+  <text class="ladder-frameText" x="486" y="1151" font-size="21" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:21px !important;font-weight:400 !important">
+    <tspan font-weight="700" style="font-weight:700 !important">L0 comes free.</tspan> Everything above it is yours to build.</text>
+</svg>
