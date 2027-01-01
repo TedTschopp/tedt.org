@@ -238,8 +238,8 @@
         },
         "https://tedt.org/RFP-Response-Review/": {
           "state": "retry",
-          "attempts": 58,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 59,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tedt.org/Reprint-Accenture-to-exit-staff-who-cannot-be-retrained-for-age-of-AI/": {
           "state": "accepted",
@@ -774,8 +774,8 @@
         },
         "https://transformer-circuits.pub/2026/nla/index.html#introduction": {
           "state": "retry",
-          "attempts": 58,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 59,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -1337,18 +1337,18 @@
         },
         "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-4446.2000.00005.x": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://onlinelibrary.wiley.com/doi/10.1111/newe.12023": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/": {
           "state": "unsupported",
@@ -2003,8 +2003,8 @@
       "deliveries": {
         "https://fortune.com/2026/01/31/ai-agent-OpenClaw-clawdbot-openclaw-data-privacy-security-nightmare-moltbook-social-network/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://openclaw.ai/blog/introducing-openclaw": {
           "state": "unsupported",
@@ -2056,28 +2056,28 @@
         },
         "https://www.barrons.com/articles/cloudflare-stock-OpenClaw-viral-ai-bot-fdb3e77b?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.businessinsider.com/clawdbot-changes-name-OpenClaw-anthropic-trademark-2026-1?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.ft.com/content/078fe849-cc4f-43be-ab40-8bdd30c1187d?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.paloaltonetworks.com/blog/network-security/why-OpenClaw-may-signal-ai-crisis/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.reuters.com/business/cloudflare-surges-viral-ai-agent-buzz-lifts-expectations-2026-01-27/?utm_source=chatgpt.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.theverge.com/ai-artificial-intelligence/871006/social-network-facebook-for-ai-agents-moltbook-OpenClaw-openclaw": {
           "state": "unsupported",
@@ -2250,8 +2250,8 @@
         },
         "https://doi.org/10.1177/09500170211015067": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://en.wikipedia.org/wiki/Erik_Davis": {
           "state": "unsupported",
@@ -2259,8 +2259,8 @@
         },
         "https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tedt.org/Agents-Dont-Click/": {
           "state": "accepted",
@@ -2735,8 +2735,8 @@
         },
         "https://datacenters.atmeta.com/wp-content/uploads/2024/10/Denmark-Odense.pdf": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://doi.org/10.1016/j.joule.2026.102430": {
           "state": "unsupported",
@@ -3130,13 +3130,13 @@
         },
         "https://mbzuai.ac.ae/news/k2-an-open-source-model-that-delivers-frontier-capabilities/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://mbzuai.ac.ae/news/k2-think-v2-a-fully-sovereign-reasoning-model/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://mimo.mi.com/docs/en-US/news/latest/1000tps": {
           "state": "unsupported",
@@ -3226,8 +3226,8 @@
         },
         "https://www.axios.com/2026/07/09/meta-ai-spark-model-update-developer": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.minimax.io/blog/minimax-m3": {
           "state": "unsupported",
@@ -3235,8 +3235,8 @@
         },
         "https://www.spglobal.com/ratings/en/regulatory/article/creditweek-will-rising-capex-test-hyperscalers-credit-strength-s101685676": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.upstage.ai/blog/en/solar-pro-3-0323": {
           "state": "unsupported",
@@ -4061,8 +4061,8 @@
         },
         "https://tedt.org/Artisanal-Software-Craftsman/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tedt.org/Beyond-the-Light-Bulb/": {
           "state": "accepted",
@@ -4869,8 +4869,8 @@
         },
         "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -4985,8 +4985,8 @@
         },
         "https://nordvpn.com/blog/is-github-copilot-safe-to-use-at-work/#:~:text=,what%20they%20are%3A%20just%20suggestions": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tedt.org/AI-Engineer-Coach/": {
           "state": "accepted",
@@ -5490,13 +5490,13 @@
         },
         "https://venturebeat.com/ai/google-and-openais-coding-wins-at-university-competition-show-enterprise-ai": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://venturebeat.com/ai/openai-unveils-new-model-gpt-5-codex-optimized-for-agentic-coding": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://x.com/sama/status/1969835407421374910": {
           "state": "unsupported",
@@ -5934,8 +5934,8 @@
         },
         "https://www.businesswire.com/news/home/20251014317368/en/SUPERAGENT-AI-Launches-Suite-of-AI-Agents-to-Automate-the-Entire-Insurance-Sales-Funnel-From-First-Call-to-Final-Quote": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.cbinsights.com/research/report/ai-trends-q1-2025/": {
           "state": "unsupported",
@@ -5943,8 +5943,8 @@
         },
         "https://www.congress.gov/bill/119th-congress/house-bill/238": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.forbes.com/councils/forbestechcouncil/2025/05/19/intelligence-too-cheap-to-meter-positioning-for-the-future-of-ai/": {
           "state": "unsupported",
@@ -5960,8 +5960,8 @@
         },
         "https://www.wsj.com/opinion/the-robots-that-handle-your-amazon-orders-0eb2f6e7": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://x.com/dwarkesh_sp/status/1885357384866160762": {
           "state": "unsupported",
@@ -6276,8 +6276,8 @@
         },
         "https://tedt.org/prompts/Simulation-Creator.md": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://tools.tedt.org/inside-ai/": {
           "state": "unsupported",
@@ -10701,8 +10701,8 @@
         },
         "https://www.alvarezandmarsal.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.bain.com": {
           "state": "unsupported",
@@ -10718,8 +10718,8 @@
         },
         "https://www.ft.com/content/2b15601b-8d02-4abe-a789-7862874042be": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.linkedin.com/in/antonio-alvarez-iii-80090/": {
           "state": "unsupported",
@@ -10731,8 +10731,8 @@
         },
         "https://www.linkedin.com/in/marco-amitrano-b4155b19/?originalSubdomain=uk": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.linkedin.com/in/marksbunker/?originalSubdomain=uk": {
           "state": "unsupported",
@@ -10752,13 +10752,13 @@
         },
         "https://www.mckinsey.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.pwc.com": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www2.deloitte.com": {
           "state": "unsupported",
@@ -10854,8 +10854,8 @@
       "deliveries": {
         "https://americanhistory.si.edu/lighting/19thcent/consq19.htm": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/": {
           "state": "unsupported",
@@ -10871,8 +10871,8 @@
         },
         "https://jods.mitpress.mit.edu/pub/ageofentanglement/release/1": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/": {
           "state": "unsupported",
@@ -10940,13 +10940,13 @@
         },
         "https://www.metmuseum.org/exhibitions/listings/2012/printed-image-in-china": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/": {
           "state": "retry",
-          "attempts": 57,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 58,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction": {
           "state": "unsupported",
@@ -11092,8 +11092,8 @@
         },
         "https://doi.org/10.1093/qje/qjae044": {
           "state": "retry",
-          "attempts": 43,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 44,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://openai.com/index/sycophancy-in-gpt-4o/": {
           "state": "unsupported",
@@ -11333,13 +11333,13 @@
         },
         "https://www.loc.gov/item/97502309/": {
           "state": "retry",
-          "attempts": 30,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 31,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.nasdaq.com/videos/anthropic-pbc-rings-nasdaq-stock-market-opening-bell": {
           "state": "retry",
-          "attempts": 30,
-          "next_attempt": "2027-01-01T03:47:12+00:00"
+          "attempts": 31,
+          "next_attempt": "2027-01-02T06:36:40+00:00"
         },
         "https://www.withplayground.ai/research/robot-frontier-accelerating": {
           "state": "unsupported",
@@ -11950,8 +11950,8 @@
         },
         "https://kitfoxgames.medium.com/the-2025-nebula-award-for-best-game-writing-a-case-for-caves-of-qud-17a00794b809": {
           "state": "retry",
-          "attempts": 4,
-          "next_attempt": "2027-01-01T06:18:51+00:00"
+          "attempts": 5,
+          "next_attempt": "2027-01-01T22:36:40+00:00"
         },
         "https://media.tedt.org/files/00b1cda1c5b31145ebbd7a3841d61435463d7f741ca0811cc8c42f6852ace162.webp": {
           "state": "unsupported",
@@ -12870,44 +12870,44 @@
           "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Earth_Face": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Eater%27s_flesh": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Eaters%27_nectar_injector": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Elastyne_skin_suit": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Elder_Irudad": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Enigma_snail": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Entropy_cyst": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Flawless_crysteel_aegis": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Floating_glowsphere": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Folded_carbide_long_sword": {
-          "state": "pending",
-          "attempts": 0
+          "state": "unsupported",
+          "attempts": 1
         },
         "https://wiki.cavesofqud.com/wiki/Fullerite_flake_armor": {
           "state": "pending",
@@ -13254,6 +13254,323 @@
           "attempts": 0
         },
         "https://www.qudzoo.com/advice/reputation": {
+          "state": "pending",
+          "attempts": 0
+        }
+      }
+    },
+    "https://tedt.org/Harness-Loop-and-Graph/": {
+      "fingerprint": "b605199f081616fc4061db2d35d343461ac95f39787bff77cc047477be1b1227",
+      "targets": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+        "https://code.visualstudio.com/docs/agents/guides/fix-a-bug-with-agents",
+        "https://code.visualstudio.com/docs/agents/guides/test-code-with-ai",
+        "https://code.visualstudio.com/docs/agents/reference/custom-instructions-reference",
+        "https://code.visualstudio.com/docs/agents/run/agent-sandboxing",
+        "https://code.visualstudio.com/docs/agents/run/automations",
+        "https://code.visualstudio.com/docs/agents/run/subagents",
+        "https://code.visualstudio.com/updates/v1_151",
+        "https://csrc.nist.gov/glossary/term/least_privilege",
+        "https://cursor.com/blog/agent-swarm-model-economics",
+        "https://cursor.com/blog/scaling-agents",
+        "https://developer.apple.com/documentation/webkit/testing-with-webdriver-in-safari",
+        "https://developers.openai.com/api/docs/guides/cost-optimization/",
+        "https://developers.openai.com/api/docs/guides/evaluation-best-practices/",
+        "https://developers.openai.com/api/docs/guides/prompt-caching/",
+        "https://developers.openai.com/blog/eval-skills/",
+        "https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions",
+        "https://docs.github.com/en/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests",
+        "https://docs.github.com/en/copilot/how-tos/github-copilot-app/using-automations",
+        "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+        "https://docs.langchain.com/oss/python/langgraph/interrupts",
+        "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+        "https://ghuntley.com/ralph/",
+        "https://github.com/github/app/releases/tag/v1.8.0",
+        "https://learn.chatgpt.com/docs/agent-approvals-security",
+        "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+        "https://learn.chatgpt.com/docs/automations?surface=app",
+        "https://learn.chatgpt.com/docs/build-skills",
+        "https://learn.chatgpt.com/docs/changelog?date=2026-12-10",
+        "https://learn.chatgpt.com/docs/code-review?surface=app",
+        "https://learn.chatgpt.com/docs/non-interactive-mode",
+        "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+        "https://openai.com/index/unlocking-the-codex-harness/",
+        "https://resend.com/docs/dashboard/emails/idempotency-keys",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-01.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-02.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-03.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-04.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-05.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-06.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-07.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-08.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-09.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-10.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-11.svg",
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-12.svg",
+        "https://tools.tedt.org/inside-ai/",
+        "https://www.anthropic.com/research/building-effective-agents",
+        "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+        "https://www.anthropic.com/research/harness-design-long-running-apps",
+        "https://www.anthropic.com/research/multi-agent-research-system",
+        "https://www.langchain.com/blog/langgraph",
+        "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+        "https://www.w3.org/TR/owl-guide/",
+        "https://x.com/ericzakariasson/status/2127466884501029343",
+        "https://x.com/karpathy/status/1642598890573819905",
+        "https://x.com/karpathy/status/1937902205765607626",
+        "https://x.com/mattpocockuk/status/2122287575557706226",
+        "https://x.com/poteto/status/2129659058378453421",
+        "https://x.com/poteto/status/2129695258489590050"
+      ],
+      "deliveries": {
+        "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/docs/agents/guides/fix-a-bug-with-agents": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/docs/agents/guides/test-code-with-ai": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/docs/agents/reference/custom-instructions-reference": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/docs/agents/run/agent-sandboxing": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/docs/agents/run/automations": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/docs/agents/run/subagents": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://code.visualstudio.com/updates/v1_151": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://csrc.nist.gov/glossary/term/least_privilege": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://cursor.com/blog/agent-swarm-model-economics": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://cursor.com/blog/scaling-agents": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://developer.apple.com/documentation/webkit/testing-with-webdriver-in-safari": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://developers.openai.com/api/docs/guides/cost-optimization/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://developers.openai.com/api/docs/guides/evaluation-best-practices/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://developers.openai.com/api/docs/guides/prompt-caching/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://developers.openai.com/blog/eval-skills/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://docs.github.com/en/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://docs.github.com/en/copilot/how-tos/github-copilot-app/using-automations": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://docs.langchain.com/oss/python/langgraph/interrupts": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://genai.owasp.org/llmrisk/llm01-prompt-injection/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://ghuntley.com/ralph/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://github.com/github/app/releases/tag/v1.8.0": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/agent-approvals-security": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/agent-configuration/agents-md": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/automations?surface=app": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/build-skills": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/changelog?date=2026-12-10": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/code-review?surface=app": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://learn.chatgpt.com/docs/non-interactive-mode": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://openai.com/index/unlocking-the-codex-harness/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://resend.com/docs/dashboard/emails/idempotency-keys": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-01.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-02.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-03.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-04.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-05.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-06.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-07.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-08.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-09.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-10.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-11.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tedt.org/img/2026-12/harness-loop-and-graph/Figure-12.svg": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://tools.tedt.org/inside-ai/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.anthropic.com/research/building-effective-agents": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.anthropic.com/research/harness-design-long-running-apps": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.anthropic.com/research/multi-agent-research-system": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.langchain.com/blog/langgraph": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://www.w3.org/TR/owl-guide/": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://x.com/ericzakariasson/status/2127466884501029343": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://x.com/karpathy/status/1642598890573819905": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://x.com/karpathy/status/1937902205765607626": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://x.com/mattpocockuk/status/2122287575557706226": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://x.com/poteto/status/2129659058378453421": {
+          "state": "pending",
+          "attempts": 0
+        },
+        "https://x.com/poteto/status/2129695258489590050": {
           "state": "pending",
           "attempts": 0
         }
