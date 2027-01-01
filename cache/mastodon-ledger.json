@@ -12247,12 +12247,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "f3d868ecfe15b2534208d411628fb0ec39d8505ab7b7b941aa0c3ce71ef40492",
-        "kind": "archive",
-        "started_at": "2027-01-01T12:41:41Z"
-      },
+      "history": [
+        {
+          "created_at": "2027-01-01T12:42:07.309Z",
+          "id": "117886637002484297",
+          "url": "https://tschopp.net/@Ted/117886637002484297"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -12260,8 +12261,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Gamma-Moths-Blaash.md"
       ],
-      "state": "uncertain",
-      "title": "Gamma Moths «Blaash»"
+      "state": "published",
+      "status": {
+        "created_at": "2027-01-01T12:42:07.309Z",
+        "id": "117886637002484297",
+        "url": "https://tschopp.net/@Ted/117886637002484297"
+      },
+      "title": "Gamma Moths «Blaash»",
+      "verified_at": "2027-01-01T12:41:41Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Garf.html": {
       "aliases": [
@@ -29806,7 +29813,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2027-01-01T07:41:36.964Z",
+  "last_publication_at": "2027-01-01T12:42:07.309Z",
   "last_reconciliation_at": "2027-01-01T12:41:41Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 442,
@@ -32258,6 +32265,14 @@
       "kind": "archive",
       "operation": "a17e9728453462f37290ccf10c0681ed1ba96491266a70d45e5f8657443a4e55",
       "url": "https://tschopp.net/@Ted/117885455365850401"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Gamma-Moths-Blaash.html",
+      "created_at": "2027-01-01T12:42:07.309Z",
+      "id": "117886637002484297",
+      "kind": "archive",
+      "operation": "f3d868ecfe15b2534208d411628fb0ec39d8505ab7b7b941aa0c3ce71ef40492",
+      "url": "https://tschopp.net/@Ted/117886637002484297"
     }
   ],
   "run_count": 717,
