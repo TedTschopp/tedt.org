@@ -53,7 +53,7 @@ jobs:
           MENTION_ID: ${{ inputs.mention_id }}
         run: bundle exec ruby _code/indieweb.rb "$MODE" --id "$MENTION_ID"
       - name: Restore incoming rate-limit cooldown
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: cache/webmention-incoming.json
           key: ${{ runner.os }}-webmention-incoming-v1-${{ github.run_id }}-${{ github.run_attempt }}
@@ -90,7 +90,7 @@ jobs:
           gh workflow run deploy.yml --ref main --field indieweb_cache_only=true
       - name: Preserve incoming rate-limit cooldown
         if: always() && hashFiles('cache/webmention-incoming.json') != ''
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: cache/webmention-incoming.json
           key: ${{ runner.os }}-webmention-incoming-v1-${{ github.run_id }}-${{ github.run_attempt }}
