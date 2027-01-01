@@ -1,4 +1,7 @@
-.PHONY: build normalize validate_mastodon mastodon_check feed_check feed_diff legacy_check length_report recent_cache_check assessments_check call_to_action_alert_check category_title_font_check profile_render_check substack_check html_proofer_check proofer proofer_advisory a11y_check qa quality_gate all clean gw-export gw-diff docs-toc check-toc repo_guard
+.PHONY: build serve responsive-images normalize validate_mastodon mastodon_check feed_check feed_diff legacy_check length_report recent_cache_check assessments_check call_to_action_alert_check category_title_font_check profile_render_check substack_check html_proofer_check proofer proofer_advisory a11y_check qa quality_gate all clean gw-export gw-diff docs-toc check-toc repo_guard
+
+PYTHON ?= $(if $(wildcard .venv/bin/python3),.venv/bin/python3,python3)
+RESPONSIVE_IMAGES = $(PYTHON) _code/py/generate_responsive_images.py
 
 repo_guard:
 	ruby tests/repo_guard.rb
@@ -22,7 +25,15 @@ mastodon_check:
 	python3 -m unittest discover -s tests/mastodon -p 'test_*.py'
 	bundle exec ruby tests/check_mastodon_integration.rb
 
-build:
+responsive-images:
+	$(RESPONSIVE_IMAGES) --ensure
+	$(RESPONSIVE_IMAGES) --check
+	$(RESPONSIVE_IMAGES) --check-post-images
+
+serve: responsive-images
+	bundle exec jekyll serve
+
+build: responsive-images
 	bundle exec jekyll build --quiet
 	node _code/short-links/cli.mjs build _site
 	npm run build:folklore-search

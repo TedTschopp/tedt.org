@@ -1,0 +1,15 @@
+name: Prepare responsive images
+description: Synchronize the full WebP library and verify post references before Jekyll reads site data.
+runs:
+  using: composite
+  steps:
+    - name: Install WebP tools on Ubuntu
+      shell: bash
+      run: |
+        if ! command -v cwebp >/dev/null || ! /usr/bin/python3 -c 'from PIL import features; assert features.check("webp")'; then
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends python3-pil webp
+        fi
+    - name: Generate missing sizes and verify the manifest
+      shell: bash
+      run: make responsive-images PYTHON=/usr/bin/python3

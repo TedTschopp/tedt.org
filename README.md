@@ -340,7 +340,8 @@ To run the site locally:
 1. Install [Jekyll](https://jekyllrb.com/).
 2. Clone this repository.
 3. Run `bundle install` to install dependencies.
-4. Start the server with `bundle exec jekyll serve`.
+4. Install the [responsive image dependencies](#responsive-webp-images).
+5. Run `make serve` to prepare images and start the local server.
 
 ### Game Theory Playground
 
@@ -522,18 +523,35 @@ schema, manual modes, state branch, setup, and rollout.
 
 ## Responsive WebP Images
 
-Local WebP sources under `img/` and `RPG/` remain the canonical originals. Run
-the local generator after adding or changing one of those files:
+Add original WebPs under `img/` or `RPG/`. Before Jekyll reads site data,
+`make build`, `make serve`, the VS Code build tasks, and the Pages and IndieWeb
+workflows run `make responsive-images`. Run that target again if you add images
+while the server is running. Direct `bundle exec jekyll` commands bypass this step.
+
+Install Python 3 with Pillow and WebP support, plus the `cwebp` encoder from
+the WebP package (`brew install webp` on macOS). To use a local environment:
 
 ```bash
-python3 _code/py/generate_responsive_images.py --ensure-post-images
-python3 _code/py/generate_responsive_images.py --check-post-images
+python3 -m venv .venv
+.venv/bin/python3 -m pip install -r _code/py/requirements.txt
+make responsive-images
 ```
 
-These post-scoped commands inspect images referenced by `_posts/` and generate
-only missing, changed, or incomplete image sets. CI runs this incremental repair
-before Jekyll. The unscoped generator and `--check` mode remain available when
-the entire responsive-image library intentionally needs to be rebuilt.
+The target uses `.venv/bin/python3` when present. Set `PYTHON` to override it.
+The generator's `--ensure` mode scans both directories, excluding generated
+output. It repairs missing, unreadable, and incorrectly sized variants and
+rebuilds sizes when an original or encoder quality changes. It drops obsolete
+manifest entries and leaves original files and unused WebPs on disk. The
+`--check` and `--check-post-images` checks then validate the library and post
+references. A missing original referenced by a post stops the build.
+
+Include generated changes in local commits when practical. After a successful
+Pages deployment from `main`, a separate job commits any generated changes
+from that build to `main` and requests a verification deployment. The job
+accepts only the manifest and the generated WebPs it lists. It skips pull
+requests, unchanged builds, and revisions superseded on `main`. If the same
+revision still needs repairs after the bot commit, the workflow stops to
+prevent a loop.
 
 The generator uses Pillow and `cwebp` to create 480, 768, 1200, and 1456 pixel
 variants without upscaling. Generated files live under

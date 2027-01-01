@@ -6,13 +6,14 @@ The original public files under ``img/`` and ``RPG/`` are always retained and re
 ``img/generated/responsive/`` and their intrinsic dimensions are recorded in
 ``_data/responsive_images.json`` for Liquid templates and the content filter.
 
-Requirements: Pillow with WebP support and the local ``cwebp`` executable.
+Requirements: Pillow with WebP support, plus ``cwebp`` when encoding variants.
 
 Usage:
-  python3 _code/py/generate_responsive_images.py
+  python3 _code/py/generate_responsive_images.py --ensure
   python3 _code/py/generate_responsive_images.py --check
   python3 _code/py/generate_responsive_images.py --check-post-images
   python3 _code/py/generate_responsive_images.py --ensure-post-images
+  python3 _code/py/generate_responsive_images.py  # re-encode every variant
 """
 
 from __future__ import annotations
@@ -97,7 +98,7 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def make_variant(cwebp: str, source: Path, destination: Path, width: int) -> None:
+def make_variant(cwebp: str, source: Path, destination: Path, width: int, height: int) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(
         prefix=f".{destination.stem}-", suffix=".webp", dir=destination.parent, delete=False
@@ -122,13 +123,19 @@ def make_variant(cwebp: str, source: Path, destination: Path, width: int) -> Non
             ],
             check=True,
         )
+        actual = dimensions(temporary_path)
+        if actual != (width, height):
+            raise RuntimeError(
+                f"unexpected dimensions for {destination}: {actual}; expected {(width, height)}"
+            )
+        temporary_path.chmod(0o644)
         temporary_path.replace(destination)
     finally:
         temporary_path.unlink(missing_ok=True)
 
 
-def image_manifest_entry(cwebp: str | None, source: Path, generate: bool) -> dict:
-    """Return manifest metadata for one source, optionally creating its variants."""
+def image_manifest_entry(source: Path) -> dict:
+    """Derive the complete candidate list from the original, never the old manifest."""
     source_width, source_height = dimensions(source)
     candidates: list[dict[str, int | str]] = []
 
@@ -139,16 +146,6 @@ def image_manifest_entry(cwebp: str | None, source: Path, generate: bool) -> dic
         # When one resize dimension is zero, cwebp preserves aspect ratio
         # and rounds the inferred dimension upward to a whole pixel.
         target_height = (source_height * target_width + source_width - 1) // source_width
-        if generate:
-            if cwebp is None:
-                raise RuntimeError("cwebp is required to generate variants")
-            make_variant(cwebp, source, target, target_width)
-            actual_width, actual_height = dimensions(target)
-            if (actual_width, actual_height) != (target_width, target_height):
-                raise RuntimeError(
-                    f"unexpected dimensions for {target}: "
-                    f"{actual_width}x{actual_height}; expected {target_width}x{target_height}"
-                )
         candidates.append(
             {"path": url_for(target), "width": target_width, "height": target_height}
         )
@@ -166,24 +163,21 @@ def image_manifest_entry(cwebp: str | None, source: Path, generate: bool) -> dic
     }
 
 
-def expected_manifest(cwebp: str | None, generate: bool) -> tuple[dict, int]:
-    images: dict[str, dict] = {}
-    generated = 0
+def empty_manifest() -> dict:
+    return {
+        "schema_version": 1,
+        "target_widths": list(TARGET_WIDTHS),
+        "quality": WEBP_QUALITY,
+        "images": {},
+    }
 
+
+def expected_manifest() -> dict:
+    manifest = empty_manifest()
     for source in source_images():
-        metadata = image_manifest_entry(cwebp, source, generate)
-        images[url_for(source)] = metadata
-        generated += len(metadata["variants"]) - 1
-
-    return (
-        {
-            "schema_version": 1,
-            "target_widths": list(TARGET_WIDTHS),
-            "quality": WEBP_QUALITY,
-            "images": images,
-        },
-        generated,
-    )
+        entry = image_manifest_entry(source)
+        manifest["images"][entry["src"]] = entry
+    return manifest
 
 
 def scalar_value(raw_value: str) -> str:
@@ -261,13 +255,77 @@ def post_image_sources() -> list[Path]:
 def load_manifest() -> dict:
     """Load the existing manifest without recomputing the full image library."""
     if not MANIFEST_PATH.is_file():
-        return {
-            "schema_version": 1,
-            "target_widths": list(TARGET_WIDTHS),
-            "quality": WEBP_QUALITY,
-            "images": {},
-        }
-    return json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        return empty_manifest()
+    data = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or not isinstance(data.get("images"), dict):
+        raise ValueError("invalid responsive image manifest")
+    return data
+
+
+def write_manifest(manifest: dict) -> None:
+    """Publish the complete manifest only after all required encodes succeed."""
+    MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(
+        dir=MANIFEST_PATH.parent, prefix=".responsive-", delete=False
+    ) as temporary:
+        path = Path(temporary.name)
+    try:
+        path.write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+            encoding="utf-8",
+        )
+        path.chmod(0o644)
+        path.replace(MANIFEST_PATH)
+    finally:
+        path.unlink(missing_ok=True)
+
+
+def variant_error(variant: dict) -> str | None:
+    path = ROOT / variant["path"].lstrip("/")
+    if not path.is_file():
+        return f"missing variant: {variant['path']}"
+    try:
+        actual = dimensions(path)
+    except (OSError, ValueError, SyntaxError):
+        return f"unreadable variant: {variant['path']}"
+    if actual != (variant["width"], variant["height"]):
+        return f"incorrect variant dimensions: {variant['path']}"
+    return None
+
+
+def generate_variants(entry: dict, cwebp: str | None, *, force: bool) -> int:
+    """Only use paths freshly derived from a source under a public root."""
+    source = ROOT / entry["src"].lstrip("/")
+    count = 0
+    for variant in entry["variants"][:-1]:
+        if not force and variant_error(variant) is None:
+            continue
+        if not cwebp:
+            raise RuntimeError(f"install cwebp to generate {variant['path']}")
+        width = variant["width"]
+        make_variant(cwebp, source, variant_path(source, width), width, variant["height"])
+        count += 1
+    return count
+
+
+def sync_library(expected: dict, cwebp: str | None, *, force: bool = False) -> int:
+    """Reconcile the entire library while retaining valid, unchanged variants."""
+    try:
+        previous = load_manifest()
+    except ValueError:
+        # No reliable source hashes remain. Rebuild from originals.
+        previous = empty_manifest()
+        force = True
+
+    force = force or previous.get("quality") != expected["quality"]
+    generated = 0
+    for key, entry in expected["images"].items():
+        old = previous["images"].get(key)
+        changed = not isinstance(old, dict) or old.get("source_sha256") != entry["source_sha256"]
+        generated += generate_variants(entry, cwebp, force=force or changed)
+    if force or previous != expected or not MANIFEST_PATH.is_file():
+        write_manifest(expected)
+    return generated
 
 
 def post_images_requiring_ensure(manifest: dict | None = None) -> list[Path]:
@@ -295,15 +353,13 @@ def ensure_post_images(cwebp: str) -> int:
 
     images = manifest.setdefault("images", {})
     for source in pending:
-        images[url_for(source)] = image_manifest_entry(cwebp, source, generate=True)
+        entry = image_manifest_entry(source)
+        generate_variants(entry, cwebp, force=True)
+        images[entry["src"]] = entry
     manifest["schema_version"] = 1
     manifest["target_widths"] = list(TARGET_WIDTHS)
     manifest["quality"] = WEBP_QUALITY
-    MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST_PATH.write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
-    )
+    write_manifest(manifest)
     return len(pending)
 
 
@@ -320,18 +376,18 @@ def validate_manifest(expected: dict) -> list[str]:
 
     for image in expected["images"].values():
         for variant in image["variants"][:-1]:
-            variant_file = ROOT / str(variant["path"]).lstrip("/")
-            if not variant_file.exists():
-                errors.append(f"missing variant: {variant['path']}")
-                continue
-            if dimensions(variant_file) != (variant["width"], variant["height"]):
-                errors.append(f"incorrect variant dimensions: {variant['path']}")
+            error = variant_error(variant)
+            if error:
+                errors.append(error)
     return errors
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--ensure", action="store_true", help="repair the full library and synchronize the manifest"
+    )
     mode.add_argument(
         "--check", action="store_true", help="validate the manifest and generated files"
     )
@@ -371,37 +427,23 @@ def main() -> int:
             print(f"Ensured responsive variants for {generated} post image source(s)")
             return 0
 
-        pillow_modules()
-    except (FileNotFoundError, json.JSONDecodeError, RuntimeError, ValueError) as error:
-        print(f"ERROR: {error}", file=sys.stderr)
-        return 1
-
-    cwebp = shutil.which("cwebp")
-    if not args.check and not cwebp:
-        print("ERROR: cwebp is not installed or not on PATH", file=sys.stderr)
-        return 1
-
-    expected, generated = expected_manifest(cwebp, generate=not args.check)
-    if args.check:
-        errors = validate_manifest(expected)
-        if errors:
+        expected = expected_manifest()
+        if args.check:
+            errors = validate_manifest(expected)
             for error in errors:
                 print(f"ERROR: {error}", file=sys.stderr)
-            return 1
-        variants = sum(len(image["variants"]) - 1 for image in expected["images"].values())
-        print(f"OK: {len(expected['images'])} WebP sources and {variants} generated variants")
-        return 0
+            if errors:
+                return 1
+            variants = sum(len(image["variants"]) - 1 for image in expected["images"].values())
+            print(f"OK: {len(expected['images'])} WebP sources and {variants} generated variants")
+            return 0
 
-    MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST_PATH.write_text(
-        json.dumps(expected, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
-    )
-    print(
-        f"Wrote {MANIFEST_PATH.relative_to(ROOT)} for {len(expected['images'])} sources; "
-        f"generated {generated} variants without modifying originals."
-    )
-    return 0
+        generated = sync_library(expected, shutil.which("cwebp"), force=not args.ensure)
+        print(f"Synced {len(expected['images'])} WebP sources; generated {generated} variants.")
+        return 0
+    except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as error:
+        print(f"ERROR: {error}", file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":
