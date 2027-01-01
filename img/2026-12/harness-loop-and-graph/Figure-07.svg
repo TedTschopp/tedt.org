@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="920" viewBox="0 0 1920 920" role="img" aria-labelledby="fig07-title" class="fig07-art" aria-describedby="fig07-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig07-title">Four agent graph shapes</title>
+  <desc id="fig07-desc">A chain runs three steps in order. A router logs one choice among Bug, Docs, and Stop. Safari, unit tests, lint and type checking run in parallel. All four must pass on one revision. In a cycle, a failed check returns to Fix if another attempt is allowed and a passing check advances to Review.</desc>
+  <style type="text/css">
+.fig07-art .fig07-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig07-art .fig07-frameText{fill:#12263A}
+.fig07-art .fig07-panelBox{fill:#EFF5FF;stroke:#285C99}
+.fig07-art .fig07-panelText{fill:#112E52}
+.fig07-art .fig07-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig07-art .fig07-stepText{fill:#112E52}
+.fig07-art .fig07-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig07-art .fig07-focusText{fill:#003E35}
+.fig07-art .fig07-haltBox{fill:#E3EAF2;stroke:#526780}
+.fig07-art .fig07-haltText{fill:#12263A}
+.fig07-art .fig07-canvas{fill:#F8FAFC}
+.fig07-art .fig07-good{stroke:#006A59}
+.fig07-art .fig07-goodText{fill:#006A59}
+.fig07-art .fig07-bad{stroke:#A5303F}
+.fig07-art .fig07-badText{fill:#A5303F}
+.fig07-art .fig07-wire{stroke:#365C80}
+.fig07-art .fig07-wireText{fill:#365C80}
+@media (prefers-color-scheme: dark) {
+.fig07-art .fig07-frameBox{fill:#141E2B;stroke:#92A8C0}
+.fig07-art .fig07-frameText{fill:#F1F6FF}
+.fig07-art .fig07-panelBox{fill:#102541;stroke:#81B9FC}
+.fig07-art .fig07-panelText{fill:#C7E2FF}
+.fig07-art .fig07-stepBox{fill:#183A61;stroke:#88C2FF}
+.fig07-art .fig07-stepText{fill:#FFFFFF}
+.fig07-art .fig07-focusBox{fill:#114D44;stroke:#65E8CC}
+.fig07-art .fig07-focusText{fill:#F4FFFB}
+.fig07-art .fig07-haltBox{fill:#202F42;stroke:#96B0CA}
+.fig07-art .fig07-haltText{fill:#F8FBFF}
+.fig07-art .fig07-canvas{fill:#0D141F}
+.fig07-art .fig07-good{stroke:#65E8CC}
+.fig07-art .fig07-goodText{fill:#65E8CC}
+.fig07-art .fig07-bad{stroke:#FF9595}
+.fig07-art .fig07-badText{fill:#FF9595}
+.fig07-art .fig07-wire{stroke:#C3E2FF}
+.fig07-art .fig07-wireText{fill:#C3E2FF}
+}
+@media print {
+.fig07-art .fig07-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig07-art .fig07-frameText{fill:#12263A}
+.fig07-art .fig07-panelBox{fill:#EFF5FF;stroke:#285C99}
+.fig07-art .fig07-panelText{fill:#112E52}
+.fig07-art .fig07-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig07-art .fig07-stepText{fill:#112E52}
+.fig07-art .fig07-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig07-art .fig07-focusText{fill:#003E35}
+.fig07-art .fig07-haltBox{fill:#E3EAF2;stroke:#526780}
+.fig07-art .fig07-haltText{fill:#12263A}
+.fig07-art .fig07-canvas{fill:#F8FAFC}
+.fig07-art .fig07-good{stroke:#006A59}
+.fig07-art .fig07-goodText{fill:#006A59}
+.fig07-art .fig07-bad{stroke:#A5303F}
+.fig07-art .fig07-badText{fill:#A5303F}
+.fig07-art .fig07-wire{stroke:#365C80}
+.fig07-art .fig07-wireText{fill:#365C80}
+}
+</style>
+  <rect class="fig07-canvas" width="1920" height="920" fill="#F8FAFC"/>
+  <rect class="fig07-frameBox" x="13" y="13" width="1894" height="894" rx="25" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+  <text class="fig07-frameText" x="960" y="71" font-size="37" font-weight="700" letter-spacing="3.4" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:3.4px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">FOUR AGENT GRAPH SHAPES</text>
+  <text class="fig07-frameText" x="960" y="112" font-size="27" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:400 !important">Follow the report ticket through these four shapes.</text>
+  <rect class="fig07-panelBox" x="46" y="150" width="442" height="650" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig07-panelText" x="267" y="205" font-size="27" font-weight="700" letter-spacing="2.9" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.9px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">CHAIN</text>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 77 230 h 380" stroke="#365C80"/>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 77 723 h 380" stroke="#365C80"/>
+  <text class="fig07-panelText" x="267" y="771" font-size="24" font-weight="500" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">Each step uses the last result.</text>
+  <rect class="fig07-panelBox" x="508" y="150" width="442" height="650" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig07-panelText" x="729" y="205" font-size="27" font-weight="700" letter-spacing="2.9" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.9px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">ROUTER</text>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 539 230 h 380" stroke="#365C80"/>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 539 723 h 380" stroke="#365C80"/>
+  <text class="fig07-panelText" x="729" y="771" font-size="24" font-weight="500" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">Route each input</text>
+  <rect class="fig07-panelBox" x="970" y="150" width="442" height="650" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig07-panelText" x="1191" y="205" font-size="27" font-weight="700" letter-spacing="2.9" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.9px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">FAN-OUT · JOIN</text>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 1001 230 h 380" stroke="#365C80"/>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 1001 723 h 380" stroke="#365C80"/>
+  <text class="fig07-panelText" x="1191" y="771" font-size="24" font-weight="500" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">Join all four results</text>
+  <rect class="fig07-panelBox" x="1432" y="150" width="442" height="650" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig07-panelText" x="1653" y="205" font-size="27" font-weight="700" letter-spacing="2.9" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.9px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">CYCLE</text>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 1463 230 h 380" stroke="#365C80"/>
+  <path class="fig07-wire" opacity=".35" stroke-width="1.5" d="M 1463 723 h 380" stroke="#365C80"/>
+  <text class="fig07-panelText" x="1653" y="771" font-size="24" font-weight="500" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">Retry within the limit</text>
+  <g id="fig07-Reproduce">
+    <rect class="fig07-stepBox" x="151" y="273" width="232" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="267" y="323" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Reproduce</text>
+  </g>
+  <g id="fig07-ChainFix">
+    <rect class="fig07-stepBox" x="151" y="437" width="232" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="267" y="487" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Fix</text>
+  </g>
+  <g id="fig07-ChainVerify">
+    <rect class="fig07-stepBox" x="151" y="601" width="232" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="267" y="651" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Verify</text>
+  </g>
+  <path class="fig07-wire" d="M 267 355 V 421" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 267 433 l -8 -15 h 16 Z" fill="#365C80"/>
+  <path class="fig07-wire" d="M 267 519 V 585" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 267 597 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig07-Triage">
+    <rect class="fig07-stepBox" x="612" y="266" width="234" height="94" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="729" y="309" font-size="29" font-weight="700" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:700 !important">Triage</text>
+    <text class="fig07-stepText" x="729" y="339" font-size="23" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:400 !important">Choose one path</text>
+  </g>
+  <path class="fig07-wire" d="M 729 362 V 419 M 594 419 h 270" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <rect class="fig07-wireText" x="724" y="414" width="10" height="10" rx="1" fill="#365C80"/>
+  <g id="fig07-Bug">
+    <rect class="fig07-stepBox" x="536" y="481" width="116" height="74" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="594" y="527" font-size="24" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Bug</text>
+  </g>
+  <path class="fig07-wire" d="M 594 419 V 465" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 594 477 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig07-Docs">
+    <rect class="fig07-stepBox" x="671" y="481" width="116" height="74" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="729" y="527" font-size="24" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Docs</text>
+  </g>
+  <path class="fig07-wire" d="M 729 419 V 465" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 729 477 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig07-Halt">
+    <rect class="fig07-haltBox" x="806" y="481" width="116" height="74" rx="14" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig07-haltText" x="864" y="527" font-size="24" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Stop</text>
+  </g>
+  <path class="fig07-wire" d="M 864 419 V 465" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 864 477 l -8 -15 h 16 Z" fill="#365C80"/>
+  <text class="fig07-panelText" x="729" y="649" font-size="24" font-weight="500" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:500 !important">Each choice is logged.</text>
+  <g id="fig07-Split">
+    <rect class="fig07-stepBox" x="1083" y="273" width="216" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1191" y="323" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Split</text>
+  </g>
+  <path class="fig07-wire" d="M 1191 355 V 399 M 1041 399 h 300" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <rect class="fig07-wireText" x="1186" y="394" width="10" height="10" rx="1" fill="#365C80"/>
+  <g id="fig07-E2E">
+    <rect class="fig07-stepBox" x="996.5" y="440" width="89" height="74" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1041" y="486" font-size="24" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Safari</text>
+  </g>
+  <path class="fig07-wire" d="M 1041 399 V 424" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 1041 436 l -8 -15 h 16 Z" fill="#365C80"/>
+  <path class="fig07-wire" d="M 1041 516 V 558" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <g id="fig07-Unit">
+    <rect class="fig07-stepBox" x="1096.5" y="440" width="89" height="74" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1141" y="486" font-size="24" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Unit</text>
+  </g>
+  <path class="fig07-wire" d="M 1141 399 V 424" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 1141 436 l -8 -15 h 16 Z" fill="#365C80"/>
+  <path class="fig07-wire" d="M 1141 516 V 558" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <g id="fig07-Lint">
+    <rect class="fig07-stepBox" x="1196.5" y="440" width="89" height="74" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1241" y="486" font-size="24" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Lint</text>
+  </g>
+  <path class="fig07-wire" d="M 1241 399 V 424" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 1241 436 l -8 -15 h 16 Z" fill="#365C80"/>
+  <path class="fig07-wire" d="M 1241 516 V 558" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <g id="fig07-Types">
+    <rect class="fig07-stepBox" x="1296.5" y="440" width="89" height="74" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1341" y="486" font-size="24" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:24px !important;font-weight:600 !important">Types</text>
+  </g>
+  <path class="fig07-wire" d="M 1341 399 V 424" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 1341 436 l -8 -15 h 16 Z" fill="#365C80"/>
+  <path class="fig07-wire" d="M 1341 516 V 558" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wire" d="M 1041 558 h 300" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <rect class="fig07-wireText" x="1186" y="553" width="10" height="10" rx="1" fill="#365C80"/>
+  <path class="fig07-wire" d="M 1191 558 V 585" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 1191 597 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig07-JoinAll">
+    <rect class="fig07-stepBox" x="1075" y="601" width="232" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1191" y="651" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Join · ALL</text>
+  </g>
+  <g id="fig07-CycleFix">
+    <rect class="fig07-stepBox" x="1551" y="273" width="204" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1653" y="323" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Fix</text>
+  </g>
+  <g id="fig07-Check">
+    <rect class="fig07-focusBox" x="1542" y="429" width="222" height="96" rx="14" stroke-width="3" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig07-focusText" x="1653" y="473" font-size="29" font-weight="700" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:700 !important">Verify</text>
+    <text class="fig07-focusText" x="1653" y="503" font-size="23" font-weight="400" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:23px !important;font-weight:400 !important">Code runs it</text>
+  </g>
+  <g id="fig07-Review">
+    <rect class="fig07-stepBox" x="1551" y="601" width="204" height="80" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig07-stepText" x="1653" y="651" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Review</text>
+  </g>
+  <path class="fig07-wire" d="M 1653 355 V 413" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig07-wireText" d="M 1653 425 l -8 -15 h 16 Z" fill="#365C80"/>
+  <path class="fig07-bad" d="M 1766 477 H 1843 V 313 H 1770" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#A5303F"/>
+  <path class="fig07-badText" d="M 1759 313 l 15 -8 v16 Z" fill="#A5303F"/>
+  <text class="fig07-badText" x="1792" y="404" font-size="20" font-weight="700" letter-spacing="1.4" fill="#A5303F" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:1.4px !important;text-transform:none !important;font-size:20px !important;font-weight:700 !important">RED</text>
+  <path class="fig07-good" d="M 1653 527 V 585" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#006A59"/>
+  <path class="fig07-goodText" d="M 1653 597 l -8 -15 h 16 Z" fill="#006A59"/>
+  <text class="fig07-goodText" x="1589" y="570" font-size="20" font-weight="700" letter-spacing="1.4" fill="#006A59" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:1.4px !important;text-transform:none !important;font-size:20px !important;font-weight:700 !important">GREEN</text>
+  <text class="fig07-frameText" x="960" y="866" font-size="29" font-weight="400" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:400 !important">
+    <tspan font-weight="700" style="font-weight:700 !important">The Safari ticket uses all four.</tspan> Route, fan out, cycle, chain.</text>
+</svg>

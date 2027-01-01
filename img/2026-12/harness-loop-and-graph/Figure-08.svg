@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="884" viewBox="0 0 1920 884" role="img" aria-labelledby="fig08-title" class="fig08-art" aria-describedby="fig08-desc" xml:lang="en" style="display:block;max-width:100%;height:auto" preserveAspectRatio="xMidYMid meet">
+  <title id="fig08-title">Four ways to run many agents on one codebase</title>
+  <desc id="fig08-desc">Four agents contend for a lock held by A2. Optimistic agents merge later. A hierarchy sends work from a planner to three workers and then to a judge. In a swarm, one planner delegates specifications to twelve workers, each with a clean context. Six solid arrows connect the planner to W1 through W6. Six dashed arrows connect it to W7 through W12.</desc>
+  <style type="text/css">
+.fig08-art .fig08-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig08-art .fig08-frameText{fill:#12263A}
+.fig08-art .fig08-panelBox{fill:#EFF5FF;stroke:#285C99}
+.fig08-art .fig08-panelText{fill:#112E52}
+.fig08-art .fig08-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig08-art .fig08-stepText{fill:#112E52}
+.fig08-art .fig08-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig08-art .fig08-focusText{fill:#003E35}
+.fig08-art .fig08-haltBox{fill:#E3EAF2;stroke:#526780}
+.fig08-art .fig08-haltText{fill:#12263A}
+.fig08-art .fig08-canvas{fill:#F8FAFC}
+.fig08-art .fig08-good{stroke:#006A59}
+.fig08-art .fig08-goodText{fill:#006A59}
+.fig08-art .fig08-bad{stroke:#A5303F}
+.fig08-art .fig08-badText{fill:#A5303F}
+.fig08-art .fig08-wire{stroke:#365C80}
+.fig08-art .fig08-wireText{fill:#365C80}
+.fig08-art .fig08-secondary{stroke:#526780}
+.fig08-art .fig08-secondaryText{fill:#526780}
+@media (prefers-color-scheme: dark) {
+.fig08-art .fig08-frameBox{fill:#141E2B;stroke:#92A8C0}
+.fig08-art .fig08-frameText{fill:#F1F6FF}
+.fig08-art .fig08-panelBox{fill:#102541;stroke:#81B9FC}
+.fig08-art .fig08-panelText{fill:#C7E2FF}
+.fig08-art .fig08-stepBox{fill:#183A61;stroke:#88C2FF}
+.fig08-art .fig08-stepText{fill:#FFFFFF}
+.fig08-art .fig08-focusBox{fill:#114D44;stroke:#65E8CC}
+.fig08-art .fig08-focusText{fill:#F4FFFB}
+.fig08-art .fig08-haltBox{fill:#202F42;stroke:#96B0CA}
+.fig08-art .fig08-haltText{fill:#F8FBFF}
+.fig08-art .fig08-canvas{fill:#0D141F}
+.fig08-art .fig08-good{stroke:#65E8CC}
+.fig08-art .fig08-goodText{fill:#65E8CC}
+.fig08-art .fig08-bad{stroke:#96B0CA}
+.fig08-art .fig08-badText{fill:#96B0CA}
+.fig08-art .fig08-wire{stroke:#C3E2FF}
+.fig08-art .fig08-wireText{fill:#C3E2FF}
+.fig08-art .fig08-secondary{stroke:#A9BFD8}
+.fig08-art .fig08-secondaryText{fill:#A9BFD8}
+}
+@media print {
+.fig08-art .fig08-frameBox{fill:#F8FAFC;stroke:#526780}
+.fig08-art .fig08-frameText{fill:#12263A}
+.fig08-art .fig08-panelBox{fill:#EFF5FF;stroke:#285C99}
+.fig08-art .fig08-panelText{fill:#112E52}
+.fig08-art .fig08-stepBox{fill:#FFFFFF;stroke:#285C99}
+.fig08-art .fig08-stepText{fill:#112E52}
+.fig08-art .fig08-focusBox{fill:#CEEFE6;stroke:#006A59}
+.fig08-art .fig08-focusText{fill:#003E35}
+.fig08-art .fig08-haltBox{fill:#E3EAF2;stroke:#526780}
+.fig08-art .fig08-haltText{fill:#12263A}
+.fig08-art .fig08-canvas{fill:#F8FAFC}
+.fig08-art .fig08-good{stroke:#006A59}
+.fig08-art .fig08-goodText{fill:#006A59}
+.fig08-art .fig08-bad{stroke:#A5303F}
+.fig08-art .fig08-badText{fill:#A5303F}
+.fig08-art .fig08-wire{stroke:#365C80}
+.fig08-art .fig08-wireText{fill:#365C80}
+.fig08-art .fig08-secondary{stroke:#526780}
+.fig08-art .fig08-secondaryText{fill:#526780}
+}
+</style>
+  <rect class="fig08-canvas" width="1920" height="884" fill="#F8FAFC"/>
+  <rect class="fig08-frameBox" x="13" y="13" width="1894" height="858" rx="25" stroke-width="2" fill="#F8FAFC" stroke="#526780"/>
+  <text class="fig08-frameText" x="960" y="71" font-size="37" font-weight="700" letter-spacing="3.5" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:3.5px !important;text-transform:none !important;font-size:37px !important;font-weight:700 !important">HOW MUCH STRUCTURE?</text>
+  <text class="fig08-frameText" x="960" y="112" font-size="27" font-weight="400" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:400 !important">Four ways to run many agents on one codebase.</text>
+  <rect class="fig08-panelBox" x="46" y="150" width="442" height="592" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig08-panelText" x="267" y="204" font-size="27" font-weight="700" letter-spacing="2.3" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.3px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">1 · LOCKS</text>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 77 230 h 380" stroke="#365C80"/>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 77 667 h 380" stroke="#365C80"/>
+  <text class="fig08-panelText" x="267" y="634" font-size="25" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">Everyone waits</text>
+  <text class="fig08-panelText" x="267" y="712" font-size="25" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">20 agents at the speed of 2–3</text>
+  <rect class="fig08-panelBox" x="508" y="150" width="442" height="592" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig08-panelText" x="729" y="204" font-size="27" font-weight="700" letter-spacing="2.3" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.3px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">2 · OPTIMISTIC</text>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 539 230 h 380" stroke="#365C80"/>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 539 667 h 380" stroke="#365C80"/>
+  <text class="fig08-panelText" x="729" y="634" font-size="25" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">Nobody owns the hard part</text>
+  <text class="fig08-panelText" x="729" y="712" font-size="25" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Agents avoid risky changes</text>
+  <rect class="fig08-panelBox" x="970" y="150" width="442" height="592" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig08-panelText" x="1191" y="204" font-size="27" font-weight="700" letter-spacing="2.3" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.3px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">3 · HIERARCHY</text>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 1001 230 h 380" stroke="#365C80"/>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 1001 667 h 380" stroke="#365C80"/>
+  <text class="fig08-panelText" x="1191" y="634" font-size="25" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">A cycle per round</text>
+  <text class="fig08-panelText" x="1191" y="712" font-size="25" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">Planner · workers · judge</text>
+  <rect class="fig08-panelBox" x="1432" y="150" width="442" height="592" rx="20" stroke-width="2.5" fill="#EFF5FF" stroke="#285C99"/>
+  <text class="fig08-panelText" x="1653" y="204" font-size="27" font-weight="700" letter-spacing="2.3" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:2.3px !important;text-transform:none !important;font-size:27px !important;font-weight:700 !important">4 · SWARM</text>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 1463 230 h 380" stroke="#365C80"/>
+  <path class="fig08-wire" opacity=".35" stroke-width="1.5" d="M 1463 667 h 380" stroke="#365C80"/>
+  <text class="fig08-panelText" x="1653" y="634" font-size="25" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:600 !important">Clean context per node</text>
+  <text class="fig08-panelText" x="1653" y="712" font-size="25" font-weight="400" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:25px !important;font-weight:400 !important">The spec is the unit of work</text>
+  <g id="fig08-L1">
+    <rect class="fig08-stepBox" x="90.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="126" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A1</text>
+  </g>
+  <g id="fig08-to-lock-1">
+    <path class="fig08-wire" d="M 126 356 L 198.89836719874714 495.25457323863236" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" transform="translate(204 505) rotate(-27.631604714550914)" d="M 0 0 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-L2">
+    <rect class="fig08-focusBox" x="184.5" y="298" width="71" height="56" rx="10" stroke-width="3" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig08-focusText" x="220" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A2</text>
+  </g>
+  <g id="fig08-to-lock-2">
+    <path class="fig08-wire" d="M 220 356 L 244.1091089900605 494.16373998150056" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" transform="translate(246 505) rotate(-9.898259944152525)" d="M 0 0 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-L3">
+    <rect class="fig08-stepBox" x="278.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="314" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A3</text>
+  </g>
+  <g id="fig08-to-lock-3">
+    <path class="fig08-wire" d="M 314 356 L 289.8908910099395 494.16373998150056" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" transform="translate(288 505) rotate(9.898259944152525)" d="M 0 0 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-L4">
+    <rect class="fig08-stepBox" x="372.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="408" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A4</text>
+  </g>
+  <g id="fig08-to-lock-4">
+    <path class="fig08-wire" d="M 408 356 L 335.1016328012529 495.25457323863236" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" transform="translate(330 505) rotate(27.631604714550914)" d="M 0 0 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-Lock">
+    <rect class="fig08-stepBox" x="173" y="507" width="188" height="76" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="267" y="555" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Lock</text>
+  </g>
+  <g id="fig08-O1">
+    <rect class="fig08-stepBox" x="552.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="588" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A1</text>
+  </g>
+  <path class="fig08-wire" d="M 588 356 V 491" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 588 503 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-O2">
+    <rect class="fig08-stepBox" x="646.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="682" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A2</text>
+  </g>
+  <path class="fig08-wire" d="M 682 356 V 491" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 682 503 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-O3">
+    <rect class="fig08-stepBox" x="740.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="776" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A3</text>
+  </g>
+  <path class="fig08-wire" d="M 776 356 V 491" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 776 503 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-O4">
+    <rect class="fig08-stepBox" x="834.5" y="298" width="71" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="870" y="336" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">A4</text>
+  </g>
+  <path class="fig08-wire" d="M 870 356 V 491" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 870 503 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-Merge">
+    <rect class="fig08-stepBox" x="554" y="507" width="350" height="76" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="729" y="555" font-size="27" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:27px !important;font-weight:600 !important">Merge conflicts later</text>
+  </g>
+  <g id="fig08-Planner">
+    <rect class="fig08-stepBox" x="1088.5" y="261" width="205" height="68" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1191" y="305" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Planner</text>
+  </g>
+  <path class="fig08-wire" d="M 1191 331 V 364 M 1071 364 h 240" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <rect class="fig08-wireText" x="1186" y="359" width="10" height="10" rx="1" fill="#365C80"/>
+  <path class="fig08-wire" d="M 1071 364 V 381" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 1071 393 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-H1">
+    <rect class="fig08-stepBox" x="1033" y="397" width="76" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1071" y="435" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">W1</text>
+  </g>
+  <path class="fig08-wire" d="M 1071 455 V 478" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wire" d="M 1191 364 V 381" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 1191 393 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-H2">
+    <rect class="fig08-stepBox" x="1153" y="397" width="76" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1191" y="435" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">W2</text>
+  </g>
+  <path class="fig08-wire" d="M 1191 455 V 478" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wire" d="M 1311 364 V 381" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 1311 393 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-H3">
+    <rect class="fig08-stepBox" x="1273" y="397" width="76" height="56" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1311" y="435" font-size="26" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:26px !important;font-weight:600 !important">W3</text>
+  </g>
+  <path class="fig08-wire" d="M 1311 455 V 478" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wire" d="M 1071 478 h 240" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <rect class="fig08-wireText" x="1186" y="473" width="10" height="10" rx="1" fill="#365C80"/>
+  <path class="fig08-wire" d="M 1191 478 V 491" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <path class="fig08-wireText" d="M 1191 503 l -8 -15 h 16 Z" fill="#365C80"/>
+  <g id="fig08-Judge">
+    <rect class="fig08-stepBox" x="1088.5" y="507" width="205" height="76" rx="14" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1191" y="555" font-size="29" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Judge</text>
+  </g>
+  <g id="fig08-Lead">
+    <rect class="fig08-focusBox" x="1503" y="256.5" width="300" height="99" rx="14" stroke-width="3" fill="#CEEFE6" stroke="#006A59"/>
+    <text class="fig08-focusText" x="1653" y="303" font-size="31" font-weight="700" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:31px !important;font-weight:700 !important">Planner</text>
+    <text class="fig08-focusText" x="1653" y="332" font-size="22" font-weight="400" letter-spacing="0" fill="#003E35" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:22px !important;font-weight:400 !important">Never implements</text>
+  </g>
+  <path class="fig08-wire" d="M 1653 357 V 380 M 1488 380 h 330" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+  <rect class="fig08-wireText" x="1648" y="375" width="10" height="10" rx="1" fill="#365C80"/>
+  <path class="fig08-secondary" d="M 1653 385 V 495 M 1488 495 h 330" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+  <rect class="fig08-secondaryText" x="1648" y="490" width="10" height="10" rx="1" fill="#526780"/>
+  <g id="fig08-to-W1">
+    <path class="fig08-wire" d="M 1488 380 V 395" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" d="M 1488 407 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-S1">
+    <rect class="fig08-stepBox" x="1461" y="411" width="54" height="48" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1488" y="441" font-size="19" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W1</text>
+  </g>
+  <g id="fig08-to-W7">
+    <path class="fig08-secondary" d="M 1488 495 V 520" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+    <path class="fig08-secondaryText" d="M 1488 531 l -8 -15 h 16 Z" fill="#526780"/>
+  </g>
+  <g id="fig08-S7">
+    <rect class="fig08-haltBox" x="1461" y="535" width="54" height="48" rx="10" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig08-haltText" x="1488" y="565" font-size="19" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W7</text>
+  </g>
+  <g id="fig08-to-W2">
+    <path class="fig08-wire" d="M 1554 380 V 395" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" d="M 1554 407 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-S2">
+    <rect class="fig08-stepBox" x="1527" y="411" width="54" height="48" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1554" y="441" font-size="19" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W2</text>
+  </g>
+  <g id="fig08-to-W8">
+    <path class="fig08-secondary" d="M 1554 495 V 520" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+    <path class="fig08-secondaryText" d="M 1554 531 l -8 -15 h 16 Z" fill="#526780"/>
+  </g>
+  <g id="fig08-S8">
+    <rect class="fig08-haltBox" x="1527" y="535" width="54" height="48" rx="10" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig08-haltText" x="1554" y="565" font-size="19" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W8</text>
+  </g>
+  <g id="fig08-to-W3">
+    <path class="fig08-wire" d="M 1620 380 V 395" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" d="M 1620 407 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-S3">
+    <rect class="fig08-stepBox" x="1593" y="411" width="54" height="48" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1620" y="441" font-size="19" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W3</text>
+  </g>
+  <g id="fig08-to-W9">
+    <path class="fig08-secondary" d="M 1620 495 V 520" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+    <path class="fig08-secondaryText" d="M 1620 531 l -8 -15 h 16 Z" fill="#526780"/>
+  </g>
+  <g id="fig08-S9">
+    <rect class="fig08-haltBox" x="1593" y="535" width="54" height="48" rx="10" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig08-haltText" x="1620" y="565" font-size="19" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W9</text>
+  </g>
+  <g id="fig08-to-W4">
+    <path class="fig08-wire" d="M 1686 380 V 395" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" d="M 1686 407 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-S4">
+    <rect class="fig08-stepBox" x="1659" y="411" width="54" height="48" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1686" y="441" font-size="19" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W4</text>
+  </g>
+  <g id="fig08-to-W10">
+    <path class="fig08-secondary" d="M 1686 495 V 520" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+    <path class="fig08-secondaryText" d="M 1686 531 l -8 -15 h 16 Z" fill="#526780"/>
+  </g>
+  <g id="fig08-S10">
+    <rect class="fig08-haltBox" x="1659" y="535" width="54" height="48" rx="10" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig08-haltText" x="1686" y="565" font-size="19" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W10</text>
+  </g>
+  <g id="fig08-to-W5">
+    <path class="fig08-wire" d="M 1752 380 V 395" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" d="M 1752 407 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-S5">
+    <rect class="fig08-stepBox" x="1725" y="411" width="54" height="48" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1752" y="441" font-size="19" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W5</text>
+  </g>
+  <g id="fig08-to-W11">
+    <path class="fig08-secondary" d="M 1752 495 V 520" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+    <path class="fig08-secondaryText" d="M 1752 531 l -8 -15 h 16 Z" fill="#526780"/>
+  </g>
+  <g id="fig08-S11">
+    <rect class="fig08-haltBox" x="1725" y="535" width="54" height="48" rx="10" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig08-haltText" x="1752" y="565" font-size="19" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W11</text>
+  </g>
+  <g id="fig08-to-W6">
+    <path class="fig08-wire" d="M 1818 380 V 395" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#365C80"/>
+    <path class="fig08-wireText" d="M 1818 407 l -8 -15 h 16 Z" fill="#365C80"/>
+  </g>
+  <g id="fig08-S6">
+    <rect class="fig08-stepBox" x="1791" y="411" width="54" height="48" rx="10" stroke-width="2.2" fill="#FFFFFF" stroke="#285C99"/>
+    <text class="fig08-stepText" x="1818" y="441" font-size="19" font-weight="600" letter-spacing="0" fill="#112E52" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W6</text>
+  </g>
+  <g id="fig08-to-W12">
+    <path class="fig08-secondary" d="M 1818 495 V 520" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" stroke="#526780"/>
+    <path class="fig08-secondaryText" d="M 1818 531 l -8 -15 h 16 Z" fill="#526780"/>
+  </g>
+  <g id="fig08-S12">
+    <rect class="fig08-haltBox" x="1791" y="535" width="54" height="48" rx="10" stroke-width="2.2" stroke-dasharray="9 7" fill="#E3EAF2" stroke="#526780"/>
+    <text class="fig08-haltText" x="1818" y="565" font-size="19" font-weight="600" letter-spacing="0" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:19px !important;font-weight:600 !important">W12</text>
+  </g>
+  <text class="fig08-frameText" font-size="29" font-weight="600" x="960" y="824" fill="#12263A" text-anchor="middle" style="text-anchor:middle !important;font-family:Inter,Segoe UI,Arial,sans-serif !important;font-variant-ligatures:none !important;letter-spacing:0px !important;text-transform:none !important;font-size:29px !important;font-weight:600 !important">Give each worker a clear specification and its own context.</text>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1728" height="1128" viewBox="0 0 1728 1128" class="fig11-safari-export" role="img" aria-labelledby="fig11-title" aria-describedby="fig11-desc" xml:lang="en" preserveAspectRatio="xMidYMid meet" style="display:block;max-width:100%;height:auto">
+<title id="fig11-title">Build the Safari export workflow in five stages</title>
+<desc id="fig11-desc">In Safari, open invoice 1041, select Next to reach 1042 in the same tab, then export. The file is named invoice-1042.csv but contains 1041 for $48.00. It should contain 1042 for $79.50. Opening 1042 directly works.
+Read from the bottom up. Each stage adds a capability. The L numbers identify loops.
+01. A contract and a map (Harness). Map the files and test commands. Record the clicks and the expected invoice number and total in the contract.
+02. Sensors and the verify loop (L1). Read the exported file and check for 1042 and $79.50. Reverse the selection from 1042 to 1041 and expect 1041 for $48.00. Retest the report export. You can stop here. The test suite now reproduces the customer’s problem.
+03. Permissions, state and traces (Harness + L3). Protect the approved test. Save the revision, what failed and the next step so a new session can resume the work.
+04. The graph (Graph + L2). Triage, reproduce, fix, verify and review. The Safari test, unit tests, lint and type checking must all pass on the same revision. A separate reviewer compares the fix with the ticket. A person decides whether to merge.
+05. Triggers and the improvement loop (L4 + L5). A support email starts triage. The merge creates a draft reply. Confirm that the deployed revision includes the fix and repeat the Safari test before sending one reply. Each week, try one improvement against the five most recent failures.</desc>
+<defs><style type="text/css">
+.fig11-safari-export .fig11-paper{fill:#FFFFFF}
+.fig11-safari-export .fig11-case{fill:#F6F9FD}
+.fig11-safari-export .fig11-case-line{stroke:#607B98}
+.fig11-safari-export .fig11-case-ink{fill:#162D48}
+.fig11-safari-export .fig11-band{fill:#EFF5FF}
+.fig11-safari-export .fig11-line{stroke:#285C99}
+.fig11-safari-export .fig11-ink{fill:#112E52}
+.fig11-safari-export .fig11-layer{fill:#234E84}
+.fig11-safari-export .fig11-bullet{fill:#285C99}
+.fig11-safari-export .fig11-digit{fill:#FFFFFF}
+.fig11-safari-export .fig11-arrow{fill:#285C99}
+.fig11-safari-export .fig11-focus{fill:#CEEFE6}
+.fig11-safari-export .fig11-focus-line{stroke:#006A59}
+.fig11-safari-export .fig11-focus-ink{fill:#003E35}
+.fig11-safari-export .fig11-focus-bullet{fill:#006A59}
+.fig11-safari-export .fig11-focus-digit{fill:#FFFFFF}
+@media (prefers-color-scheme: dark){
+.fig11-safari-export .fig11-paper{fill:#0D141F}
+.fig11-safari-export .fig11-case{fill:#202F42}
+.fig11-safari-export .fig11-case-line{stroke:#B6CAE1}
+.fig11-safari-export .fig11-case-ink{fill:#F8FBFF}
+.fig11-safari-export .fig11-band{fill:#183A61}
+.fig11-safari-export .fig11-line{stroke:#88C2FF}
+.fig11-safari-export .fig11-ink{fill:#FFFFFF}
+.fig11-safari-export .fig11-layer{fill:#AED6FF}
+.fig11-safari-export .fig11-bullet{fill:#B1D8FF}
+.fig11-safari-export .fig11-digit{fill:#102541}
+.fig11-safari-export .fig11-arrow{fill:#88C2FF}
+.fig11-safari-export .fig11-focus{fill:#114D44}
+.fig11-safari-export .fig11-focus-line{stroke:#65E8CC}
+.fig11-safari-export .fig11-focus-ink{fill:#F4FFFB}
+.fig11-safari-export .fig11-focus-bullet{fill:#65E8CC}
+.fig11-safari-export .fig11-focus-digit{fill:#003E35}
+}
+@media print{
+.fig11-safari-export .fig11-paper{fill:#FFFFFF !important}
+.fig11-safari-export .fig11-case{fill:#F6F9FD !important}
+.fig11-safari-export .fig11-case-line{stroke:#607B98 !important}
+.fig11-safari-export .fig11-case-ink{fill:#162D48 !important}
+.fig11-safari-export .fig11-band{fill:#EFF5FF !important}
+.fig11-safari-export .fig11-line{stroke:#285C99 !important}
+.fig11-safari-export .fig11-ink{fill:#112E52 !important}
+.fig11-safari-export .fig11-layer{fill:#234E84 !important}
+.fig11-safari-export .fig11-bullet{fill:#285C99 !important}
+.fig11-safari-export .fig11-digit{fill:#FFFFFF !important}
+.fig11-safari-export .fig11-arrow{fill:#285C99 !important}
+.fig11-safari-export .fig11-focus{fill:#CEEFE6 !important}
+.fig11-safari-export .fig11-focus-line{stroke:#006A59 !important}
+.fig11-safari-export .fig11-focus-ink{fill:#003E35 !important}
+.fig11-safari-export .fig11-focus-bullet{fill:#006A59 !important}
+.fig11-safari-export .fig11-focus-digit{fill:#FFFFFF !important}
+}
+</style></defs>
+<rect width="1728" height="1128" class="fig11-paper" fill="#FFFFFF" stroke="none"/>
+<g id="fig11-invoice-example">
+<rect x="18" y="18" width="1692" height="144" rx="16" class="fig11-case fig11-case-line" fill="#F6F9FD" stroke="#607B98" stroke-width="2.5"/>
+<text id="fig11-actions" x="864" y="71" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" class="fig11-case-ink" fill="#162D48" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important"><tspan font-weight="700" font-size="34" style="font-weight:700;font-size:34px">Safari, same tab</tspan> &#160;·&#160; Open 1041 → Next → 1042 → Export</text>
+<text id="fig11-comparison" x="864" y="130" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" class="fig11-case-ink" fill="#162D48" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums"><tspan font-weight="700" font-size="37" style="font-weight:700;font-size:37px">invoice-1042.csv</tspan> &#160;&#160;·&#160;&#160; File contains &#160;<tspan font-weight="700" font-size="39" style="font-weight:700;font-size:39px">1041 · $48.00</tspan> &#160;&#160;·&#160;&#160; Expected &#160;<tspan font-weight="700" font-size="39" style="font-weight:700;font-size:39px">1042 · $79.50</tspan></text>
+</g>
+<g id="fig11-reading-direction">
+<text id="fig11-start" x="69" y="1031" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-arrow" fill="#285C99" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Start</text>
+<text id="fig11-here" x="69" y="1070" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-arrow" fill="#285C99" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">here</text>
+<path d="M 65 976 V 285 H 49 L 69 248 L 89 285 H 73 V 976 Q 73 980 69 980 Q 65 980 65 976 Z" class="fig11-arrow" fill="#285C99" stroke="none"/>
+</g>
+<g id="fig11-stage-01">
+<rect x="137" y="966" width="1573" height="144" rx="16" class="fig11-band fig11-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="202" cy="1038" r="42" class="fig11-bullet" fill="#285C99" stroke="none"/>
+<text id="fig11-stage-01-number" x="202" y="1051" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" class="fig11-digit" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">01</text>
+<text id="fig11-stage-01-heading-1" x="265" y="1051" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">A contract and a map</text>
+<text id="fig11-stage-01-detail-1" x="660" y="1029" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Map the files and test commands.</text>
+<text id="fig11-stage-01-detail-2" x="660" y="1071" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Record the clicks and the expected invoice.</text>
+<path d="M 1416 998 v 80" class="fig11-line" fill="none" stroke="#285C99" stroke-width="2.4" stroke-opacity="0.43"/>
+<text id="fig11-stage-01-layer" x="1563" y="1050" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-layer" fill="#234E84" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Harness</text>
+</g>
+<g id="fig11-stage-02">
+<rect x="137" y="704" width="1573" height="246" rx="16" class="fig11-focus fig11-focus-line" fill="#CEEFE6" stroke="#006A59" stroke-width="4.4"/>
+<circle cx="202" cy="773" r="42" class="fig11-focus-bullet" fill="#006A59" stroke="none"/>
+<text id="fig11-stage-02-number" x="202" y="786" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" class="fig11-focus-digit" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">02</text>
+<text id="fig11-stage-02-heading-1" x="265" y="765" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-focus-ink" fill="#003E35" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Sensors and the</text>
+<text id="fig11-stage-02-heading-2" x="265" y="807" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-focus-ink" fill="#003E35" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">verify loop</text>
+<text id="fig11-stage-02-detail-1" x="660" y="764" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-focus-ink" fill="#003E35" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Read the file. Check the number and total.</text>
+<text id="fig11-stage-02-detail-2" x="660" y="806" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-focus-ink" fill="#003E35" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Reverse the order and test again.</text>
+<path d="M 1416 733 v 80" class="fig11-focus-line" fill="none" stroke="#006A59" stroke-width="2.4" stroke-opacity="0.43"/>
+<text id="fig11-stage-02-layer" x="1563" y="785" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-focus-ink" fill="#003E35" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">L1</text>
+<path d="M 175 842 H 1672" class="fig11-focus-line" fill="none" stroke="#006A59" stroke-width="2.4" stroke-opacity="0.55"/>
+<text id="fig11-stopping-point" x="923.5" y="909" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="400" text-anchor="middle" class="fig11-focus-ink" fill="#003E35" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:38px !important;letter-spacing:normal !important;font-variant-ligatures:none !important"><tspan font-weight="700" font-size="38" style="font-weight:700;font-size:38px">You can stop here.</tspan> The customer’s steps are now part of the test suite.</text>
+</g>
+<g id="fig11-stage-03">
+<rect x="137" y="548" width="1573" height="140" rx="16" class="fig11-band fig11-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="202" cy="618" r="42" class="fig11-bullet" fill="#285C99" stroke="none"/>
+<text id="fig11-stage-03-number" x="202" y="631" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" class="fig11-digit" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">03</text>
+<text id="fig11-stage-03-heading-1" x="265" y="610" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Permissions, state</text>
+<text id="fig11-stage-03-heading-2" x="265" y="652" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">and traces</text>
+<text id="fig11-stage-03-detail-1" x="660" y="609" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Protect the test. Save the revision,</text>
+<text id="fig11-stage-03-detail-2" x="660" y="651" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">what failed and the next step.</text>
+<path d="M 1416 578 v 80" class="fig11-line" fill="none" stroke="#285C99" stroke-width="2.4" stroke-opacity="0.43"/>
+<text id="fig11-stage-03-layer" x="1563" y="630" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-layer" fill="#234E84" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Harness + L3</text>
+</g>
+<g id="fig11-stage-04">
+<rect x="137" y="364" width="1573" height="168" rx="16" class="fig11-band fig11-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="202" cy="448" r="42" class="fig11-bullet" fill="#285C99" stroke="none"/>
+<text id="fig11-stage-04-number" x="202" y="461" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" class="fig11-digit" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">04</text>
+<text id="fig11-stage-04-heading-1" x="265" y="461" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">The graph</text>
+<text id="fig11-stage-04-detail-1" x="660" y="418" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Run four checks on one revision.</text>
+<text id="fig11-stage-04-detail-2" x="660" y="460" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Get a separate review.</text>
+<text id="fig11-stage-04-detail-3" x="660" y="502" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">A person decides whether to merge.</text>
+<path d="M 1416 408 v 80" class="fig11-line" fill="none" stroke="#285C99" stroke-width="2.4" stroke-opacity="0.43"/>
+<text id="fig11-stage-04-layer" x="1563" y="460" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-layer" fill="#234E84" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Graph + L2</text>
+</g>
+<g id="fig11-stage-05">
+<rect x="137" y="180" width="1573" height="168" rx="16" class="fig11-band fig11-line" fill="#EFF5FF" stroke="#285C99" stroke-width="2.7"/>
+<circle cx="202" cy="264" r="42" class="fig11-bullet" fill="#285C99" stroke="none"/>
+<text id="fig11-stage-05-number" x="202" y="277" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle" class="fig11-digit" fill="#FFFFFF" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:36px !important;letter-spacing:normal !important;font-variant-ligatures:none !important;font-variant-numeric:tabular-nums">05</text>
+<text id="fig11-stage-05-heading-1" x="265" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Triggers and the</text>
+<text id="fig11-stage-05-heading-2" x="265" y="298" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:35px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">improvement loop</text>
+<text id="fig11-stage-05-detail-1" x="660" y="234" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Draft the reply at merge.</text>
+<text id="fig11-stage-05-detail-2" x="660" y="276" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Verify the release in Safari before sending.</text>
+<text id="fig11-stage-05-detail-3" x="660" y="318" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="400" text-anchor="start" class="fig11-ink" fill="#112E52" stroke="none" style="text-anchor:start !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:400 !important;font-size:34px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">Replay five failures weekly.</text>
+<path d="M 1416 224 v 80" class="fig11-line" fill="none" stroke="#285C99" stroke-width="2.4" stroke-opacity="0.43"/>
+<text id="fig11-stage-05-layer" x="1563" y="276" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle" class="fig11-layer" fill="#234E84" stroke="none" style="text-anchor:middle !important;font-family:Inter, 'Segoe UI', Arial, sans-serif !important;font-weight:700 !important;font-size:33px !important;letter-spacing:normal !important;font-variant-ligatures:none !important">L4 + L5</text>
+</g>
+</svg>
