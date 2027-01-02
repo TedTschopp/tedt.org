@@ -12321,12 +12321,13 @@
       "eligible": true,
       "first_seen_at": "2026-10-25T15:43:38Z",
       "generation": 1,
-      "history": [],
-      "intent": {
-        "key": "08a541a20853c3db60e7fc8b91fe473d4c9bb344f82afec3ff884e2477696e70",
-        "kind": "archive",
-        "started_at": "2027-01-02T01:35:46Z"
-      },
+      "history": [
+        {
+          "created_at": "2027-01-02T01:36:04.884Z",
+          "id": "117889680335250176",
+          "url": "https://tschopp.net/@Ted/117889680335250176"
+        }
+      ],
       "preferred_ids": [],
       "published_at": "2023-04-07T08:37:35Z",
       "queue_kind": "archive",
@@ -12334,8 +12335,14 @@
       "source_paths": [
         "_posts/Gamma World/2023-04-07-Gas-Cloud-Mught.md"
       ],
-      "state": "uncertain",
-      "title": "Gas Cloud «Mught»"
+      "state": "published",
+      "status": {
+        "created_at": "2027-01-02T01:36:04.884Z",
+        "id": "117889680335250176",
+        "url": "https://tschopp.net/@Ted/117889680335250176"
+      },
+      "title": "Gas Cloud «Mught»",
+      "verified_at": "2027-01-02T01:35:46Z"
     },
     "https://tedt.org/Gamma-World-Bestiary/Gas-Plant-Mut-Choo.html": {
       "aliases": [
@@ -29834,7 +29841,7 @@
   },
   "initial_missing": 1008,
   "initialized_at": "2026-10-25T15:43:38Z",
-  "last_publication_at": "2027-01-01T20:33:34.357Z",
+  "last_publication_at": "2027-01-02T01:36:04.884Z",
   "last_reconciliation_at": "2027-01-02T01:35:46Z",
   "legacy_imported_at": "2026-10-25T15:43:38Z",
   "live_status_count": 444,
@@ -32302,6 +32309,14 @@
       "kind": "archive",
       "operation": "cafda91382c2a9247fd27259b6ea81f584468c23f026059677a10d1ce1898564",
       "url": "https://tschopp.net/@Ted/117888490822564421"
+    },
+    {
+      "canonical_url": "https://tedt.org/Gamma-World-Bestiary/Gas-Cloud-Mught.html",
+      "created_at": "2027-01-02T01:36:04.884Z",
+      "id": "117889680335250176",
+      "kind": "archive",
+      "operation": "08a541a20853c3db60e7fc8b91fe473d4c9bb344f82afec3ff884e2477696e70",
+      "url": "https://tschopp.net/@Ted/117889680335250176"
     }
   ],
   "run_count": 719,
