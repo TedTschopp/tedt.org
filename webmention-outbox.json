@@ -1229,13 +1229,13 @@
         },
         "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=102": {
           "state": "retry",
-          "attempts": 13,
-          "next_attempt": "2027-01-01T22:18:51+00:00"
+          "attempts": 14,
+          "next_attempt": "2027-01-03T01:43:32+00:00"
         },
         "https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf#page=56": {
           "state": "retry",
-          "attempts": 13,
-          "next_attempt": "2027-01-01T22:18:51+00:00"
+          "attempts": 14,
+          "next_attempt": "2027-01-03T01:43:32+00:00"
         },
         "https://www.bondcap.com/reports/tai/": {
           "state": "unsupported",
@@ -11404,8 +11404,8 @@
         },
         "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary": {
           "state": "retry",
-          "attempts": 28,
-          "next_attempt": "2027-01-01T22:18:51+00:00"
+          "attempts": 29,
+          "next_attempt": "2027-01-03T01:43:32+00:00"
         }
       }
     },
@@ -11507,13 +11507,13 @@
         },
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
           "state": "retry",
-          "attempts": 25,
-          "next_attempt": "2027-01-01T22:18:51+00:00"
+          "attempts": 26,
+          "next_attempt": "2027-01-03T01:43:32+00:00"
         },
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/": {
           "state": "retry",
-          "attempts": 25,
-          "next_attempt": "2027-01-01T22:18:51+00:00"
+          "attempts": 26,
+          "next_attempt": "2027-01-03T01:43:32+00:00"
         },
         "https://www.nxp.com/company/about-nxp/smarter-world-blog/BL-MCXN-POST-QUANTUM-SECURITY": {
           "state": "unsupported",
@@ -11950,8 +11950,8 @@
         },
         "https://kitfoxgames.medium.com/the-2025-nebula-award-for-best-game-writing-a-case-for-caves-of-qud-17a00794b809": {
           "state": "retry",
-          "attempts": 5,
-          "next_attempt": "2027-01-01T22:36:40+00:00"
+          "attempts": 6,
+          "next_attempt": "2027-01-03T01:43:32+00:00"
         },
         "https://media.tedt.org/files/00b1cda1c5b31145ebbd7a3841d61435463d7f741ca0811cc8c42f6852ace162.webp": {
           "state": "unsupported",
@@ -13445,8 +13445,8 @@
         },
         "https://learn.chatgpt.com/docs/changelog?date=2026-12-10": {
           "state": "retry",
-          "attempts": 3,
-          "next_attempt": "2027-01-02T00:32:57+00:00"
+          "attempts": 4,
+          "next_attempt": "2027-01-02T09:43:32+00:00"
         },
         "https://learn.chatgpt.com/docs/code-review?surface=app": {
           "state": "unsupported",
